@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Cursive font generator</title>
-<meta name="description" content="Free cursive font generator. Type your text, copy it in cursive for Instagram, TikTok, Discord and more, or save it as a transparent PNG in 30 script fonts.">
+<meta name="description" content="Free cursive font generator. Type your text, copy it in cursive for Instagram, TikTok, Discord and more, or save it as a PNG in 82 script, serif, sans-serif, blackletter, stencil and pixel fonts.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%234a0a1e'/%3E%3Cpath d='M22 10c-3-5-12-1-12 7 0 7 8 7 13 1' fill='none' stroke='%23f7d9d5' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Instrument+Sans:wght@400;500;600&family=Noto+Sans+Math&family=Playwrite+US+Trad&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Allura&family=Sacramento&family=Dancing+Script&family=Pacifico&family=Parisienne&family=Alex+Brush&family=Pinyon+Script&family=Tangerine&family=Mr+Dafoe&family=Yellowtail&family=Kaushan+Script&family=Satisfy&family=Homemade+Apple&family=Monsieur+La+Doulaise&family=Herr+Von+Muellerhoff&family=Meddon&family=Ballet&family=Style+Script&family=Italianno&family=Rouge+Script&family=Caveat&family=WindSong&family=Birthstone&family=Mrs+Saint+Delafield&family=Cedarville+Cursive&family=League+Script&family=Ephesis&family=Lobster&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,700;1,400&family=Lora:ital,wght@0,400;0,700;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@400;700&family=Montserrat:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,400;0,700;1,400&family=Raleway:ital,wght@0,400;0,700;1,400&family=Josefin+Sans:ital,wght@0,400;0,700;1,400&family=Outfit:wght@400;700&family=Quicksand:wght@400;700&family=Roboto+Slab:wght@400;700&family=Arvo:ital,wght@0,400;0,700;1,400&family=Zilla+Slab:ital,wght@0,400;0,700;1,400&family=Rokkitt:ital,wght@0,400;0,700;1,400&family=Josefin+Slab:ital,wght@0,400;0,700;1,400&family=Alfa+Slab+One&family=Abril+Fatface&family=Bebas+Neue&family=Righteous&family=Monoton&family=Limelight&family=Bungee&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:ital,wght@0,400;0,700;1,400&family=Special+Elite&family=Cutive+Mono&family=Patrick+Hand&family=Shadows+Into+Light&family=Indie+Flower&family=Permanent+Marker&family=UnifrakturMaguntia&family=UnifrakturCook:wght@700&family=Pirata+One&family=Grenze+Gotisch:wght@400;700&family=New+Rocker&family=Jacquard+24&family=Stardos+Stencil:wght@400;700&family=Allerta+Stencil&family=Black+Ops+One&family=Saira+Stencil+One&family=Sirin+Stencil&family=Keania+One&family=Press+Start+2P&family=VT323&family=Silkscreen:wght@400;700&family=Pixelify+Sans:wght@400;700&family=DotGothic16&family=Jersey+10&display=swap">
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#fff,#16070c);--ink:light-dark(#22080f,#fbeeec);--soft:light-dark(#735a61,#c4a5ab);
@@ -68,11 +69,13 @@ nav a{color:#fff;text-decoration:none;font-weight:500;font-size:15px;padding:10p
 .star{padding:0;width:44px}.star svg{width:20px;display:block;margin:auto;fill:none;stroke:var(--soft);stroke-width:1.6;stroke-linejoin:round}
 .star[aria-pressed=true] svg{fill:var(--hi);stroke:var(--hi)}
 #none{padding:40px 0;color:var(--soft)}
+#styles .part{display:block;padding:26px 0 8px}#styles .part h3{margin:0;font:500 24px/1.2 "Bodoni Moda",Didot,serif;font-variation-settings:'opsz' 28}
+#more{padding:22px 0 26px;color:var(--soft)}#more button{padding:0 4px;color:var(--hi);text-decoration:underline;text-underline-offset:4px}
 
 #pimage{grid-template-columns:240px minmax(0,1fr) 290px}
-#kinds{display:flex;flex-wrap:wrap;gap:2px;margin-bottom:10px}#kinds button{min-height:36px;padding:0 11px;font-size:14px;color:var(--soft)}#kinds button[aria-pressed=true]{background:var(--tint);color:var(--ink);font-weight:600}
-#fonts button{display:block;width:100%;text-align:left;border-radius:10px;padding:6px 12px;min-height:66px}
-#fonts button:hover{background:var(--tint)}#fonts button[aria-pressed=true]{background:var(--panel);box-shadow:0 0 0 1.5px var(--hi)}
+#kind{width:100%;min-height:44px;margin:4px 0 12px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--ink);font:inherit}
+#fonts button{content-visibility:auto;contain-intrinsic-size:auto 66px;display:block;width:100%;text-align:left;border-radius:10px;padding:6px 12px;min-height:66px}
+#fonts button:hover{background:var(--tint)}#fonts button[aria-pressed=true]{background:var(--panel);box-shadow:inset 0 0 0 1.5px var(--hi)}#fonts button:focus-visible{outline-offset:-2px}
 #fonts b{display:block;font-weight:400;font-size:25px;line-height:36px;height:36px;white-space:nowrap;overflow:hidden;padding-left:3px;-webkit-mask:linear-gradient(90deg,#000 82%,#0000);mask:linear-gradient(90deg,#000 82%,#0000)}
 #fonts small{display:block;font-size:13px;line-height:1.3;color:var(--soft)}
 .stage{display:grid;place-items:center;padding:24px;background:var(--stage,#fff)}
@@ -90,7 +93,7 @@ input[type=range]{display:block;width:100%;height:30px;margin:0;accent-color:var
 .sw2{display:flex;justify-content:space-between;align-items:center;width:100%;padding:0;border-radius:8px;font-size:14px;font-weight:600}
 .sw2::after{content:"";width:42px;height:24px;border-radius:99px;background:radial-gradient(circle at 12px,#fff 8.5px,#0000 9px) color-mix(in srgb,var(--ink) 28%,transparent)}
 .sw2[aria-pressed=true]::after{background:radial-gradient(circle at 30px,light-dark(#fff,#2b0410) 8.5px,#0000 9px) var(--key)}
-#sizes button{padding:0 13px;font-size:14px}
+#sizes button{padding:0 13px;font-size:14px}#face{display:flex;flex-wrap:nowrap}#face button{padding:0 3px;font-size:14px;flex:1}
 .save{display:grid;gap:8px}
 
 #pabc{grid-template-rows:auto 1fr;padding:18px 28px 28px;gap:14px}
@@ -113,6 +116,15 @@ input[type=range]{display:block;width:100%;height:30px;margin:0;accent-color:var
 #wall{display:flex;flex-wrap:wrap;gap:6px clamp(20px,3vw,42px);align-items:baseline;justify-content:center}
 #wall button{padding:0 6px;font-weight:400;font-size:clamp(30px,3.9vw,52px);line-height:1.5;border-radius:8px;color:var(--blush);white-space:nowrap}
 #wall button:hover{color:#3d0618;background:var(--blush)}
+.jump{display:flex;gap:8px;margin-bottom:20px;padding-bottom:6px;overflow-x:auto}
+.jump a{flex:none;color:var(--ink);font-size:15px;border-radius:99px;padding:9px 16px;background:var(--tint)}.jump a:hover{background:var(--key);color:var(--keyink);text-decoration:none}
+.type{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px 56px;padding:44px 0;border-top:1px solid var(--line);content-visibility:auto;contain-intrinsic-size:auto 380px}
+.type h3{font:500 30px/1.1 "Bodoni Moda",Didot,serif;font-variation-settings:'opsz' 28;letter-spacing:-.015em;margin-bottom:12px}.type p{color:var(--soft)}.type .line{margin-top:18px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-content:start}
+.cards button{text-align:left;border-radius:14px;padding:18px 18px 14px;background:var(--side);box-shadow:inset 0 0 0 1px var(--line)}.cards button:hover{background:var(--tint)}
+.cards b{display:block;font-weight:400;font-size:28px;line-height:64px;height:64px;white-space:nowrap;overflow:hidden;-webkit-mask:linear-gradient(90deg,#000 84%,#0000);mask:linear-gradient(90deg,#000 84%,#0000)}
+.cards small{font-size:14px;color:var(--soft)}
+#pixel b{font-size:22px}#faces{grid-template-columns:repeat(2,minmax(0,1fr))}#faces b{font:400 38px/64px "Playfair Display",serif}#faces .bold{font-weight:700}#faces .italic{font-style:italic}#faces .oblique{transform:skewX(-12deg);transform-origin:0 100%;padding-left:6px}
 .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:36px 60px}
 .faq div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px 44px}
 .faq article{border-top:1px solid var(--line);padding-top:18px}.faq article p{color:var(--soft)}
@@ -123,11 +135,12 @@ footer p{margin:clamp(56px,7vw,96px) auto 0;font-size:15px}
 #toast.on{transform:translate(-50%,0);visibility:visible}
 
 @media(max-width:980px){
+.type{grid-template-columns:minmax(0,1fr);gap:20px}
 #pimage{height:auto;grid-template-columns:minmax(0,1fr) 270px}#pimage .stage{min-height:340px}
 #pimage .list{grid-column:1/-1;grid-row:1;border:0;border-bottom:1px solid var(--line)}
-#fonts{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 8px}#fonts button{flex:0 0 170px}#kinds{margin-bottom:6px}}
+#fonts{display:flex;gap:6px;overflow-x:auto;padding:2px 2px 8px}#fonts button{flex:0 0 170px}}
 @media(max-width:760px){
-nav a:not(.brand,.pill){display:none}
+.hero nav a:not(.brand,.pill){display:none}
 .app{border-radius:16px}.bar{padding:10px 10px 10px 18px;flex-wrap:wrap}#text{flex:1 0 100%}#count{margin-right:auto}
 .mini{display:flex;overflow-x:auto}.mini button{flex:none}.tabs .seg{width:100%}.tabs .seg button{flex:1;padding:0 8px}
 .pane{height:auto}#ptext,#pimage{grid-template-columns:minmax(0,1fr)}#ptext .list{border:0;border-bottom:1px solid var(--line);padding:10px}
@@ -135,7 +148,7 @@ nav a:not(.brand,.pill){display:none}
 #styles{padding:0 16px;max-height:560px}#styles .line{padding:0 15px}.star{width:36px}
 #pimage .stage{min-height:240px;padding:14px}.set{border:0;border-top:1px solid var(--line)}
 #pabc{padding:14px}#abc{grid-template-columns:repeat(auto-fill,minmax(46px,1fr))}
-.lead,.faq{grid-template-columns:minmax(0,1fr)}.lead{margin-bottom:28px}
+.lead,.faq,.type{grid-template-columns:minmax(0,1fr)}.type{padding:32px 0;gap:18px}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cards button{padding:10px 14px}.cards b{font-size:22px;line-height:54px;height:54px}#pixel b{font-size:16px}#faces b{font-size:25px;line-height:54px}.lead{margin-bottom:28px}
 #tpl{gap:14px}#tpl button:nth-child(n){grid-column:span 3}#tpl button:nth-child(5){grid-column:1/-1}#tpl button:nth-child(n) span{height:190px}#tpl em i{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -143,7 +156,7 @@ nav a:not(.brand,.pill){display:none}
 <body>
 <header class="hero band">
 <canvas id="silk" aria-hidden="true"></canvas>
-<nav aria-label="Main"><a class="brand" href="#top">Cursive</a><a href="#templates">Templates</a><a href="#fonts-list">Fonts</a><a href="#questions">Questions</a><a class="pill" href="#studio">Start writing</a></nav>
+<nav aria-label="Main"><a class="brand" href="#top">Cursive</a><a href="#templates">Templates</a><a href="#fonts-list">Cursive fonts</a><a href="#font-types">Font types</a><a href="#questions">Questions</a><a class="pill" href="#studio">Start writing</a></nav>
 <div class="say"><h1 id="top">The cursive font generator</h1><p>Turn any words into elegant script. Copy them anywhere, or save them as artwork.</p></div>
 </header>
 <main>
@@ -151,9 +164,10 @@ nav a:not(.brand,.pill){display:none}
 <div class="bar"><textarea id="text" rows="1" maxlength="500" spellcheck="false" aria-label="Your text" placeholder="Type your text"></textarea><span id="count"></span><button class="main" id="quick">Copy cursive</button></div>
 <div class="tabs"><div class="seg" id="tabs" role="group" aria-label="Tool"></div><div class="mini"><button id="clear">Clear</button><button id="plain" title="Turns pasted fancy letters back into ordinary ones">Make plain</button></div></div>
 <div class="pane" id="ptext"><div class="list nav" id="groups" role="group" aria-label="Filter styles"></div><ul id="styles"></ul></div>
-<div class="pane" id="pimage"><div class="list"><div id="kinds" role="group" aria-label="Filter fonts"></div><div id="fonts"></div></div>
+<div class="pane" id="pimage"><div class="list"><label for="kind" class="lab">Font type</label><select id="kind"></select><div id="fonts"></div></div>
 <div class="stage" id="stage"><canvas id="cv" role="img"></canvas></div>
 <div class="set">
+<div><span class="lab" style="margin-bottom:6px">Font style</span><div class="seg" id="face" role="group" aria-label="Font style"></div></div>
 <div><span class="lab">Ink</span><div class="sw" id="inks"></div></div>
 <div><span class="lab">Background</span><div class="sw" id="bgs"></div></div>
 <div class="two"><label for="slant">Slant<input type="range" id="slant" min="-10" max="25"></label><label for="weight">Thickness<input type="range" id="weight" min="0" max="10"></label></div>
@@ -168,13 +182,20 @@ nav a:not(.brand,.pill){display:none}
 <div id="tpl"></div>
 </section>
 <section class="band wall" id="fonts-list">
-<div class="lead"><h2>Thirty scripts, from formal to freehand</h2><p>Choose a name to try it with your text.</p></div>
+<div class="lead" id="script"><h2>Script fonts, the heart of cursive</h2><p>Joined, flowing letters for names, invitations and signatures. Choose one to try it with your text.</p></div>
 <div id="wall"></div>
+</section>
+<section class="band" id="font-types">
+<div class="lead"><h2>Every other type of font</h2><p>Each card shows your own text. Tap one to open it in the studio and save it as an image.</p></div>
+<nav class="jump scroll" id="jump" aria-label="Font types"></nav>
+<div id="types"></div>
+<section class="type" id="font-styles"><div><h3>Regular, bold, italic and oblique</h3><p>Styles that work on every font here. Italic uses the font’s own slanted letters when it has them. Oblique leans the regular ones.</p></div><div class="cards" id="faces"></div></section>
 </section>
 <section class="band faq" id="questions">
 <h2>Good to know</h2>
 <div>
 <article><h3>Why does it paste without a font?</h3><p>Unicode includes separate script letters, first added for mathematics. The generator swaps each of your letters for its script twin, so the style travels with the text.</p></article>
+<article><h3>Why are some types image only?</h3><p>Unicode has text letters for script, serif, sans-serif, monospace, blackletter and a few display styles. It has none for slab serif, handwritten, stencil or pixel, so those save as pictures.</p></article>
 <article><h3>Why do some people see boxes?</h3><p>Their device or app has no drawing for those characters. Bold cursive and plain cursive are the most widely supported. Send yourself a test first.</p></article>
 <article><h3>Why do numbers stay the same?</h3><p>Unicode has no cursive digits. Bold cursive pairs with bold digits, and accented letters keep their accents.</p></article>
 <article><h3>When should I avoid it?</h3><p>Screen readers may skip these letters or read them one by one, and search may not match them. Keep names, links, hashtags and key details in ordinary text.</p></article>
@@ -183,7 +204,7 @@ nav a:not(.brand,.pill){display:none}
 </div>
 </section>
 </main>
-<footer class="band"><h2>Write something beautiful</h2><a class="pill" href="#studio">Open the studio</a><p>Cursive font generator. Script fonts from <a href="https://fonts.google.com" style="color:inherit">Google Fonts</a>.</p></footer>
+<footer class="band"><h2>Write something beautiful</h2><a class="pill" href="#studio">Open the studio</a><p>Cursive font generator. Fonts from <a href="https://fonts.google.com" style="color:inherit">Google Fonts</a>.</p></footer>
 <div id="toast" role="status" aria-live="polite"></div>
 <script>
 {
@@ -207,7 +228,7 @@ const wide=map(0xFF21,0xFF41,0xFF10);
 const conv=(t,f)=>[...t.normalize('NFD')].map(f).join('').normalize('NFC');
 const mark=(t,m)=>[...new Intl.Segmenter().segment(t)].map(s=>/\s/.test(s.segment)?s.segment:s.segment+m).join('');
 const wrap=(l,r,f)=>t=>l+conv(t,f)+r;
-const C='Cursive',D='Decorated',F='Other fancy';
+const C='Cursive',D='Decorated',SE='Serif',SA='Sans-serif',MO='Monospace',BL='Blackletter',DI='Display';
 const styles=[
 ['cursive','Cursive',C,t=>conv(t,script)],
 ['bold','Bold cursive',C,t=>conv(t,bold)],
@@ -221,19 +242,36 @@ const styles=[
 ['swirl','Swirl frame',D,wrap('꧁ ',' ꧂',bold)],
 ['leaf','Leaf ends',D,wrap('❧ ',' ☙',script)],
 ['quote','Corner quotes',D,wrap('『 ',' 』',script)],
-['bi','Bold italic',F,t=>conv(t,map(0x1D468,0x1D482,0x1D7CE))],
-['it','Italic',F,t=>conv(t,map(0x1D434,0x1D44E,0,{h:'ℎ'}))],
-['si','Clean italic',F,t=>conv(t,map(0x1D608,0x1D622,0))],
-['sb','Clean bold',F,t=>conv(t,map(0x1D5D4,0x1D5EE,0x1D7EC))],
-['fr','Gothic',F,t=>conv(t,map(0x1D504,0x1D51E,0,{C:'ℭ',H:'ℌ',I:'ℑ',R:'ℜ',Z:'ℨ'}))],
-['bf','Bold gothic',F,t=>conv(t,map(0x1D56C,0x1D586,0x1D7CE))],
-['ds','Outline',F,t=>conv(t,map(0x1D538,0x1D552,0x1D7D8,{C:'ℂ',H:'ℍ',N:'ℕ',P:'ℙ',Q:'ℚ',R:'ℝ',Z:'ℤ'}))],
-['sc','Small capitals',F,t=>conv(t,c=>/^[a-z]$/.test(c)?[...caps][c.charCodeAt(0)-97]:c)],
-['ci','Bubbles',F,t=>conv(t,c=>c==='0'?'⓪':/^[1-9]$/.test(c)?cp(0x245F+ +c):map(0x24B6,0x24D0,0)(c))],
-['wi','Wide',F,t=>conv(t,wide)]
+['sebo','Serif bold',SE,t=>conv(t,map(0x1D400,0x1D41A,0x1D7CE))],
+['it','Serif italic',SE,t=>conv(t,map(0x1D434,0x1D44E,0,{h:'ℎ'}))],
+['bi','Serif bold italic',SE,t=>conv(t,map(0x1D468,0x1D482,0x1D7CE))],
+['sare','Sans-serif regular',SA,t=>conv(t,map(0x1D5A0,0x1D5BA,0x1D7E2))],
+['sb','Sans-serif bold',SA,t=>conv(t,map(0x1D5D4,0x1D5EE,0x1D7EC))],
+['si','Sans-serif oblique',SA,t=>conv(t,map(0x1D608,0x1D622,0x1D7E2))],
+['sabo','Sans-serif bold oblique',SA,t=>conv(t,map(0x1D63C,0x1D656,0x1D7EC))],
+['mono','Monospace',MO,t=>conv(t,map(0x1D670,0x1D68A,0x1D7F6))],
+['fr','Blackletter',BL,t=>conv(t,map(0x1D504,0x1D51E,0,{C:'ℭ',H:'ℌ',I:'ℑ',R:'ℜ',Z:'ℨ'}))],
+['bf','Bold blackletter',BL,t=>conv(t,map(0x1D56C,0x1D586,0x1D7CE))],
+['ds','Outline',DI,t=>conv(t,map(0x1D538,0x1D552,0x1D7D8,{C:'ℂ',H:'ℍ',N:'ℕ',P:'ℙ',Q:'ℚ',R:'ℝ',Z:'ℤ'}))],
+['sc','Small capitals',DI,t=>conv(t,c=>/^[a-z]$/.test(c)?[...caps][c.charCodeAt(0)-97]:c)],
+['ci','Bubbles',DI,t=>conv(t,c=>c==='0'?'⓪':/^[1-9]$/.test(c)?cp(0x245F+ +c):map(0x24B6,0x24D0,0)(c))],
+['sq','Squares',DI,t=>conv(t,c=>map(0x1F130,0,0)(c.length>1?c:c.toUpperCase()))],
+['wi','Wide',DI,t=>conv(t,wide)]
 ];
 /* ---------- image fonts ---------- */
-const fonts=[['Great Vibes','Formal'],['Allura','Formal'],['Dancing Script','Casual'],['Sacramento','Signature'],['Pacifico','Brush'],['Parisienne','Formal'],['Mrs Saint Delafield','Signature'],['Alex Brush','Formal'],['Playwrite US Trad','School'],['Pinyon Script','Formal'],['Herr Von Muellerhoff','Signature'],['Kaushan Script','Brush'],['Tangerine','Formal'],['Mr Dafoe','Brush'],['Cedarville Cursive','School'],['Monsieur La Doulaise','Signature'],['Yellowtail','Brush'],['Style Script','Casual'],['Italianno','Formal'],['Homemade Apple','School'],['WindSong','Signature'],['Satisfy','Casual'],['Ballet','Formal'],['Lobster','Brush'],['Rouge Script','Formal'],['Caveat','Casual'],['League Script','School'],['Ephesis','Casual'],['Birthstone','Casual'],['Meddon','Signature']];
+const kinds=[
+['Script','Joined, flowing letters for names, invitations and signatures.',['Great Vibes','Allura','Dancing Script','Sacramento','Pacifico','Parisienne','Mrs Saint Delafield','Alex Brush','Pinyon Script','Herr Von Muellerhoff','Kaushan Script','Tangerine','Mr Dafoe','Monsieur La Doulaise','Yellowtail','Style Script','Italianno','WindSong','Satisfy','Ballet','Lobster','Rouge Script','Ephesis','Birthstone','Meddon']],
+['Handwritten','Everyday pen and marker writing, friendly and informal.',['Caveat','Playwrite US Trad','Cedarville Cursive','Homemade Apple','League Script','Patrick Hand','Shadows Into Light','Indie Flower','Permanent Marker']],
+['Serif','Small feet on each stroke. Classic for books, menus and elegant logos.',['Playfair Display','Cormorant Garamond','EB Garamond','Lora','Libre Baskerville','Cinzel']],
+['Sans-serif','Clean strokes with no feet. Modern and easy to read on screens.',['Montserrat','Poppins','Raleway','Josefin Sans','Outfit','Quicksand']],
+['Slab serif','Thick, square feet. Sturdy for headlines, packaging and signs.',['Roboto Slab','Arvo','Zilla Slab','Rokkitt','Josefin Slab','Alfa Slab One']],
+['Display','Made to be seen large, on posters, covers and titles.',['Abril Fatface','Bebas Neue','Righteous','Monoton','Limelight','Bungee']],
+['Monospace','Every letter takes the same width, like code or a typewriter.',['Space Mono','Courier Prime','JetBrains Mono','IBM Plex Mono','Special Elite','Cutive Mono']],
+['Blackletter','Medieval pen strokes for certificates, tattoos and band names.',['UnifrakturMaguntia','UnifrakturCook','Pirata One','Grenze Gotisch','New Rocker','Jacquard 24']],
+['Stencil','Broken strokes, as if sprayed through a cut-out.',['Stardos Stencil','Allerta Stencil','Black Ops One','Saira Stencil One','Sirin Stencil','Keania One']],
+['Pixel','Blocky letters from early screens and arcade games.',['Press Start 2P','VT323','Silkscreen','Pixelify Sans','DotGothic16','Jersey 10']]];
+const fonts=kinds.flatMap(([k,,f])=>f.map(n=>[n,k])), slug=k=>k.toLowerCase().replace(' ','-');
+const faces=[['Regular','regular'],['Bold','bold'],['Italic','italic'],['Oblique','oblique']];
 const inks=[['Wine','#6d0b28'],['Black','#17090d'],['Blue','#1b2fae'],['Copper','#a4583c'],['Blush','#f7d9d5'],['White','#ffffff']];
 const bgs=[['Transparent',''],['White','#ffffff'],['Blush','#f7d9d5'],['Wine','#3d0618'],['Black','#17090d']];
 const sizes=[['800px',800],['1600px',1600],['3200px',3200]];
@@ -243,7 +281,7 @@ const tpls=[['Signature','Amelia Hart','Mrs Saint Delafield','#17090d','#ffffff'
 ['Logo','Maison Lune','Allura','#f7d9d5','#3d0618',false,'clamp(32px,4.8vw,64px)'],
 ['Birthday','Happy\nbirthday','Pacifico','#ffffff','#b3203f',false,'clamp(28px,3.9vw,50px)'],
 ['Thank you','Thank you','Monsieur La Doulaise','#1d3557','#dfe7ee',false,'clamp(34px,4.8vw,64px)']];
-const S={text:'With love, Amelia',tab:'text',group:'All',fav:[],font:'Great Vibes',kind:'All',ink:'#6d0b28',bg:'#ffffff',slant:0,weight:0,flourish:true,size:1600,abc:'bold'};
+const S={text:'With love, Amelia',tab:'text',group:'All',fav:[],font:'Great Vibes',kind:'All',ink:'#6d0b28',bg:'#ffffff',face:'regular',slant:0,weight:0,flourish:true,size:1600,abc:'bold'};
 let undo=null,downloads=null,tick;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
 const toast=m=>{const t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tick);tick=setTimeout(()=>t.classList.remove('on'),2200)};
@@ -256,16 +294,22 @@ async function copy(t,what){
 
 /* ---------- build once ---------- */
 const heart='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.6a5 5 0 0 1 7.1-7l.7.8.7-.8a5 5 0 0 1 7.1 7z"/></svg>';
-$('styles').innerHTML=styles.map(([id,n])=>`<li data-id="${id}"><div><div class="u" tabindex="0" role="group" aria-label="${n}"></div><small>${n}</small></div><button class="star" aria-label="Save ${n}">${heart}</button><button class="line" aria-label="Copy ${n}">Copy</button></li>`).join('')+'<p id="none" hidden>Nothing saved yet. Tap the heart beside a style to keep it here.</p>';
+$('styles').innerHTML=styles.map(([id,n,g],i)=>(g===styles[i-1]?.[2]?'':`<li class="part" data-g="${g}"><h3>${g}</h3></li>`)+`<li data-id="${id}"><div><div class="u" tabindex="0" role="group" aria-label="${n}"></div><small>${n}</small></div><button class="star" aria-label="Save ${n}">${heart}</button><button class="line" aria-label="Copy ${n}">Copy</button></li>`).join('')+'<p id="none" hidden>Nothing saved yet. Tap the heart beside a style to keep it here.</p><p id="more">Handwritten, slab serif, stencil and pixel letters do not exist as text characters. <button data-kind="Handwritten">Make them as an image</button></p>';
+const rows=[...document.querySelectorAll('#styles li[data-id]')];
 $('fonts').innerHTML=fonts.map(([n,k])=>`<button data-f="${n}" data-k="${k}"><b style="font-family:'${n}',cursive"></b><small>${n}</small></button>`).join('');
-$('wall').innerHTML=fonts.map(([n])=>`<button data-f="${n}" style="font-family:'${n}',cursive">${n}</button>`).join('');
+$('wall').innerHTML=kinds[0][2].map(n=>`<button data-f="${n}" style="font-family:'${n}',cursive">${n}</button>`).join('');
+$('types').innerHTML=kinds.slice(1).map(([k,d,f])=>`<section class="type" id="${slug(k)}"><div><h3>${k} fonts</h3><p>${d}</p><button class="line" data-kind="${k}">Open in studio</button></div><div class="cards">${f.map(n=>`<button data-f="${n}"><b style="font-family:'${n}',serif"></b><small>${n}</small></button>`).join('')}</div></section>`).join('');
+$('jump').innerHTML=kinds.map(([k],i)=>`<a href="#${i?slug(k):'script'}">${k}</a>`).join('')+'<a href="#font-styles">Bold and italic</a>';
+$('faces').innerHTML=faces.map(([n,v])=>`<button data-v="${v}"><b class="${v}"></b><small>${n}</small></button>`).join('');
+$('kind').innerHTML=`<option value="All">All types (${fonts.length})</option>`+kinds.map(([k,,f])=>`<option value="${k}">${k} (${f.length})</option>`).join('');
 $('tpl').innerHTML=tpls.map(([n,t,f,c,b,,z],i)=>`<button data-i="${i}"><span style="font-family:'${f}',cursive;color:${c};background:${b};font-size:${z}${f==='Pacifico'?';line-height:1.45':''}">${t.replace('&','&amp;')}</span><em>${n}<i>${f}</i></em></button>`).join('');
 const chips=(el,list,key)=>{$(el).innerHTML=list.map(([n,v,c])=>`<button data-v="${v}">${n}${c?`<i>${c}</i>`:''}</button>`).join('');
   $(el).onclick=e=>{const b=e.target.closest('button');if(b){S[key]=typeof S[key]==='number'?+b.dataset.v:b.dataset.v;render()}}};
 const num=g=>styles.filter(s=>s[2]===g).length;
 chips('tabs',[['Copy text','text'],['Make image','image'],['Alphabet','abc']],'tab');
-chips('groups',[['All','All',styles.length],[C,C,num(C)],[D,D,num(D)],[F,F,num(F)],['Saved','Saved','0']],'group');
-chips('kinds',['All','Formal','Signature','Brush','Casual','School'].map(x=>[x,x]),'kind');
+chips('groups',[['All','All',styles.length],...[C,D,SE,SA,MO,BL,DI].map(g=>[g,g,num(g)]),['Saved','Saved','0']],'group');
+chips('face',faces,'face');
+$('kind').onchange=e=>{S.kind=e.target.value;render()};
 chips('sizes',sizes,'size');
 chips('abcw',[['Bold','bold'],['Regular','cursive']],'abc');
 const swatch=(el,list,key)=>{$(el).innerHTML=list.map(([n,v])=>`<button data-v="${v}" aria-label="${n}" title="${n}" style="--c:${v||'repeating-conic-gradient(#b9bfd6 0 25%,#fff 0 50%) 0 0/14px 14px'}"></button>`).join('')+`<input type="color" id="${key}pick" aria-label="Any colour" title="Any colour">`;
@@ -277,11 +321,11 @@ swatch('inks',inks,'ink');swatch('bgs',bgs,'bg');
 /* ---------- image ---------- */
 let job=0;
 async function draw(){
-  const me=++job,cv=$('cv'),text=S.text.trim()||'Your text',lines=text.split('\n'),Z=200,face=`${Z}px "${S.font}"`;
+  const me=++job,cv=$('cv'),text=S.text.trim()||'Your text',lines=text.split('\n'),Z=200,face=`${{bold:'bold ',italic:'italic '}[S.face]||''}${Z}px "${S.font}"`;
   try{await document.fonts.load(face,text)}catch{}
   if(me!==job)return;
-  const x=cv.getContext('2d'),fam=face+', cursive';x.font=fam;
-  const m=lines.map(l=>x.measureText(l)),st=S.weight*1.2,k=Math.tan(S.slant*Math.PI/180),gap=Z*1.25;
+  const x=cv.getContext('2d'),fam=face+', serif';x.font=fam;
+  const m=lines.map(l=>x.measureText(l)),st=S.weight*1.2,k=Math.tan((S.slant+(S.face==='oblique'?14:0))*Math.PI/180),gap=Z*1.25;
   const up=Math.max(m[0].actualBoundingBoxAscent,Z*.35),last=m.at(-1),down=Math.max(last.actualBoundingBoxDescent,Z*.1);
   const tw=Math.max(...m.map(a=>a.width),1),base=(lines.length-1)*gap;
   const L=Math.max(...m.map(a=>a.actualBoundingBoxLeft+(tw-a.width)/-2)),R=Math.max(...m.map(a=>a.actualBoundingBoxRight+(tw-a.width)/2));
@@ -319,13 +363,15 @@ function render(){
   $('clear').textContent=undo!==null?'Undo':'Clear';
   $('ptext').hidden=S.tab!=='text';$('pimage').hidden=S.tab!=='image';$('pabc').hidden=S.tab!=='abc';press('tabs',S.tab);
   const shown=S.text||'Your text';let n=0;
-  styles.forEach(([id,,g,f],i)=>{const li=$('styles').children[i],fav=S.fav.includes(id);
+  styles.forEach(([id,,g,f],i)=>{const li=rows[i],fav=S.fav.includes(id);
     li.querySelector('.u').textContent=f(shown);li.querySelector('.star').setAttribute('aria-pressed',fav);
     li.hidden=!(S.group==='All'||S.group===g||S.group==='Saved'&&fav);n+=!li.hidden});
-  $('none').hidden=n>0;$('groups').lastChild.lastChild.textContent=S.fav.length;
-  const one=shown.trim().split('\n')[0].slice(0,22);
+  $('none').hidden=n>0;$('more').hidden=S.group!=='All';
+  document.querySelectorAll('.part').forEach(p=>p.hidden=S.group==='Saved'?!styles.some(s=>s[2]===p.dataset.g&&S.fav.includes(s[0])):S.group!=='All'&&S.group!==p.dataset.g);
+  $('groups').lastChild.lastChild.textContent=S.fav.length;
+  const one=shown.trim().split('\n')[0].slice(0,22);document.querySelectorAll('#types b,#faces b').forEach(b=>b.textContent=one);
   for(const b of $('fonts').children){b.firstChild.textContent=one;b.hidden=S.kind!=='All'&&b.dataset.k!==S.kind;b.setAttribute('aria-pressed',b.dataset.f===S.font)}
-  press('groups',S.group);press('kinds',S.kind);press('sizes',S.size);press('abcw',S.abc);press('inks',S.ink);press('bgs',S.bg);
+  press('groups',S.group);$('kind').value=S.kind;press('face',S.face);press('sizes',S.size);press('abcw',S.abc);press('inks',S.ink);press('bgs',S.bg);
   $('inkpick').value=S.ink;$('bgpick').value=S.bg||'#ffffff';$('slant').value=S.slant;$('weight').value=S.weight;$('flourish').setAttribute('aria-pressed',S.flourish);
   $('stage').classList.toggle('clear',!S.bg);$('stage').style.setProperty('--stage',S.bg||'#fff');
   const f=S.abc==='bold'?bold:script;
@@ -334,7 +380,7 @@ function render(){
 
 /* ---------- events ---------- */
 const set=(v,u=null)=>{undo=u;S.text=v;render()};
-const studio=()=>{S.tab='image';S.kind='All';render();$('studio').scrollIntoView();
+const studio=(kind='All')=>{S.tab='image';S.kind=kind;render();$('studio').scrollIntoView();
   const b=[...$('fonts').children].find(b=>b.dataset.f===S.font),l=b.closest('.list');l.scrollTop=b.offsetTop-l.offsetTop-80;$('fonts').scrollLeft=b.offsetLeft-$('fonts').offsetLeft-20};
 $('text').oninput=e=>set(e.target.value);
 $('clear').onclick=()=>{undo!==null?set(undo):S.text&&set('',S.text);$('text').focus()};
@@ -346,8 +392,11 @@ $('styles').onclick=e=>{const b=e.target.closest('button');if(!b)return;
   else copy(S.text&&s[3](S.text),s[1])};
 $('fonts').onclick=e=>{const b=e.target.closest('button');if(b){S.font=b.dataset.f;render()}};
 $('wall').onclick=e=>{const b=e.target.closest('button');if(b){S.font=b.dataset.f;studio()}};
+for(const el of[$('types'),$('more')])el.onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.kind;
+  S.font=b.dataset.f||kinds.find(x=>x[0]===k)[2][0];studio(k||fonts.find(f=>f[0]===S.font)[1])};
+$('faces').onclick=e=>{const b=e.target.closest('button');if(b){Object.assign(S,{face:b.dataset.v,font:'Playfair Display',slant:0});studio('Serif')}};
 $('tpl').onclick=e=>{const b=e.target.closest('button');if(!b)return;const [,t,f,c,g,l]=tpls[b.dataset.i];
-  if(S.text!==t)undo=S.text||null;Object.assign(S,{text:t,font:f,ink:c,bg:g,flourish:l,slant:0,weight:0});studio()};
+  if(S.text!==t)undo=S.text||null;Object.assign(S,{text:t,font:f,ink:c,bg:g,flourish:l,face:'regular',slant:0,weight:0});studio()};
 $('abc').onclick=e=>{const b=e.target.closest('button');if(b)copy(b.dataset.c,b.dataset.c)};
 for(const k of['slant','weight'])$(k).oninput=e=>{S[k]=+e.target.value;draw();save()};
 $('flourish').onclick=()=>{S.flourish=!S.flourish;render()};
@@ -377,6 +426,7 @@ document.fonts.ready.then(grow);
 /* ---------- start ---------- */
 const start=d=>{let old=null;try{old=JSON.parse(localStorage.getItem(KEY))}catch{}
   for(const src of[old,d])if(src)for(const k in S)if(typeof src[k]===typeof S[k])S[k]=src[k];
+  if(!kinds.some(k=>k[0]===S.kind))S.kind='All';if(S.group!=='Saved'&&!styles.some(s=>s[2]===S.group))S.group='All';
   render()};
 const hot=window.claude?.hot;hot?.snapshot?.(()=>S);
 hot?.ready?hot.ready(start):start(hot?.data);
