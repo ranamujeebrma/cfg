@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/card-maker.CN7SfYIk.js","_astro/dom.ByhhnwFX.js","_astro/fonts.DZE3y8rL.js"])))=>i.map(i=>d[i]);
+import{t}from"./preload-helper.DujfdzVc.js";var e=document.getElementById(`cards`);e&&new IntersectionObserver((e,n)=>{e.some(t=>t.isIntersecting)&&(n.disconnect(),t(()=>import(`./card-maker.CN7SfYIk.js`),__vite__mapDeps([0,1,2])))},{rootMargin:`800px`}).observe(e);

@@ -1,0 +1,1 @@
+export{r as copy,a as fontsReady}from"./dom.ByhhnwFX.js";

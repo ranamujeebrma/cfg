@@ -1,0 +1,1 @@
+import{r}from"./shared.SrBiSjxE.js";var t=document.querySelector(`#grid-word`);t.addEventListener(`input`,()=>{let n=t.value.trim()||`Amelia`;document.querySelectorAll(`[data-word]`).forEach(t=>{let{uni:e,left:i,right:a}=t.dataset;t.textContent=`${i}${e?r(n,e):n}${a}`})});

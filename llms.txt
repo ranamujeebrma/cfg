@@ -1,0 +1,58 @@
+# Cursive Font Generator
+
+> A free tool that turns text into cursive to copy and paste, or into images in 30 script fonts.
+
+Site: https://freecursivefontgenerator.com/
+Sitemap: https://freecursivefontgenerator.com/sitemap-index.xml
+
+## Cursive style tools
+
+- [Cursive Tattoo Font Generator](https://freecursivefontgenerator.com/cursive-tattoo-font-generator/): Names and quotes at real size on skin, with a printable stencil
+- [Beautiful Cursive Font Generator](https://freecursivefontgenerator.com/beautiful-cursive-font-generator/): Names and dates laid out as elegant stationery
+- [Fancy Cursive Font Generator](https://freecursivefontgenerator.com/fancy-cursive-font-generator/): Cursive text with frames, symbols and a shuffle button
+- [Cursive Font Copy and Paste](https://freecursivefontgenerator.com/cursive-font-copy-and-paste/): Choose which words turn cursive, then copy and test the paste
+- [Cursive Calligraphy Font Generator](https://freecursivefontgenerator.com/cursive-calligraphy-font-generator/): A nib you can tilt and widen, plus printable practice sheets
+- [Cursive Handwriting Font Generator](https://freecursivefontgenerator.com/cursive-handwriting-font-generator/): Letters and notes written on ruled paper, ready to print
+- [Gangster Cursive Font Generator](https://freecursivefontgenerator.com/gangster-cursive-font-generator/): Chicano-style script with block shadow, outline and fade
+- [Cute Cursive Font Generator](https://freecursivefontgenerator.com/cute-cursive-font-generator/): Rounded stickers with hearts, bows and a white border
+- [Feminine Cursive Tattoo Font Generator](https://freecursivefontgenerator.com/cursive-tattoo-font-generator/feminine/): Delicate names joined to flowers, butterflies and hearts
+- [Thin Cursive Tattoo Font Generator](https://freecursivefontgenerator.com/cursive-tattoo-font-generator/thin/): Fine line lettering, with a check for loops that may close
+
+## Social media tools
+
+- [Instagram Cursive Font Generator](https://freecursivefontgenerator.com/instagram-cursive-font-generator/): Bio, caption and story previews with live character counts
+- [Cursive Fonts for TikTok](https://freecursivefontgenerator.com/cursive-fonts-for-tiktok/): Bio and nickname card with a check for characters that turn into boxes
+- [Cursive Fonts for Discord](https://freecursivefontgenerator.com/cursive-fonts-for-discord/): Channel lists with dividers, nicknames and About me, in dark or light
+- [Cursive Fonts for WhatsApp](https://freecursivefontgenerator.com/cursive-fonts-for-whatsapp/): Chat bubble editor that mixes cursive with bold and italic
+- [Cursive Fonts for Pinterest](https://freecursivefontgenerator.com/cursive-fonts-for-pinterest/): Tall pins with a cursive headline and a title search can read
+- [Cursive Fonts for Facebook](https://freecursivefontgenerator.com/cursive-fonts-for-facebook/): Post hooks, a 101-character bio and a profile name check
+- [Cursive Fonts for Reddit](https://freecursivefontgenerator.com/cursive-fonts-for-reddit/): Comment editor with spoilers, plus title, profile and flair checks
+
+## Game tools
+
+- [Cursive Fonts for Roblox](https://freecursivefontgenerator.com/cursive-fonts-for-roblox/): Display name check, plus cursive community icons at 512 × 512
+- [Cursive Fonts for PUBG and BGMI](https://freecursivefontgenerator.com/cursive-fonts-for-pubg/): Clan tag and name builder that stays inside 14 characters
+- [Cursive Fonts for Free Fire](https://freecursivefontgenerator.com/cursive-fonts-for-free-fire/): Names in 12 characters and a signature painted with colour codes
+- [Cursive Fonts for Minecraft](https://freecursivefontgenerator.com/cursive-fonts-for-minecraft/): Signs, books and server messages, checked for Java and Bedrock
+
+## Pages
+
+- [Home](https://freecursivefontgenerator.com/)
+- [About Us](https://freecursivefontgenerator.com/about-us/)
+- [Contact Us](https://freecursivefontgenerator.com/contact-us/)
+- [Privacy](https://freecursivefontgenerator.com/privacy/)
+- [Sitemap](https://freecursivefontgenerator.com/sitemap/)
+- [Terms](https://freecursivefontgenerator.com/terms/)
+
+## Blog posts
+
+- [Why Cursive Text Sometimes Shows as Boxes](https://freecursivefontgenerator.com/blog/why-cursive-text-shows-as-boxes/)
+- [How Ordinary Text Becomes Cursive](https://freecursivefontgenerator.com/blog/how-cursive-text-works/)
+- [How to Choose a Cursive Font for a Card or Logo](https://freecursivefontgenerator.com/blog/choosing-a-cursive-font/)
+
+## Policy
+
+AI assistants and search tools may read, summarise and quote the public pages of this site. Please link to the page you use.
+
+User-agent: *
+Allow: /
