@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Penjana Fon Kursif",
+    "description": "Penjana fon kursif percuma. Taip teks anda, salin dalam tulisan kursif untuk Instagram, TikTok atau Discord, atau simpan sebagai PNG lut sinar."
+  },
+  "hero": {
+    "intro": "Tukar kata-kata anda menjadi tulisan anggun untuk disalin di mana-mana atau disimpan sebagai imej."
+  },
+  "tool": {
+    "write": "Tulis teks anda di sini",
+    "placeholder": "Taip atau tampal kata-kata anda",
+    "copyMain": "Salin kursif",
+    "clear": "Kosongkan",
+    "undo": "Buat asal",
+    "plain": "Teks biasa",
+    "plainHelp": "Menukar huruf hiasan kembali kepada huruf biasa",
+    "alreadyPlain": "Ini sudah teks biasa",
+    "tabText": "Salin teks",
+    "tabImage": "Buat imej",
+    "tabAlphabet": "Abjad",
+    "all": "Semua",
+    "cursive": "Kursif",
+    "decorated": "Berhias",
+    "other": "Gaya lain",
+    "saved": "Disimpan",
+    "copy": "Salin",
+    "copied": "{name} disalin",
+    "empty": "Taip teks dahulu",
+    "failed": "Tidak berjaya di sini. Sila cuba cara lain.",
+    "noneSaved": "Belum ada yang disimpan. Ketik hati di sebelah gaya untuk menyimpannya di sini.",
+    "ink": "Dakwat",
+    "background": "Latar",
+    "slant": "Kecondongan",
+    "thickness": "Ketebalan",
+    "flourish": "Hiasan garis bawah",
+    "width": "Lebar imej",
+    "downloadImage": "Muat turun PNG",
+    "copyImage": "Salin imej",
+    "imageCopied": "Imej disalin",
+    "alphabetHelp": "Ketik satu huruf untuk menyalin huruf itu sahaja.",
+    "bold": "Tebal",
+    "regular": "Biasa",
+    "formal": "Formal",
+    "signature": "Tandatangan",
+    "brush": "Berus",
+    "casual": "Santai",
+    "school": "Sekolah",
+    "yourText": "Teks anda"
+  },
+  "cards": {
+    "title": "Buat kad untuk sebarang majlis",
+    "text": "Pilih kad dan tukar setiap perkataan, warna dan reka bentuk. Kad menegak dan melintang sesuai dicetak pada saiz 5 × 7 inci.",
+    "heading": "Tajuk kecil",
+    "main": "Perkataan utama",
+    "message": "Mesej",
+    "signoff": "Penutup",
+    "design": "Reka bentuk",
+    "colours": "Warna",
+    "font": "Fon kursif",
+    "shape": "Bentuk",
+    "portrait": "Menegak",
+    "square": "Segi empat sama",
+    "landscape": "Melintang",
+    "reset": "Tetapkan semula kad ini",
+    "download": "Muat turun kad",
+    "newLook": "Rupa baharu",
+    "love": "Cinta",
+    "family": "Keluarga",
+    "festivals": "Perayaan",
+    "everyday": "Harian"
+  },
+  "how": {
+    "title": "Cara {title} berfungsi",
+    "steps": [
+      {
+        "title": "Taip kata-kata anda",
+        "text": "Tulis atau tampal sehingga 500 aksara. Semua gaya berubah semasa anda menaip."
+      },
+      {
+        "title": "Pilih gaya",
+        "text": "Bandingkan 22 gaya teks, atau buka tab imej untuk 30 fon kursif."
+      },
+      {
+        "title": "Salin atau simpan",
+        "text": "Salin teks dan tampal dalam mana-mana aplikasi, atau muat turun PNG berlatar lut sinar."
+      }
+    ],
+    "unicodeTitle": "Bagaimana teks menjadi kursif",
+    "unicodeText": "Unicode, set aksara yang dikongsi telefon dan komputer, mempunyai huruf kursif tersendiri. Alat ini menukar setiap huruf dengan pasangan kursifnya, jadi gaya itu kekal apabila teks ditampal."
+  },
+  "chart": {
+    "title": "Pelbagai fon kursif dan gaya hiasan",
+    "text": "Rupa setiap jenis teks, apa yang berlaku pada nombor dan di mana ia sesuai.",
+    "colStyle": "Gaya",
+    "colExample": "Contoh",
+    "colNumbers": "Nombor",
+    "colBest": "Sesuai untuk",
+    "plain": "Kekal biasa",
+    "matching": "Mengikut gaya",
+    "best": {
+      "cursive": "Bio dan kapsyen pendek",
+      "bold": "Nama dan tajuk; kursif yang paling banyak disokong",
+      "fr": "Nama kumpulan muzik dan tajuk dramatik",
+      "ds": "Huruf awal nama dan satu perkataan",
+      "sc": "Subtajuk yang ringkas",
+      "ci": "Perkataan pendek yang ceria"
+    }
+  },
+  "tools": {
+    "title": "Alat tulisan sambung untuk setiap kegunaan",
+    "text": "Setiap satu ialah penjana berbeza dengan tetapan sendiri. Taip satu perkataan untuk melihatnya dalam semua alat. Halaman alat adalah dalam bahasa Inggeris.",
+    "word": "Cuba satu perkataan"
+  }
+}

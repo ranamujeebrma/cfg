@@ -1,0 +1,42 @@
+---
+import { tools } from 'src/tools';
+import { contactOpen } from 'src/config/contact';
+import TextPage from 'theme/layouts/TextPage.astro';
+---
+
+<TextPage
+  title="About Us"
+  description="What the cursive font generator does, how it is made and where its fonts come from."
+  intro="A free tool for writing in cursive, anywhere you can paste text."
+>
+  <div class="prose">
+    <p>
+      Cursive Font Generator turns ordinary typing into script. You can copy the result into a bio, a caption or a chat, or
+      save it as an image when the lettering itself matters.
+    </p>
+    <h2>What you can do here</h2>
+    <ul>
+      <li>Copy your words in 22 text styles, including cursive, bold cursive, gothic and outline.</li>
+      <li>Draw them in 30 script fonts and save a PNG up to 3,200 pixels wide, with a transparent background if you need one.</li>
+      <li>
+        Use <a href="/#tools">{tools.length} smaller tools</a> made for one job each, such as tattoo lettering at real size,
+        handwritten pages, Discord channel lists and Minecraft signs.
+      </li>
+      <li>
+        Start from 27 cards on the <a href="/beautiful-cursive-font-generator/">beautiful cursive page</a>, for weddings,
+        birthdays, festivals and everyday notes, and change every word.
+      </li>
+    </ul>
+    <h2>How it is made</h2>
+    <p>
+      The conversion and the drawing both happen in your browser. The words you type in the tool are not sent to us. There is
+      no account to create and no watermark on what you save.
+    </p>
+    <h2>Where the fonts come from</h2>
+    <p>
+      The image fonts are served by <a href="https://fonts.google.com">Google Fonts</a> and belong to their designers. The
+      copyable letters are part of Unicode, the standard that phones and computers use for text.
+    </p>
+    {contactOpen && <p>Spotted a mistake or missing a style? <a href="/contact-us/">Contact us</a>.</p>}
+  </div>
+</TextPage>

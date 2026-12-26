@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Generatore di font corsivi",
+    "description": "Generatore di font corsivi gratis. Scrivi il testo, copialo in corsivo per Instagram, TikTok o Discord, oppure salvalo come PNG trasparente in 30 font."
+  },
+  "hero": {
+    "intro": "Trasforma le tue parole in una scrittura elegante da copiare ovunque o salvare come immagine."
+  },
+  "tool": {
+    "write": "Scrivi qui il tuo testo",
+    "placeholder": "Scrivi o incolla le tue parole",
+    "copyMain": "Copia in corsivo",
+    "clear": "Cancella",
+    "undo": "Annulla",
+    "plain": "Testo semplice",
+    "plainHelp": "Riporta le lettere decorate a lettere normali",
+    "alreadyPlain": "Questo testo è già semplice",
+    "tabText": "Copia testo",
+    "tabImage": "Crea immagine",
+    "tabAlphabet": "Alfabeto",
+    "all": "Tutti",
+    "cursive": "Corsivo",
+    "decorated": "Decorato",
+    "other": "Altri stili",
+    "saved": "Salvati",
+    "copy": "Copia",
+    "copied": "{name} copiato",
+    "empty": "Scrivi prima un testo",
+    "failed": "Qui non ha funzionato. Prova in un altro modo.",
+    "noneSaved": "Non hai ancora salvato nulla. Tocca il cuore accanto a uno stile per tenerlo qui.",
+    "ink": "Inchiostro",
+    "background": "Sfondo",
+    "slant": "Inclinazione",
+    "thickness": "Spessore",
+    "flourish": "Svolazzo sotto il testo",
+    "width": "Larghezza immagine",
+    "downloadImage": "Scarica PNG",
+    "copyImage": "Copia immagine",
+    "imageCopied": "Immagine copiata",
+    "alphabetHelp": "Tocca una lettera per copiare solo quella.",
+    "bold": "Grassetto",
+    "regular": "Normale",
+    "formal": "Formale",
+    "signature": "Firma",
+    "brush": "Pennello",
+    "casual": "Informale",
+    "school": "Scuola",
+    "yourText": "Il tuo testo"
+  },
+  "cards": {
+    "title": "Crea un biglietto per ogni occasione",
+    "text": "Scegli un biglietto e cambia ogni parola, colore e disegno. I formati verticale e orizzontale si stampano a 5 × 7 pollici.",
+    "heading": "Titolo piccolo",
+    "main": "Testo principale",
+    "message": "Messaggio",
+    "signoff": "Saluto finale",
+    "design": "Disegno",
+    "colours": "Colori",
+    "font": "Font corsivo",
+    "shape": "Formato",
+    "portrait": "Verticale",
+    "square": "Quadrato",
+    "landscape": "Orizzontale",
+    "reset": "Ripristina il biglietto",
+    "download": "Scarica biglietto",
+    "newLook": "Nuovo stile",
+    "love": "Amore",
+    "family": "Famiglia",
+    "festivals": "Feste",
+    "everyday": "Ogni giorno"
+  },
+  "how": {
+    "title": "Come funziona il {title}",
+    "steps": [
+      {
+        "title": "Scrivi le tue parole",
+        "text": "Scrivi o incolla fino a 500 caratteri. Ogni stile si aggiorna mentre scrivi."
+      },
+      {
+        "title": "Scegli uno stile",
+        "text": "Confronta 22 stili di testo o apri la scheda immagine per vedere 30 font corsivi."
+      },
+      {
+        "title": "Copia o salva",
+        "text": "Copia il testo e incollalo in qualsiasi app, oppure scarica un PNG con sfondo trasparente."
+      }
+    ],
+    "unicodeTitle": "Come il testo diventa corsivo",
+    "unicodeText": "Unicode, l’insieme di caratteri comune a telefoni e computer, contiene lettere corsive a sé. Lo strumento sostituisce ogni lettera con la sua gemella corsiva, quindi lo stile resta quando incolli il testo."
+  },
+  "chart": {
+    "title": "Diversi font corsivi e stili decorativi",
+    "text": "Che aspetto ha ogni tipo di testo, cosa succede ai numeri e dove rende meglio.",
+    "colStyle": "Stile",
+    "colExample": "Esempio",
+    "colNumbers": "Numeri",
+    "colBest": "Adatto a",
+    "plain": "Restano normali",
+    "matching": "Seguono lo stile",
+    "best": {
+      "cursive": "Bio e didascalie brevi",
+      "bold": "Nomi e titoli; il corsivo più supportato",
+      "fr": "Nomi di band e titoli d’effetto",
+      "ds": "Iniziali e parole singole",
+      "sc": "Sottotitoli discreti",
+      "ci": "Parole brevi e giocose"
+    }
+  },
+  "tools": {
+    "title": "Uno strumento corsivo per ogni uso",
+    "text": "Ognuno è un generatore diverso, con le proprie impostazioni. Scrivi una parola per vederla in tutti. Le pagine sono in inglese.",
+    "word": "Prova una parola"
+  }
+}

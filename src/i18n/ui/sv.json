@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Skrivstilsgenerator",
+    "description": "Gratis skrivstilsgenerator. Skriv din text, kopiera den i skrivstil till Instagram, TikTok eller Discord, eller spara den som transparent PNG i 30 typsnitt."
+  },
+  "hero": {
+    "intro": "Gör dina ord till elegant skrivstil att kopiera vart du vill eller spara som bild."
+  },
+  "tool": {
+    "write": "Skriv din text här",
+    "placeholder": "Skriv eller klistra in dina ord",
+    "copyMain": "Kopiera skrivstil",
+    "clear": "Rensa",
+    "undo": "Ångra",
+    "plain": "Vanlig text",
+    "plainHelp": "Gör dekorerade bokstäver vanliga igen",
+    "alreadyPlain": "Det här är redan vanlig text",
+    "tabText": "Kopiera text",
+    "tabImage": "Skapa bild",
+    "tabAlphabet": "Alfabet",
+    "all": "Alla",
+    "cursive": "Skrivstil",
+    "decorated": "Dekorerad",
+    "other": "Andra stilar",
+    "saved": "Sparade",
+    "copy": "Kopiera",
+    "copied": "{name} kopierad",
+    "empty": "Skriv en text först",
+    "failed": "Det gick inte här. Prova på ett annat sätt.",
+    "noneSaved": "Inget sparat än. Tryck på hjärtat bredvid en stil för att spara den här.",
+    "ink": "Bläck",
+    "background": "Bakgrund",
+    "slant": "Lutning",
+    "thickness": "Tjocklek",
+    "flourish": "Understruken sväng",
+    "width": "Bildens bredd",
+    "downloadImage": "Ladda ner PNG",
+    "copyImage": "Kopiera bild",
+    "imageCopied": "Bilden är kopierad",
+    "alphabetHelp": "Tryck på en bokstav för att kopiera bara den.",
+    "bold": "Fet",
+    "regular": "Normal",
+    "formal": "Formell",
+    "signature": "Signatur",
+    "brush": "Pensel",
+    "casual": "Ledig",
+    "school": "Skola",
+    "yourText": "Din text"
+  },
+  "cards": {
+    "title": "Gör ett kort för alla tillfällen",
+    "text": "Välj ett kort och ändra varje ord, färg och mönster. Stående och liggande kort är anpassade för utskrift i 5 × 7 tum.",
+    "heading": "Liten rubrik",
+    "main": "Huvudtext",
+    "message": "Meddelande",
+    "signoff": "Avslutning",
+    "design": "Mönster",
+    "colours": "Färger",
+    "font": "Typsnitt i skrivstil",
+    "shape": "Format",
+    "portrait": "Stående",
+    "square": "Kvadrat",
+    "landscape": "Liggande",
+    "reset": "Återställ kortet",
+    "download": "Ladda ner kort",
+    "newLook": "Ny stil",
+    "love": "Kärlek",
+    "family": "Familj",
+    "festivals": "Högtider",
+    "everyday": "Vardag"
+  },
+  "how": {
+    "title": "Så fungerar {title}",
+    "steps": [
+      {
+        "title": "Skriv dina ord",
+        "text": "Skriv eller klistra in upp till 500 tecken. Alla stilar ändras medan du skriver."
+      },
+      {
+        "title": "Välj en stil",
+        "text": "Jämför 22 textstilar eller öppna bildfliken för 30 typsnitt i skrivstil."
+      },
+      {
+        "title": "Kopiera eller spara",
+        "text": "Kopiera texten och klistra in den i valfri app, eller ladda ner en PNG med genomskinlig bakgrund."
+      }
+    ],
+    "unicodeTitle": "Så blir text till skrivstil",
+    "unicodeText": "Unicode, teckenuppsättningen som telefoner och datorer delar, har egna bokstäver i skrivstil. Verktyget byter varje bokstav mot sin motsvarighet, så stilen följer med när du klistrar in texten."
+  },
+  "chart": {
+    "title": "Olika skrivstilar och dekorativa stilar",
+    "text": "Hur varje sorts text ser ut, vad som händer med siffror och var den passar.",
+    "colStyle": "Stil",
+    "colExample": "Exempel",
+    "colNumbers": "Siffror",
+    "colBest": "Passar till",
+    "plain": "Förblir vanliga",
+    "matching": "Följer stilen",
+    "best": {
+      "cursive": "Korta presentationer och bildtexter",
+      "bold": "Namn och rubriker; den skrivstil som stöds bäst",
+      "fr": "Bandnamn och dramatiska titlar",
+      "ds": "Initialer och enstaka ord",
+      "sc": "Diskreta underrubriker",
+      "ci": "Lekfulla korta ord"
+    }
+  },
+  "tools": {
+    "title": "Ett skrivstilsverktyg för varje ändamål",
+    "text": "Vart och ett är en egen generator med egna inställningar. Skriv ett ord för att se det i alla. Sidorna är på engelska.",
+    "word": "Prova ett ord"
+  }
+}

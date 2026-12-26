@@ -1,0 +1,29 @@
+{
+  "title": "Warto wiedzieć",
+  "items": [
+    {
+      "question": "Czy to jest darmowe?",
+      "answer": "Tak. Bez zakładania konta, bez znaku wodnego i bez opłat."
+    },
+    {
+      "question": "Jak skopiować i wkleić pismo odręczne?",
+      "answer": "Wpisz słowa, naciśnij Kopiuj obok wybranego stylu i wklej tekst w opisie profilu, podpisie lub wiadomości."
+    },
+    {
+      "question": "Dlaczego niektórzy widzą kwadraty?",
+      "answer": "Ich urządzenie lub aplikacja nie ma rysunku tych znaków. Najlepiej obsługiwane jest pogrubione pismo. Najpierw wyślij próbę do siebie albo użyj obrazu."
+    },
+    {
+      "question": "Z jakimi alfabetami to działa?",
+      "answer": "Style do kopiowania obejmują litery od A do Z i zachowują większość znaków diakrytycznych. Litera ł oraz inne alfabety pozostają bez zmian."
+    },
+    {
+      "question": "Czy mogę używać obrazów komercyjnie?",
+      "answer": "Kroje na obrazach pochodzą z Google Fonts i mają otwarte licencje, które pozwalają na użytek komercyjny. Przed rejestracją logo sprawdź stronę danego kroju."
+    },
+    {
+      "question": "Czy mój tekst jest gdzieś wysyłany?",
+      "answer": "Nie. Wszystko dzieje się w przeglądarce, która pamięta ostatni tekst tylko na tym urządzeniu."
+    }
+  ]
+}

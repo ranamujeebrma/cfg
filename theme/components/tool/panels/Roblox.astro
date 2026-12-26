@@ -1,0 +1,163 @@
+---
+import Chips from 'theme/components/tool/Chips.astro';
+import type { Generator } from 'theme/generators/spec';
+
+const { controls, fonts = [] } = Astro.props.spec as Generator;
+---
+
+<div class="work duo">
+  <div class="fields">
+    <div data-view="name" class="report">
+      <h2>Letter by letter</h2>
+      <div id="rb-chars" class="box-list"></div>
+      <p id="verdict" aria-live="polite"></p>
+    </div>
+    <div data-view="name">
+      <span class="lab">Plain names with some style</span>
+      <div id="rb-ideas" class="tap-list"></div>
+    </div>
+    <div data-view="icon">
+      <span class="lab">Cursive font</span>
+      <div class="chips" role="group" aria-label="Cursive font" data-chips="font">
+        {
+          fonts.map(([font]) => (
+            <button type="button" data-v={font} style={`font-family:'${font}',cursive;font-size:20px`}>
+              {font}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+    {controls.map((control) => <Chips control={control} />)}
+    <div class="room" id="meter" aria-live="polite"></div>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="main" data-act="save" data-view="icon">Download icon</button>
+      <button type="button" class="main" data-act="copy" data-when="view:name,group">Copy plain name</button>
+    </div>
+  </div>
+  <div class="view" aria-label="Preview">
+    <div class="rb">
+      <div data-view="name" class="rb-world">
+        <p id="rb-tag"></p>
+        <div class="rb-body" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div data-view="icon" class="rb-icons">
+        <canvas id="rb-icon" width="512" height="512" role="img" aria-label="Community icon"></canvas>
+        <p><canvas id="rb-small" width="150" height="150" aria-hidden="true"></canvas><span><b>Moonlight Builders</b>1,204 members</span></p>
+      </div>
+      <div data-view="group" class="rb-about">
+        <h2>Moonlight Builders</h2>
+        <p class="rb-dim">About</p>
+        <p id="rb-group" class="uni-text rb-line"></p>
+        <p>Building nights are Friday and Sunday. Be kind, share your bricks, and read the rules before you join.</p>
+      </div>
+    </div>
+    <p class="muted">An illustration. The app may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .rb {
+    width: min(100%, 400px);
+    min-height: 400px;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #1d2026;
+    color: #f2f3f5;
+  }
+  .rb-world {
+    display: grid;
+    justify-items: center;
+    align-content: end;
+    gap: 10px;
+    height: 400px;
+    padding-bottom: 46px;
+    background: linear-gradient(#8fd0f2 0 66%, #6fbf5b 66%);
+  }
+  #rb-tag {
+    max-width: 94%;
+    font-size: 24px;
+    font-weight: 700;
+    color: #fff;
+    text-shadow:
+      0 0 3px #000,
+      0 1px 3px #000;
+    overflow-wrap: anywhere;
+  }
+  .rb-body {
+    display: grid;
+    grid-template: 52px 78px 74px / 36px 38px 38px 36px;
+    gap: 2px;
+  }
+  .rb-body i {
+    border-radius: 5px;
+    background: #f3c9a0;
+  }
+  .rb-body i:nth-child(1) {
+    grid-area: 1/2/2/4;
+    width: 56px;
+    justify-self: center;
+    border-radius: 14px;
+  }
+  .rb-body i:nth-child(2) {
+    grid-area: 2/1;
+  }
+  .rb-body i:nth-child(3) {
+    grid-area: 2/2/3/4;
+    background: #b8244d;
+  }
+  .rb-body i:nth-child(4) {
+    grid-area: 2/4;
+  }
+  .rb-body i:nth-child(5) {
+    grid-area: 3/2;
+    background: #3a2c4f;
+  }
+  .rb-body i:nth-child(6) {
+    grid-area: 3/3;
+    background: #3a2c4f;
+  }
+  .rb-icons {
+    display: grid;
+    gap: 22px;
+    justify-items: center;
+    padding: 30px 20px;
+  }
+  .rb-icons > canvas {
+    width: min(100%, 250px);
+    height: auto;
+    border-radius: 18px;
+  }
+  .rb-icons p {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    font-size: 15px;
+  }
+  .rb-icons p canvas {
+    width: 58px;
+    height: 58px;
+    border-radius: 10px;
+  }
+  .rb-icons b {
+    display: block;
+    font-size: 17px;
+  }
+  .rb-about {
+    padding: 28px 24px;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  .rb-about h2 {
+    font: 700 25px var(--font-sans);
+  }
+  .rb-dim {
+    margin: 14px 0 6px;
+    color: #b4b9c4;
+  }
+  .rb-line {
+    margin-bottom: 10px;
+    font-size: 23px;
+    overflow-wrap: anywhere;
+  }
+</style>

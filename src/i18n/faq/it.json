@@ -1,0 +1,29 @@
+{
+  "title": "Buono a sapersi",
+  "items": [
+    {
+      "question": "È gratis?",
+      "answer": "Sì. Nessun account da creare, nessuna filigrana e nessun costo."
+    },
+    {
+      "question": "Come copio e incollo un font corsivo?",
+      "answer": "Scrivi le parole, premi Copia accanto allo stile che preferisci e incolla il testo nella bio, nella didascalia o nel messaggio."
+    },
+    {
+      "question": "Perché alcune persone vedono dei quadratini?",
+      "answer": "Il loro dispositivo o la loro app non ha un disegno per quei caratteri. Il corsivo grassetto è il più supportato. Inviati prima una prova o usa un’immagine."
+    },
+    {
+      "question": "Con quali alfabeti funziona?",
+      "answer": "Gli stili da copiare coprono le lettere dalla A alla Z e mantengono gli accenti. Le lettere di altri alfabeti restano come sono."
+    },
+    {
+      "question": "Posso usare le immagini a scopo commerciale?",
+      "answer": "I font delle immagini vengono da Google Fonts, che li pubblica con licenze aperte che consentono l’uso commerciale. Controlla la pagina del font prima di registrare un logo."
+    },
+    {
+      "question": "Il mio testo viene inviato da qualche parte?",
+      "answer": "No. Tutto avviene nel tuo browser, che ricorda l’ultimo testo solo su questo dispositivo."
+    }
+  ]
+}

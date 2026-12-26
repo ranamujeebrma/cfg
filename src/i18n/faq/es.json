@@ -1,0 +1,29 @@
+{
+  "title": "Preguntas frecuentes",
+  "items": [
+    {
+      "question": "¿Es gratis?",
+      "answer": "Sí. No hay que crear una cuenta, no hay marca de agua y no cuesta nada."
+    },
+    {
+      "question": "¿Cómo copio y pego letras cursivas?",
+      "answer": "Escribe tus palabras, pulsa Copiar junto al estilo que te guste y pega el texto en tu biografía, publicación o mensaje."
+    },
+    {
+      "question": "¿Por qué algunas personas ven cuadrados?",
+      "answer": "Su dispositivo o aplicación no tiene un dibujo para esos caracteres. La cursiva negrita es la más compatible. Envíate una prueba antes o usa una imagen."
+    },
+    {
+      "question": "¿Con qué alfabetos funciona?",
+      "answer": "Los estilos para copiar cubren las letras de la A a la Z y conservan los acentos. Las letras de otros alfabetos no cambian."
+    },
+    {
+      "question": "¿Puedo usar las imágenes con fines comerciales?",
+      "answer": "Las fuentes de las imágenes son de Google Fonts, que las publica con licencias abiertas que permiten el uso comercial. Consulta la página de la fuente antes de registrar un logotipo."
+    },
+    {
+      "question": "¿Se envía mi texto a algún sitio?",
+      "answer": "No. Todo se hace en tu navegador, que recuerda tu último texto solo en este dispositivo."
+    }
+  ]
+}

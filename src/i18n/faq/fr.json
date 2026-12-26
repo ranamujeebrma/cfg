@@ -1,0 +1,29 @@
+{
+  "title": "Bon à savoir",
+  "items": [
+    {
+      "question": "Est-ce gratuit ?",
+      "answer": "Oui. Pas de compte à créer, pas de filigrane et rien à payer."
+    },
+    {
+      "question": "Comment copier et coller une écriture cursive ?",
+      "answer": "Tapez vos mots, appuyez sur Copier à côté du style choisi, puis collez le texte dans votre bio, légende ou message."
+    },
+    {
+      "question": "Pourquoi certaines personnes voient-elles des carrés ?",
+      "answer": "Leur appareil ou leur application n’a pas de dessin pour ces caractères. La cursive grasse est la mieux prise en charge. Envoyez-vous un essai, ou utilisez une image."
+    },
+    {
+      "question": "Avec quels alphabets cela fonctionne-t-il ?",
+      "answer": "Les styles à copier couvrent les lettres de A à Z et gardent les accents. Les lettres des autres alphabets ne changent pas."
+    },
+    {
+      "question": "Puis-je utiliser les images à des fins commerciales ?",
+      "answer": "Les polices des images viennent de Google Fonts, qui les publie sous des licences ouvertes autorisant l’usage commercial. Consultez la page de la police avant de déposer un logo."
+    },
+    {
+      "question": "Mon texte est-il envoyé quelque part ?",
+      "answer": "Non. Tout se passe dans votre navigateur, qui garde votre dernier texte sur cet appareil uniquement."
+    }
+  ]
+}

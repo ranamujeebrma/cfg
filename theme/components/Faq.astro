@@ -1,0 +1,32 @@
+---
+import type { FaqItem } from 'theme/i18n/utils';
+
+interface Props {
+  title: string;
+  items: FaqItem[];
+}
+
+const { title, items } = Astro.props;
+const shown = items.filter((item) => item.display !== false);
+---
+
+{
+  shown.length > 0 && (
+    <section class="section grid gap-x-15 gap-y-8 border-t border-rule md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)]" id="questions">
+      <h2>{title}</h2>
+      <div>
+        {shown.map(({ question, answer }) => (
+          <details class="group border-b border-rule first:border-t">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-6 py-5 text-lg font-semibold [&::-webkit-details-marker]:hidden">
+              <h3 class="text-[18px]">{question}</h3>
+              <svg class="flex-none text-hi transition-transform group-open:rotate-45" width="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+                <path d="M12 5v14M5 12h14" />
+              </svg>
+            </summary>
+            <p class="max-w-[68ch] pb-6 text-soft">{answer}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+  )
+}

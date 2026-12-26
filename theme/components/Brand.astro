@@ -1,0 +1,19 @@
+---
+import Logo from 'theme/components/Logo.astro';
+
+interface Props {
+  title: string;
+  size?: 'header' | 'footer';
+}
+
+const { title, size = 'header' } = Astro.props;
+// Great Vibes only has Latin letters, so other alphabets use the text font at a smaller size.
+const isLatin = /^[\p{Script=Latin}\p{P}\p{Z}]+$/u.test(title);
+const styles = {
+  header: isLatin ? 'font-script text-[23px] leading-[1.05] sm:text-[29px]' : 'text-[16px] leading-tight font-semibold sm:text-[19px]',
+  footer: isLatin ? 'font-script text-[36px] leading-tight' : 'text-[24px] leading-tight font-semibold',
+};
+---
+
+<Logo size={size === 'header' ? 36 : 44} />
+<span class:list={['brand-name py-1', styles[size]]}>{title}</span>

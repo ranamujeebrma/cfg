@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Générateur d’écriture cursive",
+    "description": "Générateur d’écriture cursive gratuit. Tapez votre texte, copiez-le en cursive pour Instagram, TikTok ou Discord, ou enregistrez-le en PNG transparent."
+  },
+  "hero": {
+    "intro": "Transformez vos mots en écriture élégante, à copier partout ou à enregistrer en image."
+  },
+  "tool": {
+    "write": "Écrivez votre texte ici",
+    "placeholder": "Tapez ou collez vos mots",
+    "copyMain": "Copier en cursive",
+    "clear": "Effacer",
+    "undo": "Annuler",
+    "plain": "Texte simple",
+    "plainHelp": "Retransforme les lettres décorées en lettres ordinaires",
+    "alreadyPlain": "Ce texte est déjà simple",
+    "tabText": "Copier le texte",
+    "tabImage": "Créer une image",
+    "tabAlphabet": "Alphabet",
+    "all": "Tous",
+    "cursive": "Cursive",
+    "decorated": "Décoré",
+    "other": "Autres styles",
+    "saved": "Enregistrés",
+    "copy": "Copier",
+    "copied": "{name} copié",
+    "empty": "Tapez d’abord un texte",
+    "failed": "Cela n’a pas fonctionné ici. Essayez autrement.",
+    "noneSaved": "Rien d’enregistré pour l’instant. Touchez le cœur à côté d’un style pour le garder ici.",
+    "ink": "Encre",
+    "background": "Fond",
+    "slant": "Inclinaison",
+    "thickness": "Épaisseur",
+    "flourish": "Trait de plume",
+    "width": "Largeur de l’image",
+    "downloadImage": "Télécharger le PNG",
+    "copyImage": "Copier l’image",
+    "imageCopied": "Image copiée",
+    "alphabetHelp": "Touchez une lettre pour la copier seule.",
+    "bold": "Gras",
+    "regular": "Normal",
+    "formal": "Classique",
+    "signature": "Signature",
+    "brush": "Pinceau",
+    "casual": "Décontracté",
+    "school": "Écolier",
+    "yourText": "Votre texte"
+  },
+  "cards": {
+    "title": "Créez une carte pour chaque occasion",
+    "text": "Choisissez une carte et changez chaque mot, couleur et motif. Les cartes portrait et paysage s’impriment en 5 × 7 pouces.",
+    "heading": "Petit titre",
+    "main": "Texte principal",
+    "message": "Message",
+    "signoff": "Signature",
+    "design": "Motif",
+    "colours": "Couleurs",
+    "font": "Police cursive",
+    "shape": "Format",
+    "portrait": "Portrait",
+    "square": "Carré",
+    "landscape": "Paysage",
+    "reset": "Réinitialiser la carte",
+    "download": "Télécharger la carte",
+    "newLook": "Autre style",
+    "love": "Amour",
+    "family": "Famille",
+    "festivals": "Fêtes",
+    "everyday": "Quotidien"
+  },
+  "how": {
+    "title": "Comment fonctionne le {title}",
+    "steps": [
+      {
+        "title": "Tapez vos mots",
+        "text": "Écrivez ou collez jusqu’à 500 caractères. Chaque style change pendant la saisie."
+      },
+      {
+        "title": "Choisissez un style",
+        "text": "Comparez 22 styles de texte, ou ouvrez l’onglet image pour 30 polices cursives."
+      },
+      {
+        "title": "Copiez ou enregistrez",
+        "text": "Copiez le texte et collez-le dans n’importe quelle application, ou téléchargez un PNG à fond transparent."
+      }
+    ],
+    "unicodeTitle": "Comment un texte devient cursif",
+    "unicodeText": "Unicode, le jeu de caractères commun aux téléphones et aux ordinateurs, contient des lettres cursives distinctes. L’outil remplace chaque lettre par sa jumelle cursive, et le style reste donc au collage."
+  },
+  "chart": {
+    "title": "Différentes polices cursives et styles décoratifs",
+    "text": "L’aspect de chaque type de texte, le sort des chiffres et les usages qui lui vont bien.",
+    "colStyle": "Style",
+    "colExample": "Exemple",
+    "colNumbers": "Chiffres",
+    "colBest": "Idéal pour",
+    "plain": "Restent ordinaires",
+    "matching": "Suivent le style",
+    "best": {
+      "cursive": "Bios et légendes courtes",
+      "bold": "Noms et titres ; la cursive la mieux prise en charge",
+      "fr": "Noms de groupes et titres marquants",
+      "ds": "Initiales et mots isolés",
+      "sc": "Sous-titres discrets",
+      "ci": "Mots courts et amusants"
+    }
+  },
+  "tools": {
+    "title": "Un outil d’écriture cursive pour chaque usage",
+    "text": "Chaque outil est un générateur différent, avec ses propres réglages. Saisissez un mot pour le voir dans chacun. Ces pages sont en anglais.",
+    "word": "Essayez un mot"
+  }
+}

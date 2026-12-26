@@ -1,0 +1,234 @@
+---
+const styles = [
+  ['Bold cursive', 'bold'],
+  ['Light cursive', 'cursive'],
+  ['Bold capitals', 'mix'],
+  ['Italic', 'bi'],
+];
+const which = [
+  ['First line', 'line'],
+  ['First word', 'word'],
+  ['Everything', 'all'],
+];
+const grounds = [
+  ['Rose', 'rose'],
+  ['Dusk', 'dusk'],
+  ['Sea', 'sea'],
+  ['Paper', 'paper'],
+  ['Night', 'night'],
+];
+const fonts = ['Great Vibes', 'Pacifico', 'Alex Brush', 'Dancing Script', 'Sacramento', 'Mr Dafoe'];
+---
+
+<div class="tabs">
+  <div class="seg" role="group" aria-label="Preview" data-chips="view">
+    {
+      [
+        ['Profile', 'profile'],
+        ['Caption', 'caption'],
+        ['Story', 'story'],
+        ['Facebook', 'facebook'],
+      ].map(([label, value]) => (
+        <button type="button" data-v={value}>
+          {label}
+        </button>
+      ))
+    }
+  </div>
+</div>
+<div class="work social">
+  <div class="set social-set">
+    <div class="grid gap-4 sm:grid-cols-2" data-view="profile">
+      <label>Name<input data-text="name" maxlength="64" /></label>
+      <label>Username<input data-text="handle" maxlength="30" /></label>
+    </div>
+    <div>
+      <span class="lab">Cursive style</span>
+      <div class="chips" role="group" aria-label="Cursive style" data-chips="style">
+        {styles.map(([label, value]) => <button type="button" data-v={value}>{label}</button>)}
+      </div>
+    </div>
+    <div data-when="view:profile,caption,facebook">
+      <span class="lab">What turns cursive</span>
+      <div class="chips" role="group" aria-label="What turns cursive" data-chips="which">
+        {which.map(([label, value]) => <button type="button" data-v={value}>{label}</button>)}
+      </div>
+    </div>
+    <div data-view="story">
+      <span class="lab">Story font</span>
+      <div class="chips" role="group" aria-label="Story font" data-chips="font">
+        {
+          fonts.map((font) => (
+            <button type="button" data-v={font} style={`font-family:'${font}',cursive;font-size:20px`}>
+              {font}
+            </button>
+          ))
+        }
+      </div>
+      <span class="lab mt-4">Background</span>
+      <div class="chips" role="group" aria-label="Background" data-chips="ground">
+        {grounds.map(([label, value]) => <button type="button" data-v={value}>{label}</button>)}
+      </div>
+    </div>
+    <div data-when="view:profile,caption">
+      <label for="ig-rule">Divider line</label>
+      <div class="mt-2 flex gap-2">
+        <select id="ig-rule" class="field-input uni-text mt-0!">
+          {['· · ·', '⋆ ˚ ｡ ⋆', '┈┈┈┈┈', '♡ ♡ ♡', '✧ ─── ✧', '❀ ❀ ❀'].map((rule) => <option>{rule}</option>)}
+        </select>
+        <button type="button" class="line" data-act="rule">Add</button>
+      </div>
+    </div>
+    <div class="room" id="meter" aria-live="polite"></div>
+    <div class="flex flex-wrap gap-2 pb-1">
+      <button type="button" class="main" data-act="copy">Copy bio</button>
+      <button type="button" class="line" data-act="copyname" data-view="profile">Copy name</button>
+      <button type="button" class="line" data-act="story" data-view="story">Download story image</button>
+    </div>
+  </div>
+  <div class="screen" aria-label="Preview">
+    <div class="handset">
+      <div data-view="profile">
+        <p class="ig-top" id="ig-handle"></p>
+        <div class="ig-row">
+          <span class="ig-face"></span>
+          <span><b>48</b>posts</span><span><b>1,204</b>followers</span><span><b>310</b>following</span>
+        </div>
+        <p id="ig-name" class="uni-text ig-name"></p>
+        <p id="ig-bio" class="uni-text ig-bio"></p>
+        <div class="ig-grid"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div data-view="caption">
+        <div class="ig-photo"></div>
+        <p id="ig-caption" class="uni-text ig-bio"></p>
+      </div>
+      <div data-view="story" class="ig-story"><canvas id="ig-story" width="540" height="960"></canvas></div>
+      <div data-view="facebook">
+        <div class="fb-cover"></div>
+        <span class="ig-face fb-face"></span>
+        <p id="fb-name" class="ig-name text-[20px]!"></p>
+        <p id="fb-intro" class="uni-text ig-bio text-center"></p>
+      </div>
+    </div>
+    <p class="muted text-center">An illustration. The apps may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .social [hidden] {
+    display: none !important;
+  }
+  .social-set {
+    border: 0;
+    padding: 0 !important;
+    gap: 20px !important;
+    overflow: visible;
+  }
+  .screen {
+    display: grid;
+    gap: 14px;
+    justify-items: center;
+    align-content: center;
+    padding: 24px 12px;
+    border-radius: 16px;
+    background: light-dark(#fbeeec, #2b0d17);
+  }
+  .handset {
+    width: min(100%, 320px);
+    height: 540px;
+    overflow: hidden;
+    border-radius: 34px;
+    background: var(--panel);
+    box-shadow:
+      0 0 0 8px light-dark(#22080f, #0a0205),
+      0 30px 50px -24px #3d061899;
+  }
+  .ig-top {
+    padding: 22px 18px 10px;
+    font-weight: 600;
+  }
+  .ig-row {
+    display: grid;
+    grid-template-columns: 72px repeat(3, 1fr);
+    gap: 8px;
+    align-items: center;
+    padding: 0 18px;
+    text-align: center;
+    font-size: 14px;
+  }
+  .ig-row b {
+    display: block;
+    font-size: 16px;
+  }
+  .ig-face {
+    display: block;
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fbd9cf, #c2264f 70%, #7a1836);
+    box-shadow:
+      0 0 0 3px var(--panel),
+      0 0 0 5px #d4577a;
+  }
+  .ig-name {
+    padding: 14px 18px 0;
+    font-weight: 600;
+  }
+  .ig-bio {
+    padding: 2px 18px 14px;
+    font-size: 15px;
+    line-height: 1.45;
+    white-space: pre-line;
+  }
+  .ig-bio em {
+    font-style: normal;
+    color: var(--soft);
+  }
+  .ig-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+  .ig-grid i {
+    aspect-ratio: 1;
+    background: linear-gradient(150deg, #f7d9d5, #e9aab8);
+  }
+  .ig-grid i:nth-child(3n + 2) {
+    background: linear-gradient(150deg, #d4577a, #7a1836);
+  }
+  .ig-grid i:nth-child(4n + 3) {
+    background: linear-gradient(150deg, #f6e4cf, #d9a87e);
+  }
+  .ig-photo {
+    height: 330px;
+    margin-bottom: 14px;
+    background:
+      radial-gradient(circle at 50% 42%, #ffe9b8 0 5%, #ffcf7a66 14%, #ffcf7a00 40%),
+      linear-gradient(#fbe9e200 60%, #f4d6cb 60%) 50% 100%/38% 62% no-repeat,
+      linear-gradient(160deg, #7a1836, #3d0618);
+  }
+  .ig-story canvas {
+    display: block;
+    width: 100%;
+    height: 540px;
+    object-fit: cover;
+  }
+  .fb-cover {
+    height: 170px;
+    background: linear-gradient(150deg, #e9aab8, #8c1033);
+  }
+  .fb-face {
+    margin: -40px auto 0;
+  }
+  #fb-name {
+    text-align: center;
+  }
+  @media (width > 980px) {
+    .social {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    }
+  }
+  .social .room {
+    min-height: 74px;
+  }
+</style>

@@ -1,0 +1,124 @@
+---
+import Chips from 'theme/components/tool/Chips.astro';
+import type { Generator } from 'theme/generators/spec';
+import { convert } from 'theme/visuals/shared';
+
+const { controls } = Astro.props.spec as Generator;
+const hooks = ['We have news', 'Lost and found', 'Thank you, all of you', 'Open house this Sunday', 'Ten years ago today', 'Help me choose'];
+---
+
+<div class="work duo">
+  <div class="fields">
+    {controls.map((control) => <Chips control={control} />)}
+    <div id="fb-hooks" data-view="post">
+      <span class="lab">Swap the first line</span>
+      <div class="tap-list">
+        {hooks.map((hook) => <button type="button" class="uni-text" data-hook={hook}>{convert(hook)}</button>)}
+      </div>
+    </div>
+    <div class="report" data-view="person" id="fb-check" aria-live="polite"></div>
+    <div class="room" id="meter" aria-live="polite"></div>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="main" data-act="copy">Copy post</button>
+      <button type="button" class="line" data-act="first" data-view="post">Copy first line only</button>
+    </div>
+  </div>
+  <div class="view" aria-label="Preview">
+    <div class="fbk">
+      <div data-view="post">
+        <div class="fbk-head"><i></i><p><b>Amelia Hart</b><span>12 min</span></p></div>
+        <p id="fb-post" class="fbk-text uni-text"></p>
+        <div class="fbk-photo"></div>
+        <div class="fbk-row"><span>Like</span><span>Comment</span><span>Share</span></div>
+      </div>
+      <div data-view="bio" class="fbk-profile">
+        <div class="fbk-photo"></div>
+        <i></i>
+        <p class="fbk-name">Amelia Hart</p>
+        <p id="fb-bio" class="uni-text whitespace-pre-line"></p>
+      </div>
+      <div data-view="person" class="fbk-profile">
+        <div class="fbk-photo"></div>
+        <i></i>
+        <p id="fb-person" class="fbk-name uni-text"></p>
+        <p>Profile name</p>
+      </div>
+    </div>
+    <p class="muted">An illustration. The app may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .fbk {
+    width: min(100%, 400px);
+    border-radius: 18px;
+    overflow: hidden;
+    background: light-dark(#fff, #242023);
+    color: light-dark(#1c1719, #ece6e8);
+    font-size: 16px;
+    box-shadow: 0 18px 36px -24px #3d061880;
+  }
+  .fbk i {
+    display: block;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(140deg, #f4c9b5, #b0476a);
+  }
+  .fbk-head {
+    display: flex;
+    gap: 11px;
+    padding: 16px 16px 10px;
+  }
+  .fbk-head span {
+    display: block;
+    font-size: 14px;
+    opacity: 0.75;
+  }
+  .fbk-text {
+    padding: 0 16px 14px;
+    line-height: 1.5;
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+  }
+  .fb-hook {
+    display: block;
+    font-size: 20px;
+    font-weight: 400;
+  }
+  .fbk-text em {
+    font-style: normal;
+    font-weight: 600;
+  }
+  .fbk-photo {
+    height: 170px;
+    background:
+      radial-gradient(circle at 72% 30%, #ffe9b8 0 6%, #ffcf7a00 30%), linear-gradient(150deg, #e9aab8, #8c1033);
+  }
+  .fbk-row {
+    display: flex;
+    justify-content: space-around;
+    padding: 12px;
+    font-size: 15px;
+    opacity: 0.8;
+  }
+  .fbk-profile {
+    padding-bottom: 28px;
+    text-align: center;
+  }
+  .fbk-profile i {
+    width: 104px;
+    height: 104px;
+    margin: -56px auto 10px;
+    border: 5px solid light-dark(#fff, #242023);
+  }
+  .fbk-profile p {
+    padding-inline: 20px;
+    overflow-wrap: anywhere;
+  }
+  .fbk-profile .fbk-name {
+    font-size: 24px;
+    font-weight: 600;
+  }
+</style>

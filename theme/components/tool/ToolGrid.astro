@@ -1,0 +1,493 @@
+---
+import { groups, toolUrl } from 'src/tools/index';
+import { previews } from 'src/tools/previews';
+import type { Tool } from 'src/tools/types';
+import { ornaments } from 'theme/generators/ornaments';
+import { convert, face } from 'theme/visuals/shared';
+
+interface Props {
+  title: string;
+  text: string;
+  inputLabel: string;
+  /** Headings of the three groups. */
+  labels: Record<string, string>;
+  /** The page that shows the grid: it is left out, its group comes first and its closest tools lead. */
+  current?: Tool;
+}
+
+const { title, text, inputLabel, labels, current } = Astro.props;
+const word = 'Amelia';
+const near = (tool: Tool) => {
+  const place = current?.related.indexOf(tool.path) ?? -1;
+  return place < 0 ? 9 : place;
+};
+const lists = groups
+  .map(({ id, tools }) => ({
+    id,
+    tools: tools.filter(({ path }) => path !== current?.path).sort((a, b) => near(a) - near(b)),
+  }))
+  .sort((a, b) => Number(b.id === current?.group) - Number(a.id === current?.group));
+/** How many cards are double width, so that every row of four is full. */
+const wide = (count: number) => (4 - (count % 4)) % 4;
+---
+
+<section class="section" id="tools">
+  <div class="lead">
+    <h2>{title}</h2>
+    <div>
+      <p>{text}</p>
+      <label class="mt-4 block text-sm font-semibold">
+        {inputLabel}
+        <input id="grid-word" class="field-input max-w-[320px] text-base" value={word} maxlength="12" spellcheck="false" dir="auto" />
+      </label>
+    </div>
+  </div>
+  {
+    lists.map(({ id: group, tools }) => (
+      <div class="group">
+        <h3 id={`tools-${group}`}>{labels[group]}</h3>
+      <ul class="tool-grid" lang="en" dir="ltr">
+        {
+          tools.map((tool, i) => {
+            const { id, font, uni, left = '', right = '' } = previews[tool.path];
+            return (
+              <li class:list={[i < wide(tools.length) && 'wide']}>
+                <a href={toolUrl(tool.path)}>
+                  <span class={`shot shot-${id}`} aria-hidden="true">
+                    {id === 'instagram' && <i class="face" />}
+                    {id === 'feminine' && (
+                      <svg viewBox="0 0 100 100">
+                        <path d={ornaments.butterfly} />
+                      </svg>
+                    )}
+                    <b data-word data-uni={uni} data-left={left} data-right={right} class:list={[uni && 'uni-text']} style={face(font)}>
+                      {left + (uni ? convert(word, uni) : word) + right}
+                    </b>
+                    {id === 'copypaste' && <i class="tag">Copy</i>}
+                    {id === 'whatsapp' && <i class="ticks">18:42 ✓✓</i>}
+                {id === 'reddit' && <i class="votes">▲ 128 ▼</i>}
+                    {id === 'facebook' && <i class="lines" />}
+                {id === 'thin' && <i class="rule">45 mm</i>}
+                    {id === 'instagram' && <i class="lines" />}
+                  </span>
+                  <strong>{tool.h1}</strong>
+                  <span class="about">{tool.short}</span>
+                </a>
+              </li>
+            );
+          })
+        }
+      </ul>
+      </div>
+    ))
+  }
+</section>
+
+<style>
+  .group + .group {
+    margin-top: 48px;
+  }
+  h3 {
+    margin-bottom: 18px;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: clamp(23px, 2.2vw, 29px);
+  }
+  .tool-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px 20px;
+  }
+  .wide {
+    grid-column: span 2;
+  }
+  a {
+    display: block;
+  }
+  strong {
+    display: block;
+    margin-top: 14px;
+    font-weight: 600;
+    font-size: 17px;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+  a:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+  .about {
+    display: block;
+    margin-top: 4px;
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--soft);
+  }
+  .shot {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 190px;
+    padding: 0 14px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 10%, transparent);
+    transition: transform 0.25s;
+  }
+  a:hover .shot {
+    transform: translateY(-4px);
+  }
+  .shot b {
+    font-weight: 400;
+    font-size: clamp(36px, 3.6vw, 50px);
+    line-height: 1.35;
+    white-space: nowrap;
+  }
+  .shot i {
+    font-style: normal;
+  }
+  .shot-tattoo {
+    background: linear-gradient(172deg, #f0c9ae 0 12%, #e9bd9d 40%, #c98f6b 88%, #b97f5c);
+    color: #1b1418;
+  }
+  .shot-tattoo b {
+    font-size: clamp(54px, 6vw, 84px);
+    transform: rotate(-4deg);
+    mix-blend-mode: multiply;
+  }
+  .shot-beautiful {
+    background: #fffaf0;
+    color: #3a2b26;
+  }
+  .shot-beautiful::before {
+    content: '';
+    position: absolute;
+    inset: 14px 26px;
+    border: 2px solid #c79a5a;
+    border-radius: 50%;
+    outline: 1px solid #c79a5a;
+    outline-offset: -7px;
+  }
+  .shot-fancy {
+    background: radial-gradient(circle at 30% 20%, #7a1836, #3d0618 70%);
+    color: #f7d9d5;
+  }
+  .shot-fancy b,
+  .shot-copypaste b {
+    font-size: clamp(23px, 2.2vw, 29px);
+  }
+  .shot-copypaste {
+    background: light-dark(#fbeeec, #2b0d17);
+    color: var(--ink);
+    gap: 14px;
+  }
+  .tag {
+    padding: 6px 20px;
+    border-radius: 99px;
+    background: var(--key);
+    color: var(--keyink);
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .shot-calligraphy {
+    color: #4d0a1f;
+    background:
+      linear-gradient(#8c103340, #8c103340) 0 116px/100% 1px no-repeat,
+      repeating-linear-gradient(90deg, #8c103340 0 6px, #0000 6px 12px) 0 90px/100% 1px no-repeat,
+      repeating-linear-gradient(90deg, #8c103340 0 6px, #0000 6px 12px) 0 62px/100% 1px no-repeat,
+      #fbf4e4;
+  }
+  .shot-calligraphy b {
+    font-size: clamp(54px, 5vw, 70px);
+    -webkit-text-stroke: 0.6px currentColor;
+  }
+  .shot-handwriting {
+    color: #1d2c8a;
+    background:
+      linear-gradient(90deg, #0000 33px, #e59aa5 33px 34.5px, #0000 34.5px),
+      repeating-linear-gradient(#fffefb 0 31px, #a9c3dc 31px 32px);
+  }
+  .shot-handwriting b {
+    font-size: 30px;
+    line-height: 32px;
+    transform: translateY(5px);
+  }
+  .shot-gangster {
+    background: #d9d5da;
+    color: #f4f2f5;
+  }
+  .shot-gangster b {
+    -webkit-text-stroke: 1.5px #17131a;
+    paint-order: stroke fill;
+    text-shadow:
+      1px 1px #17131a,
+      2px 2px #17131a,
+      3px 3px #17131a,
+      4px 4px #17131a,
+      5px 5px #17131a,
+      6px 6px #17131a,
+      7px 7px #17131a;
+  }
+  .shot-instagram {
+    background: linear-gradient(140deg, #f6a26b, #d4577a 50%, #6a2c70);
+    color: #fff;
+    gap: 8px;
+  }
+  .shot-instagram b {
+    font-size: 25px;
+  }
+  .face {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #fff, #fbd9cf 40%, #c2264f);
+    box-shadow:
+      0 0 0 3px #ffffff40,
+      0 0 0 5px #fff;
+  }
+  .lines {
+    width: 110px;
+    height: 20px;
+    background:
+      linear-gradient(#ffffffb0 0 0) 0 0/100% 6px no-repeat,
+      linear-gradient(#ffffffb0 0 0) 50% 100%/60% 6px no-repeat;
+  }
+  .shot-cute {
+    background: radial-gradient(#ffc3d3 5px, #0000 6px) 0 0/38px 38px, #ffe3ea;
+    color: #d81b60;
+  }
+  .shot-cute b {
+    -webkit-text-stroke: 12px #fff;
+    paint-order: stroke fill;
+    filter: drop-shadow(0 3px 4px #3d061833);
+    line-height: 1.6;
+    font-size: clamp(32px, 3.2vw, 44px);
+  }
+  .shot-feminine {
+    background: linear-gradient(150deg, #f8dfd0, #ecc2ab);
+    color: #2a171c;
+  }
+  .shot-feminine svg {
+    width: 58px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .shot-thin {
+    background: linear-gradient(150deg, #dba27c, #a9714b);
+    color: #1b1418;
+  }
+  .rule {
+    width: 116px;
+    border: solid #1b1418;
+    border-width: 0 1.5px;
+    background: linear-gradient(#1b1418 0 0) 0 50%/100% 1.5px no-repeat;
+    height: 10px;
+    margin: 4px 0 18px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 38px;
+    text-align: center;
+  }
+  .shot-tiktok {
+    background: #121212;
+    color: #fff;
+  }
+  .shot-tiktok b {
+    font-size: clamp(32px, 3vw, 42px);
+    text-shadow:
+      -2px -1px 0 #35d6d2,
+      2px 1px 0 #ef2f5e;
+  }
+  .shot-discord {
+    background:
+      linear-gradient(#50525f 0 0) 26px 34px/90px 8px no-repeat,
+      linear-gradient(#474955 0 0) 26px 148px/140px 8px no-repeat,
+      #2a2b32;
+    color: #f2f3f6;
+  }
+  .shot-discord b {
+    width: calc(100% - 8px);
+    padding: 6px 14px;
+    border-radius: 9px;
+    background: #3d3f4b;
+    font-size: clamp(21px, 1.9vw, 26px);
+  }
+  .shot-whatsapp {
+    background: radial-gradient(#d9cdbd 1.5px, #0000 2px) 0 0/22px 22px, #efe7dd;
+    color: #1c1719;
+  }
+  .shot-whatsapp b {
+    padding: 6px 20px 18px;
+    border-radius: 16px 16px 4px;
+    background: #dcf3cf;
+    font-size: clamp(24px, 2.3vw, 31px);
+    box-shadow: 0 2px 4px #3d061826;
+  }
+  .ticks {
+    margin: -23px 0 0 74px;
+    font-size: 13px;
+    line-height: 20px;
+  }
+  .shot-pinterest {
+    background: #f6e6e2;
+    color: #fff1ec;
+  }
+  .shot-pinterest b {
+    display: grid;
+    place-items: center;
+    width: 116px;
+    height: 160px;
+    border-radius: 16px;
+    background: radial-gradient(circle at 50% 108%, #d4577a 0 40%, #0000 41%), linear-gradient(#8c1033, #3d0618);
+    font-size: 31px;
+    padding-bottom: 40px;
+    box-shadow:
+      -134px 26px 0 -6px #e9c3bd,
+      134px 34px 0 -6px #cfd9c6;
+  }
+  .shot-facebook {
+    align-items: flex-start;
+    gap: 6px;
+    padding-inline: 11%;
+    background: linear-gradient(#fff 0 0) 50%/90% 74% no-repeat, #dfe6f1;
+    color: #1c1719;
+  }
+  .shot-facebook b {
+    font-size: clamp(23px, 2.2vw, 30px);
+  }
+  .shot-facebook .lines {
+    width: 82%;
+    background:
+      linear-gradient(#c5ccd8 0 0) 0 0/100% 7px no-repeat,
+      linear-gradient(#c5ccd8 0 0) 0 100%/64% 7px no-repeat;
+  }
+  .shot-reddit {
+    gap: 6px;
+    background: linear-gradient(90deg, #0000 26px, #e2a48c 26px 28px, #0000 28px), #fff1ea;
+    color: #2a1712;
+  }
+  .shot-reddit b {
+    font-size: clamp(26px, 2.5vw, 34px);
+  }
+  .votes {
+    padding: 4px 14px;
+    border-radius: 99px;
+    background: #ffd6c5;
+    color: #6e210b;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .shot-roblox {
+    background: repeating-conic-gradient(from 8deg, #ffffff26 0 15deg, #0000 0 30deg), linear-gradient(140deg, #ff5c7a, #8c1033);
+    color: #fff;
+  }
+  .shot-roblox b {
+    -webkit-text-stroke: 9px #3d0618;
+    paint-order: stroke fill;
+  }
+  .shot-pubg {
+    background: linear-gradient(#c9b98f, #8d7c52 60%, #54492f 60%);
+    color: #ffd467;
+  }
+  .shot-pubg b {
+    padding: 4px 14px;
+    border-radius: 6px;
+    background: #14100ae0;
+    font-size: clamp(20px, 2vw, 27px);
+  }
+  .shot-freefire {
+    background: linear-gradient(115deg, #ff7a1a00 60%, #ff7a1a66 60% 74%, #ff7a1a00 74%), linear-gradient(160deg, #3a1f4e, #17131f 70%);
+  }
+  .shot-freefire b {
+    font-size: clamp(25px, 2.4vw, 33px);
+    color: #0000;
+    background: linear-gradient(90deg, #ff5a3d, #ffd84d);
+    background-clip: text;
+  }
+  .shot-minecraft {
+    background: linear-gradient(#8ab8f0 0 76%, #6aa84a 76% 83%, #7b5a3c 83%);
+    color: #1d1208;
+  }
+  .shot-minecraft b {
+    padding: 8px 26px;
+    font-style: italic;
+    background: repeating-linear-gradient(#b58d58 0 15px, #a67f4c 15px 30px);
+    box-shadow: inset 0 0 0 4px #8c6a3c;
+    z-index: 1;
+  }
+  .shot-minecraft::before {
+    content: '';
+    position: absolute;
+    inset: 50% auto 0 50%;
+    width: 14px;
+    translate: -50% 0;
+    background: #7d5d34;
+  }
+  @media (max-width: 1000px) {
+    .tool-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .shot b {
+      font-size: clamp(32px, 7vw, 54px);
+    }
+  }
+  @media (max-width: 520px) {
+    .tool-grid {
+      gap: 24px 12px;
+    }
+    .shot {
+      height: 140px;
+      padding: 0 6px;
+    }
+    .shot b {
+      font-size: 32px;
+    }
+    .shot-calligraphy {
+      background-position:
+        0 91px,
+        0 65px,
+        0 37px,
+        0 0;
+    }
+    .shot :is(.uni-text) {
+      font-size: 21px;
+    }
+    .shot-discord .uni-text,
+    .shot-pubg .uni-text {
+      font-size: 18px;
+    }
+    .shot-facebook {
+      padding-inline: 13%;
+    }
+    .ticks {
+      margin-left: 40px;
+    }
+    .shot-pinterest b {
+      width: 84px;
+      height: 116px;
+      font-size: 24px;
+      box-shadow: none;
+    }
+    strong {
+      font-size: 16px;
+    }
+  }
+</style>
+
+<script>
+  import { convert } from 'theme/visuals/shared';
+
+  const input = document.querySelector<HTMLInputElement>('#grid-word')!;
+  input.addEventListener('input', () => {
+    const word = input.value.trim() || 'Amelia';
+    document.querySelectorAll<HTMLElement>('[data-word]').forEach((spot) => {
+      const { uni, left, right } = spot.dataset;
+      spot.textContent = `${left}${uni ? convert(word, uni) : word}${right}`;
+    });
+  });
+</script>

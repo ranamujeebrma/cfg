@@ -1,0 +1,24 @@
+---
+import type { Control } from 'theme/generators/spec';
+
+interface Props {
+  control: Control;
+}
+
+const { control } = Astro.props;
+---
+
+{
+  control.type === 'chips' && (
+    <div data-when={control.when}>
+      <span class="lab">{control.label}</span>
+      <div class="chips" role="group" aria-label={control.label} data-chips={control.key}>
+        {control.options.map(([label, value]) => (
+          <button type="button" data-v={value}>
+            {label}
+          </button>
+        ))}
+      </div>
+    </div>
+  )
+}

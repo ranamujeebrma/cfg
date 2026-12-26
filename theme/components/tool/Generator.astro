@@ -1,0 +1,161 @@
+---
+import type { Control, Generator } from 'theme/generators/spec';
+import 'theme/styles/tool.css';
+import 'theme/styles/generator.css';
+
+interface Props {
+  spec: Generator;
+  text: Record<string, unknown>;
+}
+
+const { spec, text } = Astro.props;
+const groups = spec.fonts ? [...new Set(spec.fonts.map(([, group]) => group))] : [];
+const data = JSON.stringify(text).replace(/</g, '\\u003c');
+const start = JSON.stringify({ id: spec.id, start: spec.start }).replace(/</g, '\\u003c');
+const ranges = (control: Control) => control.type === 'range';
+---
+
+<section class:list={['app gen mt-8', `gen-${spec.id}`]} id="studio" aria-label={spec.label}>
+  <div class="bar">
+    <label for="text">{spec.label}</label>
+    <span id="count"></span>
+    <div class="field">
+      <textarea
+        id="text"
+        rows={spec.long ? 5 : 1}
+        maxlength={spec.max}
+        spellcheck="false"
+        dir="auto"
+        placeholder={spec.placeholder}
+        class:list={[spec.long && 'long']}></textarea>
+      <slot name="field" />
+    </div>
+  </div>
+  {
+    (spec.views || spec.extraViews) && (
+      <div class="tabs">
+        {[spec.views, spec.extraViews].map(
+          (view) =>
+            view && (
+              <div class="seg" role="group" aria-label={view.key} data-chips={view.key}>
+                {view.options.map(([label, value]) => (
+                  <button type="button" data-v={value}>
+                    {label}
+                  </button>
+                ))}
+              </div>
+            ),
+        )}
+      </div>
+    )
+  }
+  {
+    spec.custom ? (
+      <slot />
+    ) : (
+      <div class="pane" id="pimage">
+        <div class="list">
+          {groups.length > 1 && (
+            <div id="kinds" role="group" aria-label="Kinds of font" data-chips="kind">
+              {['All', ...groups].map((group) => (
+                <button type="button" data-v={group}>
+                  {group}
+                </button>
+              ))}
+            </div>
+          )}
+          <div id="fonts" role="group" aria-label="Font">
+            {spec.fonts?.map(([font, group]) => (
+              <button type="button" data-f={font} data-k={group}>
+                <b style={`font-family:'${font}',cursive`} />
+                <small>{font}</small>
+              </button>
+            ))}
+          </div>
+        </div>
+        <div class="stage" id="stage">
+          <canvas id="cv" role="img" tabindex="0" />
+          <slot name="stage" />
+        </div>
+        <div class="set">
+          {spec.controls.map((control) => (
+            <div data-when={control.when} class:list={[ranges(control) && 'range']}>
+              {control.type === 'report' && <div class="report" data-report={control.name} aria-live="polite" />}
+              {control.type === 'range' && (
+                <label>
+                  {control.label}
+                  <output data-out={control.key} />
+                  <input type="range" data-range={control.key} min={control.min} max={control.max} step={control.step ?? 1} />
+                </label>
+              )}
+              {control.type === 'chips' && (
+                <Fragment>
+                  <span class="lab">{control.label}</span>
+                  <div class="chips" role="group" aria-label={control.label} data-chips={control.key}>
+                    {control.options.map(([label, value]) => (
+                      <button type="button" data-v={value}>
+                        {label}
+                      </button>
+                    ))}
+                  </div>
+                </Fragment>
+              )}
+              {control.type === 'colours' && (
+                <Fragment>
+                  <span class="lab">{control.label}</span>
+                  <div class="sw" role="group" aria-label={control.label} data-chips={control.key}>
+                    {control.options.map(([label, value]) => (
+                      <button
+                        type="button"
+                        data-v={value}
+                        aria-label={label}
+                        title={label}
+                        style={`--c:${value || 'repeating-conic-gradient(#b9bfd6 0 25%,#fff 0 50%) 0 0/14px 14px'}`}
+                      />
+                    ))}
+                    {control.any && <input type="color" data-pick={control.key} aria-label="Any colour" title="Any colour" />}
+                  </div>
+                </Fragment>
+              )}
+              {control.type === 'switch' && (
+                <button type="button" class="sw2" data-switch={control.key}>
+                  {control.label}
+                </button>
+              )}
+              {control.type === 'text' && (
+                <label>
+                  {control.label}
+                  {control.rows ? (
+                    <textarea data-text={control.key} rows={control.rows} maxlength={control.max} />
+                  ) : (
+                    <input data-text={control.key} maxlength={control.max} />
+                  )}
+                </label>
+              )}
+            </div>
+          ))}
+          <div class="save">
+            {spec.buttons.map(({ act, label, main }) => (
+              <button type="button" class={main ? 'main' : 'line'} data-act={act}>
+                {label}
+              </button>
+            ))}
+          </div>
+        </div>
+      </div>
+    )
+  }
+</section>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script is:inline type="application/json" id="tool-text" set:html={data} />
+<script is:inline type="application/json" id="tool-start" set:html={start} />
+
+<script>
+  // Each page loads the script of its own generator only.
+  const tools = import.meta.glob([
+    '/theme/generators/{tattoo,feminine,thin,beautiful,fancy,copypaste,calligraphy,handwriting,gangster,instagram,cute,tiktok,discord,whatsapp,pinterest,facebook,reddit,roblox,pubg,freefire,minecraft}.ts',
+  ]);
+  const { id } = JSON.parse(document.getElementById('tool-start')!.textContent!);
+  tools[`/theme/generators/${id}.ts`]();
+</script>

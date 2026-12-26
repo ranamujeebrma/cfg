@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Generator pisma odręcznego",
+    "description": "Darmowy generator pisma odręcznego. Wpisz tekst, skopiuj go kursywą na Instagram, TikTok lub Discord albo zapisz jako przezroczysty PNG w 30 krojach."
+  },
+  "hero": {
+    "intro": "Zamień swoje słowa w eleganckie pismo, które skopiujesz wszędzie lub zapiszesz jako obraz."
+  },
+  "tool": {
+    "write": "Wpisz tutaj swój tekst",
+    "placeholder": "Wpisz lub wklej słowa",
+    "copyMain": "Kopiuj pismo",
+    "clear": "Wyczyść",
+    "undo": "Cofnij",
+    "plain": "Zwykły tekst",
+    "plainHelp": "Zamienia ozdobne litery z powrotem w zwykłe",
+    "alreadyPlain": "To już jest zwykły tekst",
+    "tabText": "Kopiuj tekst",
+    "tabImage": "Utwórz obraz",
+    "tabAlphabet": "Alfabet",
+    "all": "Wszystkie",
+    "cursive": "Pismo odręczne",
+    "decorated": "Ozdobne",
+    "other": "Inne style",
+    "saved": "Zapisane",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano: {name}",
+    "empty": "Najpierw wpisz tekst",
+    "failed": "Tutaj się nie udało. Spróbuj inaczej.",
+    "noneSaved": "Nic jeszcze nie zapisano. Dotknij serca obok stylu, aby zachować go tutaj.",
+    "ink": "Atrament",
+    "background": "Tło",
+    "slant": "Pochylenie",
+    "thickness": "Grubość",
+    "flourish": "Ozdobne podkreślenie",
+    "width": "Szerokość obrazu",
+    "downloadImage": "Pobierz PNG",
+    "copyImage": "Kopiuj obraz",
+    "imageCopied": "Obraz skopiowany",
+    "alphabetHelp": "Dotknij litery, aby skopiować tylko ją.",
+    "bold": "Pogrubione",
+    "regular": "Zwykłe",
+    "formal": "Eleganckie",
+    "signature": "Podpis",
+    "brush": "Pędzel",
+    "casual": "Swobodne",
+    "school": "Szkolne",
+    "yourText": "Twój tekst"
+  },
+  "cards": {
+    "title": "Zrób kartkę na każdą okazję",
+    "text": "Wybierz kartkę i zmień każde słowo, kolor i wzór. Kartki pionowe i poziome są przygotowane do druku w formacie 5 × 7 cali.",
+    "heading": "Mały nagłówek",
+    "main": "Główne słowa",
+    "message": "Wiadomość",
+    "signoff": "Podpis",
+    "design": "Wzór",
+    "colours": "Kolory",
+    "font": "Krój pisma",
+    "shape": "Format",
+    "portrait": "Pionowy",
+    "square": "Kwadrat",
+    "landscape": "Poziomy",
+    "reset": "Przywróć tę kartkę",
+    "download": "Pobierz kartkę",
+    "newLook": "Nowy wygląd",
+    "love": "Miłość",
+    "family": "Rodzina",
+    "festivals": "Święta",
+    "everyday": "Na co dzień"
+  },
+  "how": {
+    "title": "Jak działa {title}",
+    "steps": [
+      {
+        "title": "Wpisz słowa",
+        "text": "Wpisz lub wklej do 500 znaków. Wszystkie style zmieniają się podczas pisania."
+      },
+      {
+        "title": "Wybierz styl",
+        "text": "Porównaj 22 style tekstu albo otwórz kartę obrazu z 30 krojami pisma."
+      },
+      {
+        "title": "Skopiuj lub zapisz",
+        "text": "Skopiuj tekst i wklej go w dowolnej aplikacji albo pobierz PNG z przezroczystym tłem."
+      }
+    ],
+    "unicodeTitle": "Jak tekst zmienia się w pismo odręczne",
+    "unicodeText": "Unicode, wspólny zestaw znaków telefonów i komputerów, zawiera osobne litery pisane. Narzędzie zamienia każdą literę na jej pisany odpowiednik, więc styl zostaje po wklejeniu tekstu."
+  },
+  "chart": {
+    "title": "Różne kroje pisma i ozdobne style",
+    "text": "Jak wygląda każdy rodzaj tekstu, co dzieje się z cyframi i gdzie się sprawdza.",
+    "colStyle": "Styl",
+    "colExample": "Przykład",
+    "colNumbers": "Cyfry",
+    "colBest": "Dobry do",
+    "plain": "Pozostają zwykłe",
+    "matching": "Pasują do stylu",
+    "best": {
+      "cursive": "Krótkie opisy i podpisy",
+      "bold": "Imiona i nagłówki; najlepiej obsługiwany styl",
+      "fr": "Nazwy zespołów i mocne tytuły",
+      "ds": "Inicjały i pojedyncze słowa",
+      "sc": "Dyskretne podtytuły",
+      "ci": "Krótkie, zabawne słowa"
+    }
+  },
+  "tools": {
+    "title": "Osobne narzędzie do kursywy na każdą okazję",
+    "text": "Każde to inny generator z własnymi ustawieniami. Wpisz słowo, aby zobaczyć je we wszystkich. Strony narzędzi są po angielsku.",
+    "word": "Wypróbuj słowo"
+  }
+}

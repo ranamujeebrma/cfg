@@ -1,0 +1,169 @@
+---
+import Chips from 'theme/components/tool/Chips.astro';
+import type { Generator } from 'theme/generators/spec';
+
+const { controls } = Astro.props.spec as Generator;
+const colours = [
+  ['0', 'Black', '000000'],
+  ['1', 'Dark blue', '0000AA'],
+  ['2', 'Dark green', '00AA00'],
+  ['3', 'Dark aqua', '00AAAA'],
+  ['4', 'Dark red', 'AA0000'],
+  ['5', 'Dark purple', 'AA00AA'],
+  ['6', 'Gold', 'FFAA00'],
+  ['7', 'Grey', 'AAAAAA'],
+  ['8', 'Dark grey', '555555'],
+  ['9', 'Blue', '5555FF'],
+  ['a', 'Green', '55FF55'],
+  ['b', 'Aqua', '55FFFF'],
+  ['c', 'Red', 'FF5555'],
+  ['d', 'Pink', 'FF55FF'],
+  ['e', 'Yellow', 'FFFF55'],
+  ['f', 'White', 'FFFFFF'],
+];
+const marks = [
+  ['o', 'Italic'],
+  ['l', 'Bold'],
+  ['n', 'Underline'],
+  ['r', 'Reset'],
+];
+---
+
+<div class="work duo">
+  <div class="fields">
+    {controls.map((control) => <Chips control={control} />)}
+    <div id="mc-codes">
+      <span class="lab">Add a code where the cursor is</span>
+      <div class="mc-codes">
+        {
+          colours.map(([code, name, hex]) => (
+            <button type="button" data-code={code} aria-label={name} title={`${name}, §${code}`} style={`--c:#${hex}`} />
+          ))
+        }
+        {marks.map(([code, name]) => <button type="button" class="line" data-code={code}>{name}</button>)}
+      </div>
+    </div>
+    <p class="report" id="verdict" aria-live="polite"></p>
+    <div class="room" id="meter" aria-live="polite"></div>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="main" data-act="copy">Copy sign text</button>
+      <button type="button" class="line" data-act="props" data-view="motd">Copy for server.properties</button>
+    </div>
+    <code id="mc-props" class="ff-code mc-props" data-view="motd"></code>
+  </div>
+  <div class="view" aria-label="Preview">
+    <div class="mc">
+      <div data-view="sign" class="mc-world"><div id="mc-sign" class="mc-sign uni-text"></div><i></i></div>
+      <div data-view="book" class="mc-page"><div id="mc-book" class="uni-text"></div></div>
+      <div data-view="motd" class="mc-server">
+        <i></i>
+        <div>
+          <p class="mc-top"><span>Moonlight Realm</span><span>12/50</span></p>
+          <div id="mc-motd" class="uni-text"></div>
+        </div>
+      </div>
+    </div>
+    <p class="muted">An illustration. The game may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .mc-codes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .mc-codes button:not(.line) {
+    width: 36px;
+    height: 36px;
+    min-height: 36px;
+    padding: 0;
+    border-radius: 6px;
+    background: var(--c);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 45%, transparent);
+  }
+  .mc-codes .line {
+    min-height: 36px;
+    padding: 0 12px;
+    font-size: 14px;
+  }
+  .mc-props {
+    font-family: ui-monospace, monospace;
+    font-size: 14px;
+  }
+  .mc {
+    width: min(100%, 420px);
+    font-family: 'VT323', 'Noto Sans Math', ui-monospace, monospace;
+    font-size: 24px;
+    line-height: 1.15;
+  }
+  .mc .uni-text {
+    font-family: 'VT323', 'Noto Sans Math', ui-monospace, monospace;
+  }
+  .mc p {
+    min-height: 1.15em;
+    white-space: pre;
+  }
+  .mc-world {
+    display: grid;
+    justify-items: center;
+    padding: 60px 14px 0;
+    border-radius: 14px;
+    background: linear-gradient(#8ab8f0 0 78%, #6aa84a 78% 84%, #7b5a3c 84%);
+  }
+  .mc-sign {
+    width: min(100%, 300px);
+    padding: 14px 6px;
+    text-align: center;
+    color: #1d1208;
+    overflow: hidden;
+    background: repeating-linear-gradient(#b58d58 0 22px, #a67f4c 22px 44px);
+    box-shadow: inset 0 0 0 4px #8c6a3c;
+  }
+  .mc-sign p {
+    display: flex;
+    justify-content: center;
+  }
+  .mc-world i {
+    width: 24px;
+    height: 110px;
+    background: #7d5d34;
+  }
+  .mc-page {
+    padding: 34px 32px 40px;
+    border-radius: 6px 22px 22px 6px;
+    background: #fbf3dc;
+    color: #1d1208;
+    box-shadow:
+      inset 14px 0 18px -12px #a98f5e,
+      8px 8px 0 #6e3a22;
+  }
+  .mc-page p {
+    overflow: hidden;
+  }
+  .mc-server {
+    display: grid;
+    grid-template-columns: 62px minmax(0, 1fr);
+    gap: 14px;
+    padding: 24px 16px;
+    border-radius: 8px;
+    color: #fff;
+    background: repeating-conic-gradient(#3a2c20 0 25%, #33261b 0 50%) 0 0/24px 24px;
+  }
+  .mc-server i {
+    width: 62px;
+    height: 62px;
+    background:
+      linear-gradient(#6aa84a 0 26%, #0000 26%), repeating-conic-gradient(#7b5a3c 0 25%, #6b4c31 0 50%) 0 0/16px 16px;
+  }
+  .mc-top {
+    display: flex;
+    justify-content: space-between;
+  }
+  #mc-motd {
+    color: #aaa;
+    font-size: 22px;
+    overflow: hidden;
+  }
+</style>

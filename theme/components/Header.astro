@@ -1,0 +1,217 @@
+---
+import navigation from 'src/config/navigation.json';
+import Brand from 'theme/components/Brand.astro';
+import Logo from 'theme/components/Logo.astro';
+import ThemeToggle from 'theme/components/ThemeToggle.astro';
+import type { Locale } from 'theme/i18n/locales';
+import { getLocalizedUrl, getNavUrl, type Translations } from 'theme/i18n/utils';
+import { toolGroups } from 'theme/sitemap';
+
+interface Props {
+  locale: Locale;
+  t: Translations;
+}
+
+const { locale, t } = Astro.props;
+const labels: Record<string, string> = t.common;
+const homeUrl = getLocalizedUrl('/', locale);
+const link = (item: { key: string; href: string }) => ({
+  key: item.key,
+  label: labels[item.key] ?? item.key,
+  href: getNavUrl(item.href, locale),
+});
+const links = navigation.header.map(link);
+const action = link(navigation.action);
+const isCurrent = (href: string) => Astro.url.pathname === href;
+---
+
+<header class="wrap relative z-30 pt-5">
+  <div class="glass relative flex items-center gap-x-6 rounded-full py-2 ps-3 pe-2">
+    <a href={homeUrl} class="me-auto flex items-center gap-2.5">
+      <Brand title={t.site.title} />
+    </a>
+    <nav aria-label={t.common.navigation} class="hidden items-center gap-x-5 xl:flex">
+      {
+        links.map(({ key, label, href }) =>
+          key === 'tools' ? (
+            <details id="tools-menu" class="tools-menu">
+              <summary class="py-2.5 text-[15px] font-medium whitespace-nowrap underline-offset-[6px] hover:underline">
+                {label}
+                <svg class="chevron" width="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+              </summary>
+              <div class="panel tools-panel">
+                {toolGroups.map(({ id, links: list }) => (
+                  <div class:list={[id === 'style' && 'broad']}>
+                    <p>{labels[id]}</p>
+                    <ul lang="en" dir="ltr">
+                      {list.map((tool) => (
+                        <li>
+                          <a href={tool.href} title={tool.short} aria-current={isCurrent(tool.href) ? 'page' : undefined}>
+                            {tool.label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+                <a href={href} class="every">
+                  {t.tools.title}
+                </a>
+              </div>
+            </details>
+          ) : (
+            <a
+              href={href}
+              aria-current={isCurrent(href) ? 'page' : undefined}
+              class="py-2.5 text-[15px] font-medium whitespace-nowrap underline-offset-[6px] hover:underline aria-[current=page]:underline"
+            >
+              {label}
+            </a>
+          ),
+        )
+      }
+    </nav>
+    <div class="hidden items-center gap-3 sm:flex">
+      <ThemeToggle t={t} />
+      <a href={action.href} class="pill">{action.label}</a>
+    </div>
+    <button
+      id="menu-open"
+      type="button"
+      aria-expanded="false"
+      aria-controls="mobile-menu"
+      aria-label={t.common.menuOpen}
+      data-open-label={t.common.menuOpen}
+      data-close-label={t.common.menuClose}
+      class="group grid h-11 w-11 flex-none place-items-center p-0 hover:bg-white/15 xl:hidden"
+    >
+      <svg data-icon="open" class="group-aria-expanded:hidden" width="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 7h16M4 12h16M4 17h16"></path>
+      </svg>
+      <svg data-icon="close" class="hidden group-aria-expanded:block" width="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12M18 6L6 18"></path>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<div id="mobile-menu" aria-hidden="true" inert class="group invisible fixed inset-0 z-40 aria-[hidden=false]:visible xl:hidden">
+  <div data-menu-overlay class="absolute inset-0 bg-[#1d020b]/70 opacity-0 transition-opacity group-aria-[hidden=false]:opacity-100"></div>
+  <div
+    role="dialog"
+    aria-modal="true"
+    aria-label={t.common.navigation}
+    class="absolute inset-y-0 end-0 flex w-[min(340px,86vw)] translate-x-full flex-col overflow-y-auto bg-wine p-5 text-white transition-transform group-aria-[hidden=false]:translate-x-0 rtl:-translate-x-full rtl:group-aria-[hidden=false]:translate-x-0"
+  >
+    <div class="flex items-center justify-between gap-3">
+      <a href={homeUrl} data-menu-link class="flex items-center gap-2.5 font-semibold"><Logo />{t.common.home}</a>
+      <button id="menu-close" type="button" aria-label={t.common.menuClose} class="grid h-11 w-11 flex-none place-items-center p-0 hover:bg-white/15">
+        <svg width="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M6 6l12 12M18 6L6 18"></path>
+        </svg>
+      </button>
+    </div>
+    <nav aria-label={t.common.navigation} class="mt-5 grid">
+      {
+        links.map(({ key, label, href }) =>
+          key === 'tools' ? (
+            <details class="tools-menu border-t border-white/15" open>
+              <summary class="justify-between py-3.5 text-lg font-medium">
+                {label}
+                <svg class="chevron" width="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+              </summary>
+              {toolGroups.map(({ id, links: list }) => (
+                <div class="pb-3">
+                  <p class="px-3 pt-1 pb-1.5 text-sm font-semibold text-[#f3c9c6]">{labels[id]}</p>
+                  <ul lang="en" dir="ltr">
+                    {list.map((tool) => (
+                      <li>
+                        <a
+                          href={tool.href}
+                          data-menu-link
+                          aria-current={isCurrent(tool.href) ? 'page' : undefined}
+                          class="block rounded-xl px-3 py-2.5 text-[15px] hover:bg-white/10 aria-[current=page]:bg-white/15"
+                        >
+                          {tool.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </details>
+          ) : (
+            <a
+              href={href}
+              data-menu-link
+              aria-current={isCurrent(href) ? 'page' : undefined}
+              class="border-t border-white/15 py-3.5 text-lg font-medium"
+            >
+              {label}
+            </a>
+          ),
+        )
+      }
+    </nav>
+    <div class="mt-auto flex flex-wrap items-center justify-between gap-3 pt-6 sm:hidden">
+      <ThemeToggle t={t} />
+      <a href={action.href} data-menu-link class="pill">{action.label}</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  const menu = document.getElementById('mobile-menu')!;
+  const opener = document.getElementById('menu-open')!;
+  const closer = document.getElementById('menu-close')!;
+
+  function setMenu(open: boolean) {
+    menu.setAttribute('aria-hidden', String(!open));
+    menu.inert = !open;
+    opener.setAttribute('aria-expanded', String(open));
+    opener.setAttribute('aria-label', (open ? opener.dataset.closeLabel : opener.dataset.openLabel) ?? '');
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+
+  const isOpen = () => menu.getAttribute('aria-hidden') === 'false';
+  function close() {
+    setMenu(false);
+    opener.focus();
+  }
+
+  opener.addEventListener('click', () => {
+    if (isOpen()) return close();
+    setMenu(true);
+    closer.focus();
+  });
+  closer.addEventListener('click', close);
+  menu.querySelector('[data-menu-overlay]')!.addEventListener('click', close);
+  menu.querySelectorAll('[data-menu-link]').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+  menu.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') return close();
+    if (event.key !== 'Tab') return;
+    // Keep the focus inside the open panel.
+    const items = [...menu.querySelectorAll<HTMLElement>('a, button, summary')].filter((item) => item.offsetParent);
+    const edge = event.shiftKey ? items[0] : items.at(-1);
+    if (document.activeElement !== edge) return;
+    event.preventDefault();
+    (event.shiftKey ? items.at(-1) : items[0])?.focus();
+  });
+  // The tools list closes on Escape, on a click elsewhere, and once a link in it is followed.
+  const list = document.getElementById('tools-menu') as HTMLDetailsElement;
+  document.addEventListener('click', ({ target }) => {
+    const inside = list.contains(target as Node);
+    if (!inside || (target as Element).closest('#tools-menu a')) list.open = false;
+  });
+  document.addEventListener('keydown', ({ key }) => {
+    if (key !== 'Escape' || !list.open) return;
+    list.open = false;
+    list.querySelector('summary')!.focus();
+  });
+  list.addEventListener('focusout', ({ relatedTarget }) => {
+    if (relatedTarget && !list.contains(relatedTarget as Node)) list.open = false;
+  });
+
+  // The panel does not exist on wide screens, so release the page if the window grows.
+  matchMedia('(min-width: 80rem)').addEventListener('change', () => isOpen() && setMenu(false));
+</script>

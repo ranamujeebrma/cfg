@@ -1,0 +1,17 @@
+---
+import { fonts } from 'theme/scripts/fonts.js';
+
+interface Props {
+  /** Script fonts to ask for; without it, the 30 in the home page studio. */
+  families?: string[];
+}
+
+// Loads without blocking the page. A font file is fetched only once something on the page uses it.
+const studio = (fonts as string[][]).map(([name]) => name);
+const names = [...new Set(Astro.props.families ?? studio)].filter((name) => name !== 'Great Vibes').sort();
+const query = names.map((name) => `family=${name.replaceAll(' ', '+')}`).join('&');
+const href = `https://fonts.googleapis.com/css2?${query}&family=Cormorant+Garamond:wght@500&family=Noto+Sans+Math&display=swap`;
+---
+
+<link id="script-fonts" rel="stylesheet" href={href} media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href={href} /></noscript>

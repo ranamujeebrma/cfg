@@ -1,0 +1,32 @@
+---
+import { contactOpen, email, hasForm } from 'src/config/contact';
+import ContactForm from 'theme/components/ContactForm.astro';
+import TextPage from 'theme/layouts/TextPage.astro';
+---
+
+<TextPage
+  title="Contact Us"
+  description="How to get in touch about the cursive font generator."
+  intro={contactOpen ? 'Found a problem, or want a style added? Send a note.' : 'Messages are not open yet.'}
+>
+  {
+    contactOpen ? (
+      <p class="mb-8 max-w-[62ch] text-soft">
+        If something looks wrong, tell us which device and app you were using. Boxes in place of letters usually depend on both.
+      </p>
+    ) : (
+      <p class="max-w-[62ch] text-soft">
+        We are still setting up a way to reach us, and it will appear on this page. If your cursive text shows as boxes,
+        <a class="text-link" href="/blog/why-cursive-text-shows-as-boxes/">this guide explains why</a>.
+      </p>
+    )
+  }
+  {hasForm && <ContactForm />}
+  {
+    !hasForm && email && (
+      <p>
+        Email <a class="text-link" href={`mailto:${email}`}>{email}</a>
+      </p>
+    )
+  }
+</TextPage>

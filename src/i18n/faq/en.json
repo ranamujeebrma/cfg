@@ -1,0 +1,53 @@
+{
+  "title": "Cursive font questions",
+  "items": [
+    {
+      "question": "Is this cursive font generator free?",
+      "answer": "Yes. There is no account to create, no watermark and no charge. Every tool on the site works the same way."
+    },
+    {
+      "question": "How do I copy and paste cursive fonts?",
+      "answer": "Type your words, press Copy beside the style you like, then paste into your bio, caption or message as you would any text."
+    },
+    {
+      "question": "Why do some people see boxes instead of cursive?",
+      "answer": "Their device or app has no drawing for those characters. Bold cursive is the most widely supported. Send yourself a test first, or use an image instead."
+    },
+    {
+      "question": "Why do numbers stay the same?",
+      "answer": "Unicode has no cursive digits. Bold cursive pairs with bold digits, and accented letters keep their accents."
+    },
+    {
+      "question": "Which alphabets does it work with?",
+      "answer": "The copyable styles cover the letters A to Z, and accents are kept. Letters from other alphabets stay as they are."
+    },
+    {
+      "question": "Which cursive font is easiest to read?",
+      "answer": "Among the script fonts, Dancing Script, Allura and Pacifico stay clear at small sizes. For copyable text, bold cursive is easier to read than the light style."
+    },
+    {
+      "question": "What cursive font looks like a real signature?",
+      "answer": "Try Mrs Saint Delafield, Herr Von Muellerhoff or Sacramento in the image tab. They are drawn to look quick and personal. A picture of a name is not a legal signature."
+    },
+    {
+      "question": "How do I write my name in cursive?",
+      "answer": "Type it in the box above and open the Alphabet tab to see each letter. The calligraphy tool also makes an A4 sheet with your name to trace."
+    },
+    {
+      "question": "Can I use the images commercially?",
+      "answer": "The image fonts come from Google Fonts, which publishes them under open licences that allow commercial use. Check the font’s page there before registering a logo."
+    },
+    {
+      "question": "Can I use cursive text in Word or Google Docs?",
+      "answer": "You can paste it, but a script font is better there. Choose one from the font menu, and spellcheck, search and screen readers keep working."
+    },
+    {
+      "question": "When should I avoid cursive text?",
+      "answer": "Avoid it for links, hashtags, usernames, prices and anything a person must be able to search for or hear read aloud."
+    },
+    {
+      "question": "Are my words sent anywhere?",
+      "answer": "No. The conversion and the drawing happen in your browser. Your last words are remembered on your own device so they are there when you return."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+---
+import Chips from 'theme/components/tool/Chips.astro';
+import type { Generator } from 'theme/generators/spec';
+
+const { controls } = Astro.props.spec as Generator;
+---
+
+<div class="work">
+  <div>
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <h2>Tap a word to switch it</h2>
+      <div class="chips mt-0!">
+        <button type="button" data-act="every">All words</button>
+        <button type="button" data-act="first">First word only</button>
+        <button type="button" data-act="links">Keep links and tags plain</button>
+      </div>
+    </div>
+    <div id="words" class="wordlist"></div>
+  </div>
+  <div class="grid gap-5 md:grid-cols-2">{controls.map((control) => <Chips control={control} />)}</div>
+  <div class="grid gap-5 md:grid-cols-[1.5fr_1fr]">
+    <div class="result-box content-between">
+      <div id="made" class="big-result uni-text text-[clamp(20px,2.4vw,28px)]!" aria-live="polite"></div>
+      <div id="room" class="room"></div>
+      <button type="button" class="main justify-self-start" data-act="copy">Copy text</button>
+    </div>
+    <div class="grid content-start gap-2">
+      <label class="lab" for="paste">Test the paste</label>
+      <p class="muted">Copy the text back out of the app and paste it here.</p>
+      <textarea id="paste" rows="4" class="field-input uni-text mt-0!"></textarea>
+      <p id="verdict" class="muted" role="status"></p>
+    </div>
+  </div>
+</div>
+
+<style is:global>
+  .wordlist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+    min-height: 48px;
+  }
+  .wordlist button {
+    font-size: 21px;
+    font-weight: 400;
+    border-radius: 12px;
+    padding: 4px 14px;
+    background: var(--tint);
+    max-width: 100%;
+  }
+  .wordlist button[aria-pressed='false'] {
+    background: none;
+    box-shadow: inset 0 0 0 1.5px var(--line);
+    color: var(--soft);
+  }
+</style>

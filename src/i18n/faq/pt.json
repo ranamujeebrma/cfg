@@ -1,0 +1,29 @@
+{
+  "title": "Bom saber",
+  "items": [
+    {
+      "question": "É grátis?",
+      "answer": "Sim. Não precisa criar conta, não há marca d’água e não custa nada."
+    },
+    {
+      "question": "Como copiar e colar letra cursiva?",
+      "answer": "Digite suas palavras, toque em Copiar ao lado do estilo escolhido e cole o texto na bio, legenda ou mensagem."
+    },
+    {
+      "question": "Por que algumas pessoas veem quadradinhos?",
+      "answer": "O aparelho ou aplicativo delas não tem um desenho para esses caracteres. A cursiva em negrito tem o maior suporte. Envie um teste para você antes ou use uma imagem."
+    },
+    {
+      "question": "Com quais alfabetos funciona?",
+      "answer": "Os estilos para copiar cobrem as letras de A a Z e mantêm os acentos. Letras de outros alfabetos ficam como estão."
+    },
+    {
+      "question": "Posso usar as imagens comercialmente?",
+      "answer": "As fontes das imagens vêm do Google Fonts, que as publica com licenças abertas que permitem uso comercial. Confira a página da fonte antes de registrar um logotipo."
+    },
+    {
+      "question": "Meu texto é enviado para algum lugar?",
+      "answer": "Não. Tudo acontece no seu navegador, que guarda seu último texto apenas neste aparelho."
+    }
+  ]
+}

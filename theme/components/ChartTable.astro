@@ -1,0 +1,60 @@
+---
+interface Props {
+  id: string;
+  title: string;
+  intro: string;
+  columns: string[];
+  /** Cells in column order. */
+  rows: { cells: string[] }[];
+  /** Index of the column shown large, as a sample. */
+  sampleColumn?: number;
+}
+
+const { id, title, intro, columns, rows, sampleColumn } = Astro.props;
+---
+
+<section class="section pt-0" id={id}>
+  <div class="lead">
+    <h2>{title}</h2>
+    <p>{intro}</p>
+  </div>
+  <div class="panel overflow-hidden">
+    <table class="w-full max-md:block">
+      <thead class="bg-side text-start text-[15px] max-md:sr-only">
+        <tr>{columns.map((column) => <th scope="col" class="px-6 py-3.5 text-start font-semibold">{column}</th>)}</tr>
+      </thead>
+      <tbody class="max-md:block">
+        {
+          rows.map(({ cells }) => (
+            <tr class="border-t border-rule max-md:block max-md:px-5 max-md:py-4">
+              {cells.map((cell, index) =>
+                index === 0 ? (
+                  <th scope="row" class="px-6 py-4 text-start font-semibold max-md:block max-md:p-0">
+                    {cell}
+                  </th>
+                ) : (
+                  <td
+                    class:list={[
+                      'px-6 py-4 max-md:block max-md:p-0',
+                      index === sampleColumn ? 'sample text-[25px] leading-snug' : 'text-soft',
+                    ]}
+                  >
+                    {index !== sampleColumn && <span class="font-medium text-ink md:hidden">{columns[index]}: </span>}
+                    {cell}
+                  </td>
+                ),
+              )}
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+  <slot />
+</section>
+
+<style>
+  .sample {
+    font-family: 'Instrument Sans', 'Noto Sans Math', system-ui, sans-serif;
+  }
+</style>

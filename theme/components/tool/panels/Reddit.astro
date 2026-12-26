@@ -1,0 +1,246 @@
+---
+import Chips from 'theme/components/tool/Chips.astro';
+import type { Generator } from 'theme/generators/spec';
+
+const { controls } = Astro.props.spec as Generator;
+const ways = [
+  ['Cursive', 'cursive', '𝓒'],
+  ['Light cursive', 'light', '𝒞'],
+  ['Spoiler', 'spoiler', '>!'],
+  ['Bold', 'bold', '**'],
+  ['Italic', 'italic', '*'],
+  ['Strike', 'strike', '~~'],
+  ['Raised', 'raised', '^'],
+  ['Code', 'code', '`'],
+  ['Plain', 'plain', 'T'],
+];
+---
+
+<div class="work duo">
+  <div class="fields">
+    <div data-view="comment">
+      <span class="lab">Select words above, then choose how they look</span>
+      <div class="chips" id="rd-bar" role="group" aria-label="Format the selected words">
+        {
+          ways.map(([label, how, sign]) => (
+            <button type="button" data-how={how}>
+              <span class="uni-text" aria-hidden="true">{sign}</span>&nbsp; {label}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+    <button type="button" class="sw2" data-switch="breaks" data-view="comment">Keep my line breaks</button>
+    <div class="grid gap-4 sm:grid-cols-2" data-view="about">
+      <label>Display name<input data-text="name" maxlength="40" /></label>
+      <label>Username<input data-text="handle" maxlength="20" /></label>
+    </div>
+    {controls.map((control) => <Chips control={control} />)}
+    <div class="report" data-view="title">
+      <p id="verdict" aria-live="polite"></p>
+      <button type="button" id="rd-plain" data-act="plain">Make it plain</button>
+    </div>
+    <div class="room" id="meter" aria-live="polite"></div>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="main" data-act="copy">Copy comment</button>
+      <button type="button" class="line" data-act="name" data-view="about">Copy display name</button>
+    </div>
+    <p class="muted" data-view="comment">Paste it into Reddit’s Markdown editor.</p>
+  </div>
+  <div class="view" aria-label="Preview">
+    <div class="rd">
+      <div data-view="comment">
+        <p class="rd-meta"><b>r/slowreads</b> · 3 h</p>
+        <p class="rd-head">Finished the lighthouse series last night. Thoughts?</p>
+        <div class="rd-thread">
+          <p class="rd-meta"><i></i><b class="rd-user"></b> · now</p>
+          <div id="rd-comment" class="uni-text"></div>
+          <p class="rd-votes"><span>▲ <b>128</b> ▼</span><span>Reply</span><span>Share</span></p>
+        </div>
+        <p class="rd-meta rd-hint">Tap a dark bar to open the spoiler</p>
+      </div>
+      <div data-view="title">
+        <p class="rd-meta"><b>r/slowreads</b> · now</p>
+        <p id="rd-title" class="rd-head uni-text"></p>
+        <div class="rd-photo"></div>
+        <p class="rd-votes"><span>▲ <b>1</b> ▼</span><span>0 comments</span><span>Share</span></p>
+      </div>
+      <div data-view="about" class="rd-profile">
+        <div class="rd-banner"></div>
+        <i></i>
+        <p id="rd-name" class="rd-name uni-text"></p>
+        <p class="rd-meta rd-user"></p>
+        <p id="rd-about" class="uni-text whitespace-pre-line"></p>
+        <p class="rd-stats"><span><b>4,210</b>Karma</span><span><b>12 Mar 2021</b>Joined</span></p>
+      </div>
+      <div data-view="flair">
+        <p class="rd-meta"><b>r/slowreads</b></p>
+        <div class="rd-thread">
+          <p class="rd-meta"><i></i><b class="rd-user"></b> <span id="rd-flair" class="rd-flair uni-text"></span></p>
+          <p>The audiobook is worth it for the storm chapter alone.</p>
+          <p class="rd-votes"><span>▲ <b>46</b> ▼</span><span>Reply</span></p>
+        </div>
+        <div class="rd-thread">
+          <p class="rd-meta"><i></i><b>u/north_pier</b> <span class="rd-flair">New reader</span></p>
+          <p>Adding it to my list.</p>
+        </div>
+      </div>
+    </div>
+    <p class="muted">An illustration. The site may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .rd {
+    width: min(100%, 420px);
+    padding: 20px;
+    border-radius: 18px;
+    background: light-dark(#fff, #16191d);
+    color: light-dark(#1c2226, #e4e8eb);
+    font-size: 16px;
+    line-height: 1.55;
+    box-shadow: 0 18px 36px -24px #3d061880;
+    --quiet: light-dark(#5a666d, #a3adb4);
+    --well: light-dark(#eceff1, #2a3036);
+  }
+  .rd-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+    font-size: 14px;
+    color: var(--quiet);
+  }
+  .rd-meta b {
+    color: light-dark(#1c2226, #e4e8eb);
+  }
+  .rd .rd-meta > i,
+  .rd .rd-profile > i {
+    display: block;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: linear-gradient(140deg, #ffc29a, #d3452b);
+  }
+  .rd-head {
+    margin: 6px 0 14px;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+  .rd-thread {
+    margin-top: 14px;
+    padding-inline-start: 14px;
+    border-inline-start: 2px solid var(--well);
+  }
+  #rd-comment {
+    display: grid;
+    gap: 10px;
+    max-height: 420px;
+    margin-top: 8px;
+    overflow: auto;
+    overflow-wrap: anywhere;
+  }
+  #rd-comment p,
+  #rd-comment blockquote {
+    min-width: 0;
+  }
+  #rd-comment blockquote {
+    padding-inline-start: 12px;
+    border-inline-start: 3px solid var(--quiet);
+    color: var(--quiet);
+  }
+  #rd-comment sup {
+    font-size: 0.75em;
+  }
+  #rd-comment code {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--well);
+    font-family: ui-monospace, monospace;
+    font-size: 0.9em;
+  }
+  .rd .rd-spoiler {
+    display: inline;
+    min-height: 0;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font: inherit;
+    text-align: start;
+    background: light-dark(#2b3237, #56616a);
+    color: transparent;
+  }
+  .rd .rd-spoiler > * {
+    opacity: 0;
+  }
+  .rd .rd-spoiler.open {
+    background: var(--well);
+    color: inherit;
+  }
+  .rd .rd-spoiler.open > * {
+    opacity: 1;
+  }
+  .rd-votes {
+    display: flex;
+    gap: 9px;
+    margin-top: 12px;
+    font-size: 14px;
+  }
+  .rd-votes span {
+    padding: 5px 13px;
+    border-radius: 99px;
+    background: var(--well);
+  }
+  .rd-hint {
+    margin-top: 16px;
+  }
+  .rd-photo {
+    height: 190px;
+    border-radius: 14px;
+    background:
+      linear-gradient(100deg, #0000 47%, #fff3cf99 48% 56%, #0000 60%) 0 0/100% 70% no-repeat,
+      linear-gradient(#0000 0 76%, #24364a 76%), linear-gradient(#f0a37c, #b0526a 76%);
+  }
+  .rd-banner {
+    height: 96px;
+    margin: -20px -20px 0;
+    border-radius: 18px 18px 0 0;
+    background: linear-gradient(120deg, #ffb07c, #b0324a);
+  }
+  .rd .rd-profile > i {
+    width: 82px;
+    height: 82px;
+    margin-top: -42px;
+    border: 5px solid light-dark(#fff, #16191d);
+  }
+  .rd-name {
+    margin-top: 8px;
+    font-size: 25px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+  #rd-about {
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+  }
+  .rd-stats {
+    display: flex;
+    gap: 34px;
+    margin-top: 18px;
+    font-size: 14px;
+    color: var(--quiet);
+  }
+  .rd-stats b {
+    display: block;
+    font-size: 16px;
+    color: light-dark(#1c2226, #e4e8eb);
+  }
+  .rd-flair {
+    padding: 2px 10px;
+    border-radius: 99px;
+    background: light-dark(#ffe1d3, #5b2a1a);
+    color: light-dark(#6e210b, #ffe1d3);
+    overflow-wrap: anywhere;
+  }
+</style>

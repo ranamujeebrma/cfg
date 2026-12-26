@@ -1,0 +1,39 @@
+---
+import site from 'src/config/site.json';
+import JsonLd from 'theme/components/JsonLd.astro';
+import type { FaqItem } from 'theme/i18n/utils';
+
+interface Props {
+  title: string;
+  description: string;
+  locale: string;
+  faq: FaqItem[];
+}
+
+const { title, description, locale, faq } = Astro.props;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const shown = faq.filter((item) => item.display !== false);
+
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: title,
+  alternateName: site.legalName,
+  url,
+  description,
+  inLanguage: locale,
+};
+const faqPage = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: locale,
+  mainEntity: shown.map(({ question, answer }) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
+---
+
+<JsonLd data={website} />
+{shown.length > 0 && <JsonLd data={faqPage} />}

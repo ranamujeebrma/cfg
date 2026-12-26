@@ -1,0 +1,83 @@
+---
+import { homeSections, homeTitle } from 'src/tools/home';
+import { previews } from 'src/tools/previews';
+import ChartTable from 'theme/components/ChartTable.astro';
+import Faq from 'theme/components/Faq.astro';
+import HomeSchema from 'theme/components/HomeSchema.astro';
+import HowItWorks from 'theme/components/HowItWorks.astro';
+import PageHeading from 'theme/components/PageHeading.astro';
+import ScriptFonts from 'theme/components/ScriptFonts.astro';
+import Section from 'theme/components/Section.astro';
+import ToolArea from 'theme/components/tool/ToolArea.astro';
+import ToolGrid from 'theme/components/tool/ToolGrid.astro';
+import { defaultLocale, type Locale } from 'theme/i18n/locales';
+import { fill, getTranslations } from 'theme/i18n/utils';
+import BaseLayout from 'theme/layouts/BaseLayout.astro';
+import { fonts } from 'theme/scripts/fonts.js';
+import { styles } from 'theme/scripts/unicode-styles.js';
+import { fontsIn } from 'theme/visuals/index';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getTranslations(locale);
+const isEnglish = locale === defaultLocale;
+const families = [
+  ...(fonts as string[][]).map(([name]) => name),
+  ...fontsIn([Object.values(previews), isEnglish ? homeSections : []]),
+];
+
+// Samples come from the converter itself, so the table always matches the tool.
+const sample = 'Amelia 2027';
+const chartStyles = ['cursive', 'bold', 'fr', 'ds', 'sc', 'ci'] as const;
+const rows = chartStyles.map((id) => {
+  const [, name, , convert] = styles.find((style) => style[0] === id) as [string, string, string, (text: string) => string];
+  const result = convert(sample);
+  return { cells: [name, result, result.includes('2027') ? t.chart.plain : t.chart.matching, t.chart.best[id]] };
+});
+const { colStyle, colExample, colNumbers, colBest } = t.chart;
+---
+
+<BaseLayout title={isEnglish ? homeTitle : t.site.title} description={t.site.description} glow="h-[clamp(400px,34vw,470px)] max-md:h-[470px]">
+  <Fragment slot="head">
+    <HomeSchema title={t.site.title} description={t.site.description} locale={locale} faq={t.faq.items} />
+    <ScriptFonts families={families} />
+  </Fragment>
+
+  <PageHeading title={t.site.title} intro={t.hero.intro} />
+  <ToolArea t={t} />
+
+  {
+    isEnglish ? (
+      <div class="pt-[clamp(40px,5vw,72px)]">
+        {homeSections.map((section, i) => (
+          <Section section={section} id={section.id} flip={i % 2 === 1} />
+        ))}
+      </div>
+    ) : (
+      <Fragment>
+        <HowItWorks title={fill(t.how.title, { title: t.site.title })} steps={t.how.steps}>
+          <div class="mt-12 max-w-[68ch]">
+            <h3 class="mb-1.5">{t.how.unicodeTitle}</h3>
+            <p class="text-soft">{t.how.unicodeText}</p>
+          </div>
+          <slot name="how" />
+        </HowItWorks>
+
+        <ChartTable
+          id="styles-chart"
+          title={t.chart.title}
+          intro={t.chart.text}
+          columns={[colStyle, colExample, colNumbers, colBest]}
+          rows={rows}
+          sampleColumn={1}
+        />
+      </Fragment>
+    )
+  }
+
+  <ToolGrid title={t.tools.title} text={t.tools.text} inputLabel={t.tools.word} labels={t.common} />
+  <Faq title={t.faq.title} items={t.faq.items} />
+</BaseLayout>

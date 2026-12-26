@@ -1,0 +1,191 @@
+---
+import { convert } from 'theme/visuals/shared';
+
+const ways = [
+  ['Cursive', 'cursive', '𝓒'],
+  ['Light cursive', 'light', '𝒞'],
+  ['Bold', 'bold', '*b*'],
+  ['Italic', 'italic', '_i_'],
+  ['Strike', 'strike', '~s~'],
+  ['Typewriter', 'mono', '```'],
+  ['Plain', 'plain', 'T'],
+];
+const ready: Record<string, string[]> = {
+  message: [
+    `${convert('Happy birthday')} 🎂\nHave the *best* day. Cake at _six_, bring nothing.`,
+    `${convert('Save the date')}\n*Saturday 12 June*\nDetails to follow.`,
+    `${convert('Good morning')} ☀️\n> small steps still count`,
+  ],
+  about: [`${convert('slow mornings')} ☕`, `${convert('at work')}, back at six`, `${convert('Amelia')} · texts only please`],
+  group: [`${convert('Sunday lunch')} 🍋`, `${convert('Book club')} · Thursdays`, `${convert('The cousins')} ♡`],
+};
+---
+
+<div class="work duo">
+  <div class="fields">
+    <div>
+      <span class="lab">Select words above, then choose how they look</span>
+      <div class="chips" id="wa-bar" role="group" aria-label="Format the selected words">
+        {
+          ways.map(([label, how, sign]) => (
+            <button type="button" data-how={how} data-when={'*_~```'.includes(sign[0]) ? 'view:message' : undefined}>
+              <span class="uni-text" aria-hidden="true">{sign}</span>&nbsp; {label}
+            </button>
+          ))
+        }
+      </div>
+    </div>
+    <div id="wa-ready">
+      <span class="lab">Or start from one of these</span>
+      {
+        Object.entries(ready).map(([view, lines]) => (
+          <div class="tap-list" data-view={view}>
+            {lines.map((line) => (
+              <button type="button" class="uni-text" data-line={line}>
+                {line.split('\n')[0]}
+              </button>
+            ))}
+          </div>
+        ))
+      }
+    </div>
+    <div class="room" id="meter" aria-live="polite"></div>
+    <div><button type="button" class="main" data-act="copy">Copy message</button></div>
+  </div>
+  <div class="view" aria-label="Preview">
+    <div class="wa">
+      <div data-view="message" class="wa-chat">
+        <p class="wa-in">Are we still on for tonight?<small>18:40</small></p>
+        <p id="wa-bubble" class="uni-text"></p>
+      </div>
+      <div data-view="about" class="wa-about">
+        <i></i>
+        <p class="wa-name">Amelia Hart</p>
+        <p class="wa-label">About</p>
+        <p id="wa-about" class="uni-text"></p>
+      </div>
+      <div data-view="group" class="wa-list">
+        <div><i></i><p><b id="wa-group" class="uni-text"></b><span>Noor: I’ll bring the salad</span></p></div>
+        <div><i></i><p><b>Dad</b><span>Call me when you land</span></p></div>
+        <div><i></i><p><b>Studio</b><span>Photo</span></p></div>
+      </div>
+    </div>
+    <p class="muted">An illustration. The app may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .wa {
+    width: min(100%, 370px);
+    min-height: 360px;
+    border-radius: 24px;
+    overflow: hidden;
+    background: light-dark(#efe7dd, #10181c);
+    color: light-dark(#1c1719, #e9edef);
+    font-size: 16px;
+  }
+  .wa-chat {
+    display: grid;
+    gap: 12px;
+    align-content: end;
+    min-height: 360px;
+    padding: 20px 14px;
+  }
+  .wa-in,
+  #wa-bubble {
+    position: relative;
+    max-width: 86%;
+    padding: 9px 13px 22px;
+    border-radius: 14px;
+    border-end-start-radius: 3px;
+    background: light-dark(#fff, #202c33);
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+  }
+  #wa-bubble {
+    justify-self: end;
+    min-width: 130px;
+    border-radius: 14px;
+    border-end-end-radius: 3px;
+    background: light-dark(#dcf3cf, #0b5145);
+  }
+  .wa small {
+    position: absolute;
+    right: 12px;
+    bottom: 4px;
+    font: 13px var(--font-sans);
+    opacity: 0.75;
+  }
+  .wa code {
+    font-family: ui-monospace, monospace;
+    font-size: 0.92em;
+  }
+  .wa q {
+    display: inline-block;
+    padding-inline-start: 9px;
+    border-inline-start: 3px solid currentColor;
+    quotes: none;
+    opacity: 0.85;
+  }
+  .wa-about {
+    display: grid;
+    justify-items: center;
+    padding: 34px 20px;
+    text-align: center;
+  }
+  .wa i {
+    display: block;
+    flex: none;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: linear-gradient(140deg, #f4c9b5, #b0476a);
+  }
+  .wa #wa-bubble i {
+    all: unset;
+    font-style: italic;
+  }
+  .wa-about i {
+    width: 116px;
+    height: 116px;
+  }
+  .wa-name {
+    margin-top: 14px;
+    font-size: 23px;
+    font-weight: 600;
+  }
+  .wa-label {
+    margin-top: 26px;
+    font-size: 14px;
+    opacity: 0.75;
+  }
+  #wa-about {
+    font-size: 18px;
+    overflow-wrap: anywhere;
+  }
+  .wa-list {
+    padding: 14px;
+  }
+  .wa-list > div {
+    display: flex;
+    gap: 13px;
+    padding: 13px 4px;
+    border-bottom: 1px solid color-mix(in srgb, currentColor 14%, transparent);
+  }
+  .wa-list div:nth-child(2) i {
+    background: linear-gradient(140deg, #a9cfd8, #33617a);
+  }
+  .wa-list p {
+    min-width: 0;
+  }
+  .wa-list :is(b, span) {
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+  .wa-list span {
+    opacity: 0.75;
+    font-size: 15px;
+  }
+</style>

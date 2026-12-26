@@ -1,0 +1,72 @@
+---
+import type { Tool } from 'src/tools/types';
+import Generator from 'theme/components/tool/Generator.astro';
+import CopyPaste from 'theme/components/tool/panels/CopyPaste.astro';
+import Fancy from 'theme/components/tool/panels/Fancy.astro';
+import Instagram from 'theme/components/tool/panels/Instagram.astro';
+import Discord from 'theme/components/tool/panels/Discord.astro';
+import Facebook from 'theme/components/tool/panels/Facebook.astro';
+import FreeFire from 'theme/components/tool/panels/FreeFire.astro';
+import Minecraft from 'theme/components/tool/panels/Minecraft.astro';
+import Pinterest from 'theme/components/tool/panels/Pinterest.astro';
+import Pubg from 'theme/components/tool/panels/Pubg.astro';
+import Reddit from 'theme/components/tool/panels/Reddit.astro';
+import Roblox from 'theme/components/tool/panels/Roblox.astro';
+import TikTok from 'theme/components/tool/panels/TikTok.astro';
+import WhatsApp from 'theme/components/tool/panels/WhatsApp.astro';
+import type { Translations } from 'theme/i18n/utils';
+
+interface Props {
+  tool: Tool;
+  t: Translations;
+}
+
+const { tool, t } = Astro.props;
+const { generator: spec } = tool;
+---
+
+<Generator spec={spec} text={{ tool: t.tool, cards: t.cards }}>
+  {spec.id === 'fancy' && <Fancy spec={spec} />}
+  {spec.id === 'copypaste' && <CopyPaste spec={spec} />}
+  {spec.id === 'instagram' && <Instagram />}
+  {spec.id === 'discord' && <Discord spec={spec} />}
+  {spec.id === 'facebook' && <Facebook spec={spec} />}
+  {spec.id === 'freefire' && <FreeFire spec={spec} />}
+  {spec.id === 'minecraft' && <Minecraft spec={spec} />}
+  {spec.id === 'pinterest' && <Pinterest spec={spec} />}
+  {spec.id === 'pubg' && <Pubg spec={spec} />}
+  {spec.id === 'reddit' && <Reddit spec={spec} />}
+  {spec.id === 'roblox' && <Roblox spec={spec} />}
+  {spec.id === 'tiktok' && <TikTok spec={spec} />}
+  {spec.id === 'whatsapp' && <WhatsApp />}
+  <Fragment slot="stage">
+    {
+      spec.id === 'tattoo' && (
+        <Fragment>
+          <span id="hint" />
+          <div id="drop">
+            <b>Try it on your own photo</b>
+            <p class="max-w-[34ch] text-soft">The photo stays on your device. Nothing is uploaded.</p>
+            <button type="button" class="main" id="choose">
+              Choose a photo
+            </button>
+          </div>
+          <input type="file" id="file" accept="image/*" hidden />
+        </Fragment>
+      )
+    }
+    {
+      spec.id === 'handwriting' && (
+        <div id="pages">
+          <button type="button" id="back" aria-label="Previous page">
+            ‹
+          </button>
+          <span />
+          <button type="button" id="on" aria-label="Next page">
+            ›
+          </button>
+        </div>
+      )
+    }
+  </Fragment>
+</Generator>

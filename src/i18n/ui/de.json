@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Schreibschrift Generator",
+    "description": "Kostenloser Schreibschrift Generator. Text eingeben, in Schreibschrift für Instagram, TikTok oder Discord kopieren oder als transparentes PNG speichern."
+  },
+  "hero": {
+    "intro": "Verwandle deine Worte in elegante Schrift, zum Kopieren oder als Bild."
+  },
+  "tool": {
+    "write": "Schreibe deinen Text hier",
+    "placeholder": "Text eingeben oder einfügen",
+    "copyMain": "Schreibschrift kopieren",
+    "clear": "Löschen",
+    "undo": "Rückgängig",
+    "plain": "Normaler Text",
+    "plainHelp": "Macht aus verzierten Buchstaben wieder normale",
+    "alreadyPlain": "Das ist schon normaler Text",
+    "tabText": "Text kopieren",
+    "tabImage": "Bild erstellen",
+    "tabAlphabet": "Alphabet",
+    "all": "Alle",
+    "cursive": "Schreibschrift",
+    "decorated": "Verziert",
+    "other": "Weitere Stile",
+    "saved": "Gemerkt",
+    "copy": "Kopieren",
+    "copied": "{name} kopiert",
+    "empty": "Gib zuerst einen Text ein",
+    "failed": "Das hat hier nicht geklappt. Bitte versuche es anders.",
+    "noneSaved": "Noch nichts gemerkt. Tippe auf das Herz neben einem Stil, um ihn hier abzulegen.",
+    "ink": "Tinte",
+    "background": "Hintergrund",
+    "slant": "Neigung",
+    "thickness": "Strichstärke",
+    "flourish": "Schwung unter dem Text",
+    "width": "Bildbreite",
+    "downloadImage": "PNG herunterladen",
+    "copyImage": "Bild kopieren",
+    "imageCopied": "Bild kopiert",
+    "alphabetHelp": "Tippe auf einen Buchstaben, um nur diesen zu kopieren.",
+    "bold": "Fett",
+    "regular": "Normal",
+    "formal": "Klassisch",
+    "signature": "Unterschrift",
+    "brush": "Pinsel",
+    "casual": "Locker",
+    "school": "Schule",
+    "yourText": "Dein Text"
+  },
+  "cards": {
+    "title": "Karten für jeden Anlass gestalten",
+    "text": "Wähle eine Karte und ändere jedes Wort, jede Farbe und das Motiv. Hoch- und Querformat sind für den Druck in 5 × 7 Zoll angelegt.",
+    "heading": "Kleine Überschrift",
+    "main": "Haupttext",
+    "message": "Nachricht",
+    "signoff": "Gruß",
+    "design": "Motiv",
+    "colours": "Farben",
+    "font": "Schreibschrift",
+    "shape": "Format",
+    "portrait": "Hochformat",
+    "square": "Quadrat",
+    "landscape": "Querformat",
+    "reset": "Karte zurücksetzen",
+    "download": "Karte herunterladen",
+    "newLook": "Neuer Look",
+    "love": "Liebe",
+    "family": "Familie",
+    "festivals": "Feste",
+    "everyday": "Alltag"
+  },
+  "how": {
+    "title": "So funktioniert der {title}",
+    "steps": [
+      {
+        "title": "Text eingeben",
+        "text": "Schreibe oder füge bis zu 500 Zeichen ein. Alle Stile ändern sich beim Tippen mit."
+      },
+      {
+        "title": "Stil wählen",
+        "text": "Vergleiche 22 Textstile oder öffne den Bild-Reiter mit 30 Schreibschriften."
+      },
+      {
+        "title": "Kopieren oder speichern",
+        "text": "Kopiere den Text in eine beliebige App oder lade ein PNG mit durchsichtigem Hintergrund herunter."
+      }
+    ],
+    "unicodeTitle": "Wie Text zu Schreibschrift wird",
+    "unicodeText": "Unicode, der gemeinsame Zeichensatz von Handys und Computern, enthält eigene Schreibschrift-Buchstaben. Das Tool tauscht jeden Buchstaben gegen sein Gegenstück aus, deshalb bleibt der Stil beim Einfügen erhalten."
+  },
+  "chart": {
+    "title": "Verschiedene Schreibschriften und verzierte Stile",
+    "text": "Wie jede Textart aussieht, was mit Zahlen passiert und wofür sie sich eignet.",
+    "colStyle": "Stil",
+    "colExample": "Beispiel",
+    "colNumbers": "Zahlen",
+    "colBest": "Geeignet für",
+    "plain": "Bleiben normal",
+    "matching": "Passen zum Stil",
+    "best": {
+      "cursive": "Kurze Bios und Bildtexte",
+      "bold": "Namen und Überschriften; die am besten unterstützte Schreibschrift",
+      "fr": "Bandnamen und dramatische Titel",
+      "ds": "Initialen und einzelne Wörter",
+      "sc": "Dezente Untertitel",
+      "ci": "Verspielte kurze Wörter"
+    }
+  },
+  "tools": {
+    "title": "Für jeden Zweck ein eigenes Schreibschrift-Werkzeug",
+    "text": "Jedes ist ein eigener Generator mit eigenen Einstellungen. Gib ein Wort ein und sieh es in allen. Die Seiten sind auf Englisch.",
+    "word": "Wort ausprobieren"
+  }
+}

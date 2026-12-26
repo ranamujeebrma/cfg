@@ -1,0 +1,20 @@
+---
+import PageHeading from 'theme/components/PageHeading.astro';
+import BaseLayout from 'theme/layouts/BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  intro?: string;
+  noindex?: boolean;
+}
+
+const { title, description, intro, noindex } = Astro.props;
+---
+
+<BaseLayout title={title} description={description} noindex={noindex}>
+  <PageHeading title={title} intro={intro} />
+  <div class="mt-8 mb-24 panel p-[clamp(22px,4.5vw,64px)]">
+    <slot />
+  </div>
+</BaseLayout>

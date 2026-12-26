@@ -1,0 +1,73 @@
+---
+import site from 'src/config/site.json';
+
+const accessKey = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
+---
+
+<form
+  id="contact-form"
+  action="https://api.web3forms.com/submit"
+  method="post"
+  data-key={accessKey}
+  data-email={site.contactEmail}
+  class="grid max-w-[620px] gap-5"
+>
+  <input type="hidden" name="subject" value={`New message from ${site.name}`} />
+  <input type="checkbox" name="botcheck" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <label class="font-semibold" for="contact-name">
+    Name
+    <input class="field-input" id="contact-name" name="name" autocomplete="name" maxlength="100" required />
+  </label>
+  <label class="font-semibold" for="contact-email">
+    Email
+    <input class="field-input" id="contact-email" name="email" type="email" autocomplete="email" maxlength="200" required />
+  </label>
+  <label class="font-semibold" for="contact-message">
+    Message
+    <textarea class="field-input" id="contact-message" name="message" rows="6" maxlength="5000" required></textarea>
+  </label>
+  <div class="flex flex-wrap items-center gap-x-5 gap-y-2">
+    <button type="submit" class="main disabled:opacity-50">Send message</button>
+    {site.contactEmail && (<p>
+      or email <a class="text-link" href={`mailto:${site.contactEmail}`}>{site.contactEmail}</a>
+    </p>)}
+  </div>
+  <p id="contact-status" role="status" aria-live="polite" class="min-h-6 font-medium data-[state=error]:text-hi"></p>
+</form>
+
+<script>
+  const form = document.getElementById('contact-form') as HTMLFormElement;
+  const status = document.getElementById('contact-status')!;
+  const button = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+  const { key, email } = form.dataset;
+
+  function show(state: 'sending' | 'success' | 'error', message: string) {
+    status.dataset.state = state;
+    status.textContent = message;
+    button.disabled = state === 'sending';
+  }
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    show('sending', 'Sending your message…');
+    let response: Response;
+    try {
+      response = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ ...Object.fromEntries(new FormData(form)), access_key: key }),
+      });
+    } catch {
+      show('error', 'We could not reach the server. Check your connection and try again.');
+      return;
+    }
+    const result = await response.json().catch(() => null);
+    if (response.ok && result?.success) {
+      form.reset();
+      show('success', 'Thank you. Your message has been sent.');
+      return;
+    }
+    const reason = result?.message ?? result?.body?.message;
+    show('error', `Your message was not sent${reason ? ` (${reason})` : ''}. Please try again${email ? `, or email ${email}` : ''}.`);
+  });
+</script>

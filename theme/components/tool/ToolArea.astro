@@ -1,0 +1,21 @@
+---
+import Studio from 'theme/components/tool/Studio.astro';
+import type { Translations } from 'theme/i18n/utils';
+import 'theme/styles/tool.css';
+
+interface Props {
+  t: Translations;
+}
+
+const { t } = Astro.props;
+const text = JSON.stringify({ tool: t.tool, cards: t.cards }).replace(/</g, '\\u003c');
+---
+
+<Studio t={t} />
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script is:inline type="application/json" id="tool-text" set:html={text} />
+
+<script>
+  import 'theme/scripts/studio.js';
+</script>

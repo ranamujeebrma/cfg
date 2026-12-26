@@ -1,0 +1,53 @@
+---
+import type { Page } from 'astro';
+
+interface Props {
+  page: Page;
+}
+
+const { page } = Astro.props;
+const pageUrl = (number: number) => (number === 1 ? '/blog/' : `/blog/${number}/`);
+const numbers = Array.from({ length: page.lastPage }, (_, index) => index + 1);
+const item = 'grid h-11 min-w-11 place-items-center rounded-full px-4 font-medium';
+const steps = {
+  previous: page.currentPage > 1 ? pageUrl(page.currentPage - 1) : undefined,
+  next: page.currentPage < page.lastPage ? pageUrl(page.currentPage + 1) : undefined,
+};
+---
+
+<nav aria-label="Blog pages" class="mt-12 flex flex-wrap items-center justify-center gap-2">
+  {
+    steps.previous ? (
+      <a href={steps.previous} rel="prev" class:list={[item, 'line']}>
+        Previous
+      </a>
+    ) : (
+      <span aria-disabled="true" class:list={[item, 'cursor-not-allowed text-soft opacity-60']}>
+        Previous
+      </span>
+    )
+  }
+  {
+    numbers.map((number) => (
+      <a
+        href={pageUrl(number)}
+        aria-label={`Page ${number}`}
+        aria-current={number === page.currentPage ? 'page' : undefined}
+        class:list={[item, number === page.currentPage ? 'bg-key text-keyink' : 'hover:bg-tint']}
+      >
+        {number}
+      </a>
+    ))
+  }
+  {
+    steps.next ? (
+      <a href={steps.next} rel="next" class:list={[item, 'line']}>
+        Next
+      </a>
+    ) : (
+      <span aria-disabled="true" class:list={[item, 'cursor-not-allowed text-soft opacity-60']}>
+        Next
+      </span>
+    )
+  }
+</nav>

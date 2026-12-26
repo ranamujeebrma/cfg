@@ -1,0 +1,333 @@
+/* Parts that only the single-purpose generators use; everything else comes from tool.css. */
+@layer theme, base, components, utilities;
+@layer components {
+  .gen .stage {
+    position: relative;
+    padding: 0;
+    overflow: hidden;
+    background: light-dark(#f3e4e1, #2a121a);
+  }
+  .gen #cv {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-height: none;
+  }
+  .gen #cv:focus-visible {
+    outline-offset: -4px;
+  }
+  .gen #cv.grab {
+    cursor: grab;
+  }
+  .gen #cv.held {
+    cursor: grabbing;
+  }
+  .gen .set {
+    gap: 15px;
+    padding-bottom: 0;
+  }
+  .gen .set output {
+    float: inline-end;
+    font-weight: 400;
+    font-variant-numeric: tabular-nums;
+  }
+  .gen .set > .range + .range {
+    margin-top: -4px;
+  }
+  .gen .chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 7px;
+  }
+  .gen .chips button {
+    min-height: 38px;
+    padding: 0 12px;
+    font-size: 14px;
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 24%, transparent);
+  }
+  .gen .chips button:hover {
+    background: var(--tint);
+  }
+  .gen .chips button[aria-pressed='true'] {
+    background: var(--key);
+    color: var(--keyink);
+    box-shadow: none;
+    font-weight: 600;
+  }
+  .gen .save {
+    position: sticky;
+    bottom: 0;
+    margin: 0 -20px;
+    padding: 12px 20px 16px;
+    background: var(--panel);
+    border-top: 1px solid var(--line);
+  }
+  .gen .report {
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--tint);
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .gen .report b {
+    display: block;
+    font-size: 15px;
+  }
+  .gen .report dl {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 2px 10px;
+    margin-bottom: 6px;
+  }
+  .gen .report dd {
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .gen .report .bad {
+    color: light-dark(#a3172a, #ff9aa3);
+  }
+  .gen .report button {
+    margin-top: 8px;
+    min-height: 40px;
+    font-size: 14px;
+    background: var(--panel);
+  }
+  .gen #hint {
+    position: absolute;
+    left: 14px;
+    bottom: 12px;
+    max-width: calc(100% - 28px);
+    padding: 6px 13px;
+    border-radius: 99px;
+    background: #22080fd9;
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.4;
+    pointer-events: none;
+  }
+  .gen #drop {
+    position: absolute;
+    inset: 18px;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 14px;
+    text-align: center;
+    padding: 20px;
+    border: 2px dashed color-mix(in srgb, var(--ink) 35%, transparent);
+    border-radius: 16px;
+  }
+  .gen #pages {
+    position: absolute;
+    left: 50%;
+    bottom: 12px;
+    translate: -50% 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px 6px;
+    border-radius: 99px;
+    background: #22080fe6;
+    color: #fff;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .gen #pages button {
+    width: 44px;
+    padding: 0;
+    font-size: 24px;
+    line-height: 1;
+  }
+  .gen [hidden] {
+    display: none !important;
+  }
+  .gen #text.long {
+    font-size: 18px;
+    line-height: 1.5;
+    letter-spacing: 0;
+    overflow: auto;
+    resize: vertical;
+    min-height: 130px;
+  }
+  .gen-beautiful [data-chips='layout'] {
+    background: none;
+    gap: 10px;
+    padding: 4px;
+  }
+  .gen-beautiful [data-chips='layout'] button {
+    display: grid;
+    gap: 4px;
+    justify-items: center;
+    padding: 6px;
+    border-radius: 12px;
+    font-size: 14px;
+  }
+  .gen-beautiful [data-chips='layout'] canvas {
+    order: -1;
+    width: 84px;
+    height: 84px;
+    border-radius: 8px;
+    box-shadow: 0 0 0 1px var(--line);
+  }
+  .gen-beautiful [data-chips='layout'] button[aria-pressed='true'] canvas {
+    box-shadow: 0 0 0 2.5px var(--hi);
+  }
+  .gen .work {
+    display: grid;
+    gap: 26px;
+    padding: 24px 28px 28px;
+  }
+  .gen .work h2 {
+    font: 600 16px/1.4 var(--font-sans);
+    letter-spacing: 0;
+  }
+  .gen .big-result {
+    font-size: clamp(26px, 4vw, 46px);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    min-height: 1.4em;
+  }
+  .gen .result-box {
+    display: grid;
+    gap: 14px;
+    padding: 24px;
+    border-radius: 16px;
+    background: light-dark(#fbeeec, #2b0d17);
+  }
+  .gen .result-box .row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .room {
+    display: grid;
+    gap: 6px;
+    font-size: 15px;
+    color: var(--soft);
+  }
+  .room b {
+    color: var(--ink);
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .room .bad {
+    color: light-dark(#a3172a, #ff9aa3);
+  }
+  .room i {
+    height: 8px;
+    border-radius: 99px;
+    background: linear-gradient(var(--key), var(--key)) 0 / var(--fill, 0%) no-repeat
+      color-mix(in srgb, var(--ink) 12%, transparent);
+  }
+  .gen .muted {
+    color: var(--soft);
+    font-size: 15px;
+  }
+  @media (width > 980px) {
+    .gen #pimage {
+      height: 600px;
+      grid-template-columns: 230px minmax(0, 1fr) 312px;
+    }
+  }
+  @media (width <= 980px) {
+    .gen .set {
+      overflow: visible;
+    }
+    .gen .save {
+      position: static;
+    }
+    .gen #pimage .stage {
+      min-height: 420px;
+    }
+  }
+  @media (width <= 760px) {
+    .gen #pimage .stage {
+      height: 340px;
+      min-height: 0;
+    }
+    .gen .work {
+      padding: 18px 14px 20px;
+    }
+  }
+}
+/* Two columns for the social media and game tools: fields on one side, a live preview on the other. */
+@layer components {
+  .gen .fields {
+    display: grid;
+    gap: 20px;
+    align-content: start;
+    min-width: 0;
+  }
+  .gen .fields label:not(.sr-only) {
+    font-weight: 600;
+    font-size: 14px;
+  }
+  .gen .fields :is(input:not([type]), textarea) {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    margin-top: 5px;
+    padding: 8px 14px;
+    border: 1px solid color-mix(in srgb, var(--ink) 40%, transparent);
+    border-radius: 12px;
+    background: var(--panel);
+    font-weight: 400;
+    font-size: 17px;
+  }
+  .gen .view {
+    display: grid;
+    gap: 14px;
+    justify-items: center;
+    align-content: center;
+    min-width: 0;
+    padding: 24px 14px;
+    border-radius: 16px;
+    background: light-dark(#fbeeec, #2b0d17);
+  }
+  .gen .fields .room {
+    align-content: start;
+  }
+  .gen .tap-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .gen .tap-list button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    min-height: 50px;
+    padding: 6px 14px;
+    border-radius: 12px;
+    font-weight: 400;
+    font-size: 17px;
+    text-align: start;
+    box-shadow: inset 0 0 0 1px var(--line);
+  }
+  .gen .tap-list button:hover {
+    background: var(--tint);
+  }
+  .gen .tap-list small {
+    flex: none;
+    font-size: 13px;
+    color: var(--soft);
+  }
+  @media (width > 980px) {
+    .gen .duo {
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    }
+    .gen .duo .view {
+      position: sticky;
+      top: 16px;
+      align-self: start;
+    }
+  }
+}

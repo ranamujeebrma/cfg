@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Generador de letras cursivas",
+    "description": "Generador de letras cursivas gratis. Escribe tu texto, cópialo en cursiva para Instagram, TikTok o Discord, o guárdalo como PNG transparente en 30 fuentes."
+  },
+  "hero": {
+    "intro": "Convierte tus palabras en una caligrafía elegante para copiar donde quieras o guardar como imagen."
+  },
+  "tool": {
+    "write": "Escribe aquí tu texto",
+    "placeholder": "Escribe o pega tus palabras",
+    "copyMain": "Copiar en cursiva",
+    "clear": "Borrar",
+    "undo": "Deshacer",
+    "plain": "Quitar estilo",
+    "plainHelp": "Convierte las letras decoradas en letras normales",
+    "alreadyPlain": "Este texto ya es normal",
+    "tabText": "Copiar texto",
+    "tabImage": "Crear imagen",
+    "tabAlphabet": "Alfabeto",
+    "all": "Todos",
+    "cursive": "Cursiva",
+    "decorated": "Decorado",
+    "other": "Otros estilos",
+    "saved": "Guardados",
+    "copy": "Copiar",
+    "copied": "{name} copiado",
+    "empty": "Primero escribe un texto",
+    "failed": "Aquí no ha funcionado. Prueba de otra forma.",
+    "noneSaved": "Aún no has guardado nada. Toca el corazón junto a un estilo para guardarlo aquí.",
+    "ink": "Tinta",
+    "background": "Fondo",
+    "slant": "Inclinación",
+    "thickness": "Grosor",
+    "flourish": "Adorno subrayado",
+    "width": "Ancho de la imagen",
+    "downloadImage": "Descargar PNG",
+    "copyImage": "Copiar imagen",
+    "imageCopied": "Imagen copiada",
+    "alphabetHelp": "Toca una letra para copiar solo esa.",
+    "bold": "Negrita",
+    "regular": "Normal",
+    "formal": "Formal",
+    "signature": "Firma",
+    "brush": "Pincel",
+    "casual": "Informal",
+    "school": "Escolar",
+    "yourText": "Tu texto"
+  },
+  "cards": {
+    "title": "Crea una tarjeta para cualquier ocasión",
+    "text": "Elige una tarjeta y cambia cada palabra, color y diseño. Las tarjetas verticales y horizontales se imprimen a 5 × 7 pulgadas.",
+    "heading": "Encabezado pequeño",
+    "main": "Texto principal",
+    "message": "Mensaje",
+    "signoff": "Despedida",
+    "design": "Diseño",
+    "colours": "Colores",
+    "font": "Fuente cursiva",
+    "shape": "Formato",
+    "portrait": "Vertical",
+    "square": "Cuadrado",
+    "landscape": "Horizontal",
+    "reset": "Restablecer esta tarjeta",
+    "download": "Descargar tarjeta",
+    "newLook": "Otro diseño",
+    "love": "Amor",
+    "family": "Familia",
+    "festivals": "Fiestas",
+    "everyday": "Cada día"
+  },
+  "how": {
+    "title": "Cómo funciona el {title}",
+    "steps": [
+      {
+        "title": "Escribe tus palabras",
+        "text": "Escribe o pega hasta 500 caracteres. Todos los estilos cambian mientras escribes."
+      },
+      {
+        "title": "Elige un estilo",
+        "text": "Compara 22 estilos de texto o abre la pestaña de imagen para ver 30 fuentes cursivas."
+      },
+      {
+        "title": "Copia o guarda",
+        "text": "Copia el texto y pégalo en cualquier aplicación, o descarga un PNG con fondo transparente."
+      }
+    ],
+    "unicodeTitle": "Cómo se convierte el texto en cursiva",
+    "unicodeText": "Unicode, el conjunto de caracteres que comparten móviles y ordenadores, incluye letras cursivas propias. La herramienta cambia cada letra por su gemela cursiva, así que el estilo se conserva al pegar el texto."
+  },
+  "chart": {
+    "title": "Diferentes letras cursivas y estilos decorativos",
+    "text": "Cómo se ve cada tipo de texto, qué pasa con los números y dónde queda bien.",
+    "colStyle": "Estilo",
+    "colExample": "Ejemplo",
+    "colNumbers": "Números",
+    "colBest": "Ideal para",
+    "plain": "No cambian",
+    "matching": "Siguen el estilo",
+    "best": {
+      "cursive": "Biografías y descripciones cortas",
+      "bold": "Nombres y títulos; la cursiva más compatible",
+      "fr": "Nombres de bandas y títulos llamativos",
+      "ds": "Iniciales y palabras sueltas",
+      "sc": "Subtítulos discretos",
+      "ci": "Palabras cortas y divertidas"
+    }
+  },
+  "tools": {
+    "title": "Una herramienta de letra cursiva para cada uso",
+    "text": "Cada una es un generador distinto, con sus propios ajustes. Escribe una palabra para verla en todas. Las páginas están en inglés.",
+    "word": "Prueba una palabra"
+  }
+}

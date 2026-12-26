@@ -1,0 +1,121 @@
+---
+import Chips from 'theme/components/tool/Chips.astro';
+import type { Generator } from 'theme/generators/spec';
+
+const { controls } = Astro.props.spec as Generator;
+---
+
+<div class="work duo">
+  <div class="fields">
+    <label>Clan tag, if you have one<input data-text="tag" maxlength="5" /></label>
+    {controls.map((control) => <Chips control={control} />)}
+    <div class="report">
+      <h2>Fourteen places</h2>
+      <div id="pg-parts" class="box-list"></div>
+      <div class="room" id="meter" aria-live="polite"></div>
+      <button type="button" data-act="shorten">Shorten the name to fit</button>
+    </div>
+    <div><button type="button" class="main" data-act="copy">Copy name</button></div>
+    <div>
+      <span class="lab">Versions that fit. Tap to copy</span>
+      <div id="pg-list" class="tap-list"></div>
+      <p id="pg-none" class="muted mt-3">Nothing fits yet. Try a shorter name or no tag.</p>
+    </div>
+  </div>
+  <div class="view" aria-label="Preview">
+    <div class="pg">
+      <div class="pg-feed"><span id="pg-feed" class="uni-text"></span><i></i><span>Sniper47</span></div>
+      <div class="pg-hero">
+        <p id="pg-tag" class="uni-text"></p>
+        <svg viewBox="0 0 120 190" aria-hidden="true">
+          <path d="M42 40q0-28 18-28t18 28l4 3v7H38v-7z" fill="#5b6240"></path>
+          <path d="M46 50h28v14q-6 9-14 9t-14-9z" fill="#d6a479"></path>
+          <path d="M30 78l18-8q12 8 24 0l18 8 6 48-14 3-3-20v31H41v-31l-3 20-14-3z" fill="#7b7a4a"></path>
+          <path d="M43 78h34v44H43z" fill="#4a3b26"></path>
+          <path d="M42 140h16l-1 40H40zM62 140h16l2 40H63z" fill="#4d4a3a"></path>
+        </svg>
+      </div>
+      <ol>
+        <li class="you"><b>1</b><span id="pg-lobby" class="uni-text"></span><em>9 kills</em></li>
+        <li><b>2</b><span>NightOwl</span><em>7 kills</em></li>
+        <li><b>3</b><span>Rayyan_07</span><em>4 kills</em></li>
+      </ol>
+    </div>
+    <p class="muted">An illustration. The game may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .pg {
+    position: relative;
+    width: min(100%, 400px);
+    border-radius: 18px;
+    overflow: hidden;
+    background: linear-gradient(#c9b98f, #8d7c52 58%, #54492f);
+    color: #fff;
+    font-size: 16px;
+  }
+  .pg-feed {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    max-width: calc(100% - 24px);
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: #14100ae0;
+    font-size: 15px;
+  }
+  .pg-feed .uni-text {
+    color: #ffd467;
+  }
+  .pg-feed i {
+    width: 34px;
+    height: 7px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, #ddd 70%, #0000 70%), #ddd8;
+  }
+  .pg-hero {
+    display: grid;
+    justify-items: center;
+    padding-top: 74px;
+  }
+  .pg-hero p {
+    max-width: 94%;
+    padding: 4px 14px;
+    border-radius: 6px;
+    background: #14100acc;
+    font-size: 23px;
+    overflow-wrap: anywhere;
+  }
+  .pg-hero svg {
+    width: 150px;
+    margin: 6px 0 -6px;
+  }
+  .pg ol {
+    position: relative;
+    display: grid;
+    gap: 5px;
+    padding: 14px;
+    background: #14100af0;
+  }
+  .pg li {
+    display: grid;
+    grid-template-columns: 20px minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #ffffff14;
+  }
+  .pg .you {
+    background: #ffd4672e;
+    box-shadow: inset 3px 0 0 #ffd467;
+  }
+  .pg em {
+    font-style: normal;
+    font-size: 14px;
+    color: #d9d0bb;
+  }
+</style>

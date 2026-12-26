@@ -1,0 +1,29 @@
+{
+  "title": "Bra att veta",
+  "items": [
+    {
+      "question": "Är det gratis?",
+      "answer": "Ja. Du behöver inget konto, det finns ingen vattenstämpel och det kostar inget."
+    },
+    {
+      "question": "Hur kopierar och klistrar jag in skrivstil?",
+      "answer": "Skriv dina ord, tryck på Kopiera bredvid stilen du gillar och klistra in texten i din profil, bildtext eller ditt meddelande."
+    },
+    {
+      "question": "Varför ser vissa personer rutor?",
+      "answer": "Deras enhet eller app saknar en bild av tecknen. Fet skrivstil stöds bäst. Skicka ett test till dig själv först, eller använd en bild."
+    },
+    {
+      "question": "Vilka alfabet fungerar det med?",
+      "answer": "Stilarna som går att kopiera täcker A till Z, och prickar och accenter behålls, så å, ä och ö fungerar. Bokstäver från andra alfabet ändras inte."
+    },
+    {
+      "question": "Får jag använda bilderna kommersiellt?",
+      "answer": "Typsnitten i bilderna kommer från Google Fonts, som publicerar dem med öppna licenser som tillåter kommersiell användning. Läs typsnittets sida innan du registrerar en logotyp."
+    },
+    {
+      "question": "Skickas min text någonstans?",
+      "answer": "Nej. Allt sker i din webbläsare, som bara minns din senaste text på den här enheten."
+    }
+  ]
+}

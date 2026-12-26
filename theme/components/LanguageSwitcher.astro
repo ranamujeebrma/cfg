@@ -1,0 +1,33 @@
+---
+import { localeInfo, locales, type Locale } from 'theme/i18n/locales';
+import { getLocalizedUrl } from 'theme/i18n/utils';
+
+interface Props {
+  locale: Locale;
+  label: string;
+}
+
+const { locale, label } = Astro.props;
+---
+
+<nav aria-label={label}>
+  <p class="font-semibold">{label}</p>
+  <ul class="mt-2 flex flex-wrap gap-x-1 gap-y-0.5 -ms-2.5">
+    {
+      locales.map((code) => (
+        <li>
+          <a
+            href={getLocalizedUrl('/', code)}
+            lang={code}
+            hreflang={code}
+            dir={localeInfo[code].dir}
+            aria-current={code === locale ? 'true' : undefined}
+            class="block rounded-full px-2.5 py-2 text-[15px] hover:bg-wine hover:text-white aria-[current=true]:bg-wine aria-[current=true]:text-white"
+          >
+            {localeInfo[code].name}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

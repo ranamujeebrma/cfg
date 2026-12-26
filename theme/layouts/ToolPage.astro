@@ -1,0 +1,124 @@
+---
+import site from 'src/config/site.json';
+import { previews } from 'src/tools/previews';
+import { toolAt, toolUrl } from 'src/tools/index';
+import Faq from 'theme/components/Faq.astro';
+import JsonLd from 'theme/components/JsonLd.astro';
+import PageHeading from 'theme/components/PageHeading.astro';
+import ScriptFonts from 'theme/components/ScriptFonts.astro';
+import Section from 'theme/components/Section.astro';
+import CardMaker from 'theme/components/tool/CardMaker.astro';
+import ToolGrid from 'theme/components/tool/ToolGrid.astro';
+import ToolWorkspace from 'theme/components/tool/ToolWorkspace.astro';
+import { defaultLocale } from 'theme/i18n/locales';
+import { getTranslations } from 'theme/i18n/utils';
+import BaseLayout from 'theme/layouts/BaseLayout.astro';
+import { fonts } from 'theme/scripts/fonts.js';
+import { fontsIn } from 'theme/visuals/index';
+
+interface Props {
+  path: string;
+}
+
+const tool = toolAt(Astro.props.path);
+const t = getTranslations(defaultLocale);
+const parent = tool.parent ? toolAt(tool.parent) : undefined;
+const trail = [
+  { name: 'Home', href: '/' },
+  ...(parent ? [{ name: parent.h1, href: toolUrl(parent.path) }] : []),
+  { name: tool.h1, href: toolUrl(tool.path) },
+];
+const hasCards = tool.generator.id === 'beautiful';
+const families = [
+  ...fontsIn([tool.generator, tool.sections, tool.generator.start, Object.values(previews)]),
+  ...(tool.generator.id === 'instagram' ? ['Alex Brush', 'Dancing Script'] : []),
+  ...(hasCards ? (fonts as string[][]).map(([name]) => name) : []),
+];
+const absolute = (path: string) => new URL(path, Astro.site).href;
+
+const application = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: tool.h1,
+  url: absolute(toolUrl(tool.path)),
+  description: tool.description,
+  applicationCategory: { style: 'DesignApplication', social: 'SocialNetworkingApplication', game: 'UtilitiesApplication' }[tool.group],
+  operatingSystem: 'Any',
+  browserRequirements: 'Requires JavaScript',
+  isPartOf: { '@type': 'WebSite', name: site.name, url: absolute('/') },
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+};
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: trail.map(({ name, href }, i) => ({ '@type': 'ListItem', position: i + 1, name, item: absolute(href) })),
+};
+const faqPage = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: tool.questions.map(({ question, answer }) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: answer },
+  })),
+};
+---
+
+<BaseLayout title={tool.title} description={tool.description} glow="h-[clamp(440px,36vw,500px)] max-md:h-[500px]">
+  <Fragment slot="head">
+    <JsonLd data={application} />
+    <JsonLd data={breadcrumb} />
+    <JsonLd data={faqPage} />
+    <ScriptFonts families={families} />
+  </Fragment>
+
+  <nav aria-label="Breadcrumb" class="mb-3 px-3 text-[15px] text-[#fbe9e6]">
+    <ol class="flex flex-wrap gap-x-2">
+      {
+        trail.map(({ name, href }, i) =>
+          i < trail.length - 1 ? (
+            <li>
+              <a href={href} class="inline-block py-1 underline-offset-4 hover:underline">
+                {name}
+              </a>
+              <span aria-hidden="true"> /</span>
+            </li>
+          ) : (
+            <li aria-current="page" class="py-1">
+              {name}
+            </li>
+          ),
+        )
+      }
+    </ol>
+  </nav>
+  <PageHeading title={tool.h1} intro={tool.intro} />
+  <ToolWorkspace tool={tool} t={t} />
+
+  <div class="pt-[clamp(40px,5vw,72px)]">
+    {tool.sections.map((section, i) => <Section section={section} flip={i % 2 === 1} />)}
+  </div>
+  {hasCards && <CardMaker t={t} />}
+  <ToolGrid
+    title="More cursive tools"
+    text="Each one is a different generator. Type a word to see it in all of them."
+    inputLabel="Try a word"
+    labels={t.common}
+    current={tool}
+  />
+  <Faq title={tool.questionsTitle} items={tool.questions} />
+</BaseLayout>
+
+<script>
+  // The card maker is a separate download that waits until its section is close.
+  const section = document.getElementById('cards');
+  if (section)
+    new IntersectionObserver(
+      (entries, observer) => {
+        if (!entries.some((entry) => entry.isIntersecting)) return;
+        observer.disconnect();
+        import('theme/scripts/card-maker.js');
+      },
+      { rootMargin: '800px' },
+    ).observe(section);
+</script>

@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Generator Font Sambung",
+    "description": "Generator font sambung gratis. Ketik teks, salin tulisan sambung untuk Instagram, TikTok, atau Discord, atau simpan sebagai PNG transparan."
+  },
+  "hero": {
+    "intro": "Ubah kata-kata Anda menjadi tulisan indah untuk disalin ke mana saja atau disimpan sebagai gambar."
+  },
+  "tool": {
+    "write": "Tulis teks Anda di sini",
+    "placeholder": "Ketik atau tempel kata-kata Anda",
+    "copyMain": "Salin tulisan sambung",
+    "clear": "Hapus",
+    "undo": "Urungkan",
+    "plain": "Teks biasa",
+    "plainHelp": "Mengubah huruf hias kembali menjadi huruf biasa",
+    "alreadyPlain": "Ini sudah teks biasa",
+    "tabText": "Salin teks",
+    "tabImage": "Buat gambar",
+    "tabAlphabet": "Alfabet",
+    "all": "Semua",
+    "cursive": "Sambung",
+    "decorated": "Berhias",
+    "other": "Gaya lain",
+    "saved": "Tersimpan",
+    "copy": "Salin",
+    "copied": "{name} disalin",
+    "empty": "Ketik teks terlebih dahulu",
+    "failed": "Tidak berhasil di sini. Coba cara lain.",
+    "noneSaved": "Belum ada yang disimpan. Ketuk hati di samping gaya untuk menyimpannya di sini.",
+    "ink": "Tinta",
+    "background": "Latar",
+    "slant": "Kemiringan",
+    "thickness": "Ketebalan",
+    "flourish": "Hiasan garis bawah",
+    "width": "Lebar gambar",
+    "downloadImage": "Unduh PNG",
+    "copyImage": "Salin gambar",
+    "imageCopied": "Gambar disalin",
+    "alphabetHelp": "Ketuk satu huruf untuk menyalin huruf itu saja.",
+    "bold": "Tebal",
+    "regular": "Biasa",
+    "formal": "Formal",
+    "signature": "Tanda tangan",
+    "brush": "Kuas",
+    "casual": "Santai",
+    "school": "Sekolah",
+    "yourText": "Teks Anda"
+  },
+  "cards": {
+    "title": "Buat kartu untuk segala acara",
+    "text": "Pilih kartu, lalu ubah setiap kata, warna, dan desain. Kartu tegak dan mendatar siap dicetak berukuran 5 × 7 inci.",
+    "heading": "Judul kecil",
+    "main": "Kata utama",
+    "message": "Pesan",
+    "signoff": "Penutup",
+    "design": "Desain",
+    "colours": "Warna",
+    "font": "Font sambung",
+    "shape": "Bentuk",
+    "portrait": "Tegak",
+    "square": "Persegi",
+    "landscape": "Mendatar",
+    "reset": "Atur ulang kartu ini",
+    "download": "Unduh kartu",
+    "newLook": "Tampilan baru",
+    "love": "Cinta",
+    "family": "Keluarga",
+    "festivals": "Hari raya",
+    "everyday": "Sehari-hari"
+  },
+  "how": {
+    "title": "Cara kerja {title}",
+    "steps": [
+      {
+        "title": "Ketik kata-kata Anda",
+        "text": "Tulis atau tempel hingga 500 karakter. Semua gaya berubah saat Anda mengetik."
+      },
+      {
+        "title": "Pilih gaya",
+        "text": "Bandingkan 22 gaya teks, atau buka tab gambar untuk 30 font sambung."
+      },
+      {
+        "title": "Salin atau simpan",
+        "text": "Salin teks dan tempel di aplikasi apa pun, atau unduh PNG dengan latar transparan."
+      }
+    ],
+    "unicodeTitle": "Bagaimana teks menjadi tulisan sambung",
+    "unicodeText": "Unicode, kumpulan karakter yang dipakai ponsel dan komputer, memiliki huruf sambung tersendiri. Alat ini menukar setiap huruf dengan padanannya, jadi gayanya tetap ada saat teks ditempel."
+  },
+  "chart": {
+    "title": "Berbagai font sambung dan gaya hias",
+    "text": "Tampilan setiap jenis teks, apa yang terjadi pada angka, dan di mana gaya itu cocok.",
+    "colStyle": "Gaya",
+    "colExample": "Contoh",
+    "colNumbers": "Angka",
+    "colBest": "Cocok untuk",
+    "plain": "Tetap biasa",
+    "matching": "Mengikuti gaya",
+    "best": {
+      "cursive": "Bio dan keterangan singkat",
+      "bold": "Nama dan judul; tulisan sambung dengan dukungan terluas",
+      "fr": "Nama band dan judul dramatis",
+      "ds": "Inisial dan satu kata",
+      "sc": "Subjudul yang tenang",
+      "ci": "Kata pendek yang ceria"
+    }
+  },
+  "tools": {
+    "title": "Alat tulisan sambung untuk setiap kebutuhan",
+    "text": "Masing-masing adalah generator berbeda dengan pengaturannya sendiri. Ketik satu kata untuk melihatnya di semua alat. Halaman alat berbahasa Inggris.",
+    "word": "Coba satu kata"
+  }
+}

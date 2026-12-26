@@ -1,0 +1,68 @@
+---
+import type { Translations } from 'theme/i18n/utils';
+
+interface Props {
+  t: Translations;
+}
+
+const { tool } = Astro.props.t;
+---
+
+<section class="app mt-8" id="studio" aria-label={tool.write}>
+  <div class="bar">
+    <label for="text">{tool.write}</label>
+    <span id="count" dir="ltr"></span>
+    <div class="field">
+      <textarea id="text" rows="1" maxlength="500" spellcheck="false" dir="auto" placeholder={tool.placeholder}></textarea>
+      <button type="button" class="main" id="quick">{tool.copyMain}</button>
+    </div>
+  </div>
+  <div class="tabs">
+    <div class="seg" id="tabs" role="group" aria-label={tool.write}></div>
+    <div class="mini">
+      <button type="button" id="clear">{tool.clear}</button>
+      <button type="button" id="plain" title={tool.plainHelp}>{tool.plain}</button>
+    </div>
+  </div>
+
+  <div class="pane" id="ptext">
+    <div class="list nav" id="groups" role="group" aria-label={tool.tabText}></div>
+    <ul id="styles"></ul>
+  </div>
+
+  <div class="pane" id="pimage" hidden>
+    <div class="list">
+      <div id="kinds" role="group" aria-label={tool.tabImage}></div>
+      <div id="fonts"></div>
+    </div>
+    <div class="stage" id="stage"><canvas id="cv" role="img" aria-label={tool.tabImage}></canvas></div>
+    <div class="set">
+      <div><span class="lab">{tool.ink}</span><div class="sw" id="inks" role="group" aria-label={tool.ink}></div></div>
+      <div>
+        <span class="lab">{tool.background}</span>
+        <div class="sw" id="bgs" role="group" aria-label={tool.background}></div>
+      </div>
+      <div class="two">
+        <label for="slant">{tool.slant}<input type="range" id="slant" min="-10" max="25" /></label>
+        <label for="weight">{tool.thickness}<input type="range" id="weight" min="0" max="10" /></label>
+      </div>
+      <button type="button" class="sw2" id="flourish">{tool.flourish}</button>
+      <div>
+        <span class="lab mb-1.5">{tool.width}</span>
+        <div class="seg" id="sizes" role="group" aria-label={tool.width}></div>
+      </div>
+      <div class="save">
+        <button type="button" class="main" id="dl">{tool.downloadImage}</button>
+        <button type="button" class="line" id="ci">{tool.copyImage}</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="pane" id="pabc" hidden>
+    <div class="flex flex-wrap items-center justify-between gap-2">
+      <p>{tool.alphabetHelp}</p>
+      <div class="seg" id="abcw" role="group" aria-label={tool.tabAlphabet}></div>
+    </div>
+    <div id="abc" class="u"></div>
+  </div>
+</section>

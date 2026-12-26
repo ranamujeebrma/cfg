@@ -1,0 +1,66 @@
+{
+  "header": [
+    {
+      "key": "tools",
+      "href": "/#tools"
+    },
+    {
+      "key": "how",
+      "href": "/#how-it-works"
+    },
+    {
+      "key": "questions",
+      "href": "/#questions"
+    },
+    {
+      "key": "blog",
+      "href": "/blog/"
+    },
+    {
+      "key": "about",
+      "href": "/about-us/"
+    },
+    {
+      "key": "contact",
+      "href": "/contact-us/"
+    }
+  ],
+  "action": {
+    "key": "start",
+    "href": "/#studio"
+  },
+  "footer": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "about",
+      "href": "/about-us/"
+    },
+    {
+      "key": "faq",
+      "href": "/#questions"
+    },
+    {
+      "key": "privacy",
+      "href": "/privacy/"
+    },
+    {
+      "key": "terms",
+      "href": "/terms/"
+    },
+    {
+      "key": "contact",
+      "href": "/contact-us/"
+    },
+    {
+      "key": "blog",
+      "href": "/blog/"
+    },
+    {
+      "key": "sitemap",
+      "href": "/sitemap/"
+    }
+  ]
+}

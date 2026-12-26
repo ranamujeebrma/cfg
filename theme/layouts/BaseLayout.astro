@@ -1,0 +1,162 @@
+---
+import navigation from 'src/config/navigation.json';
+import { tools, toolUrl } from 'src/tools';
+import site from 'src/config/site.json';
+import social from 'src/config/social.json';
+import webmaster from 'src/config/webmaster.json';
+import Footer from 'theme/components/Footer.astro';
+import Header from 'theme/components/Header.astro';
+import JsonLd from 'theme/components/JsonLd.astro';
+import { defaultLocale, localeInfo, locales } from 'theme/i18n/locales';
+import { getLocaleFromUrl, getLocalizedUrl, getNavUrl, getTranslations } from 'theme/i18n/utils';
+import 'theme/styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  /** Overrides the canonical URL, which is otherwise this page's own address. */
+  canonical?: string;
+  image?: { src: string; width: number; height: number; alt: string };
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  /** Height of the wine glow behind the top of the page. */
+  glow?: string;
+}
+
+const {
+  title,
+  description,
+  canonical,
+  image = site.ogImage,
+  type = 'website',
+  noindex = false,
+  glow = 'h-[300px]',
+} = Astro.props;
+
+const locale = getLocaleFromUrl(Astro.url);
+const t = getTranslations(locale);
+const { og, dir } = localeInfo[locale];
+const absolute = (path: string) => new URL(path, Astro.site).href;
+const url = canonical ?? absolute(Astro.url.pathname);
+const imageUrl = absolute(image.src);
+const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
+const path = Astro.url.pathname;
+const isHome = path === getLocalizedUrl('/', locale);
+const labels: Record<string, string> = t.common;
+
+const organization = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: site.name,
+  url: absolute('/'),
+  legalName: site.legalName,
+  logo: {
+    '@type': 'ImageObject',
+    url: absolute(site.logo.src),
+    width: site.logo.width,
+    height: site.logo.height,
+  },
+  description: t.site.description,
+  sameAs: Object.values(social).filter(Boolean),
+};
+
+const navigationGraph = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    ...navigation.header.map(({ key, href }) => ({ name: labels[key] ?? key, url: getNavUrl(href, locale) })),
+    ...tools.map(({ path, h1 }) => ({ name: h1, url: toolUrl(path) })),
+  ].map(({ name, url }, index) => ({
+    '@type': 'SiteNavigationElement',
+    position: index + 1,
+    name,
+    url: absolute(url),
+  })),
+};
+
+const pageSchemas: Record<string, string> = { '/about-us/': 'AboutPage', '/contact-us/': 'ContactPage' };
+const pageSchema = pageSchemas[path] && {
+  '@context': 'https://schema.org',
+  '@type': pageSchemas[path],
+  name: title,
+  description,
+  url,
+  isPartOf: { '@type': 'WebSite', name: site.name, url: absolute('/') },
+};
+---
+
+<!doctype html>
+<html lang={locale} dir={dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={url} />
+    <meta name="robots" content={robots} />
+    <meta name="googlebot" content={robots} />
+    <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
+    <link rel="icon" type="image/svg+xml" href={site.favicon} />
+    <meta name="theme-color" content="#3d0618" />
+
+    {webmaster.google && <meta name="google-site-verification" content={webmaster.google} />}
+    {webmaster.bing && <meta name="msvalidate.01" content={webmaster.bing} />}
+    {webmaster.yandex && <meta name="yandex-verification" content={webmaster.yandex} />}
+
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={url} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:locale" content={og} />
+    <meta property="og:type" content={type} />
+    <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:width" content={String(image.width)} />
+    <meta property="og:image:height" content={String(image.height)} />
+    <meta property="og:image:alt" content={image.alt} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={imageUrl} />
+
+    {
+      isHome && (
+        <Fragment>
+          {locales.map((code) => (
+            <link rel="alternate" hreflang={code} href={absolute(getLocalizedUrl('/', code))} />
+          ))}
+          <link rel="alternate" hreflang="x-default" href={absolute(getLocalizedUrl('/', defaultLocale))} />
+        </Fragment>
+      )
+    }
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Great+Vibes&family=Instrument+Sans:wght@400;500;600&display=swap"
+    />
+    <script is:inline>
+      // Set the saved colour mode before the first paint.
+      try {
+        const mode = localStorage.getItem('cursive-theme');
+        if (mode) document.documentElement.dataset.theme = mode;
+      } catch {}
+    </script>
+
+    <JsonLd data={organization} />
+    <JsonLd data={navigationGraph} />
+    {pageSchema && <JsonLd data={pageSchema} />}
+    <slot name="head" />
+  </head>
+  <body>
+    <a href="#content" class="pill sr-only z-50 focus:not-sr-only focus:absolute focus:start-4 focus:top-4 focus:px-5">
+      {t.common.skip}
+    </a>
+    <div class:list={['glow', glow]}></div>
+    <Header locale={locale} t={t} />
+    <main id="content" class="wrap pt-3.5">
+      <slot />
+    </main>
+    <Footer locale={locale} t={t} />
+  </body>
+</html>

@@ -1,0 +1,26 @@
+---
+interface Props {
+  title: string;
+  steps: { title: string; text: string }[];
+}
+
+const { title, steps } = Astro.props;
+---
+
+<section class="section" id="how-it-works">
+  <h2>{title}</h2>
+  <ol class="mt-10 grid gap-x-11 gap-y-8 md:grid-cols-3">
+    {
+      steps.map((step, index) => (
+        <li>
+          <span class="font-display text-[44px] leading-none text-hi" aria-hidden="true">
+            {index + 1}
+          </span>
+          <h3 class="mt-3 mb-1.5">{step.title}</h3>
+          <p class="max-w-[42ch] text-soft">{step.text}</p>
+        </li>
+      ))
+    }
+  </ol>
+  <slot />
+</section>

@@ -1,0 +1,16 @@
+---
+import { styles } from 'theme/scripts/unicode-styles.js';
+
+interface Props {
+  text: string;
+  /** A style id from unicode-styles.js, such as "cursive" or "bold". */
+  variant?: string;
+}
+
+const { text, variant = 'cursive' } = Astro.props;
+const style = styles.find((entry) => entry[0] === variant);
+if (!style) throw new Error(`Unknown text style "${variant}"`);
+const convert = style[3] as (text: string) => string;
+---
+
+<p class="rounded-2xl bg-tint px-6 py-5 text-[28px] leading-snug wrap-anywhere"><span class="sr-only">{text}</span><span aria-hidden="true">{convert(text)}</span></p>

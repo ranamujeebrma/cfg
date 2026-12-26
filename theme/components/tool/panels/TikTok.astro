@@ -1,0 +1,143 @@
+---
+import Chips from 'theme/components/tool/Chips.astro';
+import type { Generator } from 'theme/generators/spec';
+
+const { controls } = Astro.props.spec as Generator;
+const extras = ['✧', '♡', '☾', '❀', '𓆩♡𓆪', '☕', '🎬', '📍'];
+---
+
+<div class="work duo">
+  <div class="fields">
+    <div class="grid gap-4 sm:grid-cols-2">
+      <label>Nickname<input data-text="name" maxlength="40" /></label>
+      <label>Username<input data-text="handle" maxlength="24" /></label>
+    </div>
+    <div>
+      <span class="lab">Add to the bio</span>
+      <div class="chips" id="tt-extras">{extras.map((extra) => <button type="button" class="uni-text">{extra}</button>)}</div>
+    </div>
+    {controls.map((control) => <Chips control={control} />)}
+    <div class="grid gap-5 sm:grid-cols-2">
+      <div class="room" id="m-bio" aria-live="polite"></div>
+      <div class="room" id="m-name" aria-live="polite"></div>
+    </div>
+    <div class="report">
+      <h2>Box check</h2>
+      <div id="boxes" class="box-list"></div>
+      <p id="verdict" aria-live="polite"></p>
+      <button type="button" data-act="fix">Remove the risky ones</button>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <button type="button" class="main" data-act="copy">Copy bio</button>
+      <button type="button" class="line" data-act="name">Copy nickname</button>
+    </div>
+  </div>
+  <div class="view" aria-label="Preview">
+    <div class="tt-card">
+      <span class="tt-face"></span>
+      <p id="tt-name" class="uni-text tt-name"></p>
+      <p id="tt-handle" class="tt-dim"></p>
+      <div class="tt-row">
+        <span><b>112</b>Following</span><span><b>8.4K</b>Followers</span><span><b>96K</b>Likes</span>
+      </div>
+      <p id="tt-bio" class="uni-text tt-bio"></p>
+      <div class="tt-grid"><i>1.2K</i><i>18K</i><i>940</i><i>3.1K</i><i>22K</i><i>5K</i></div>
+    </div>
+    <p class="muted">An illustration. The app may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .box-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 10px 0;
+  }
+  .box-list span {
+    display: grid;
+    place-items: center;
+    min-width: 36px;
+    height: 36px;
+    padding: 0 6px;
+    border-radius: 9px;
+    font-size: 18px;
+    background: light-dark(#dff0e3, #17351f);
+  }
+  .box-list .is-watch {
+    background: light-dark(#fbeccb, #3d2c08);
+  }
+  .box-list .is-risky {
+    background: light-dark(#fbdcdc, #481419);
+    box-shadow: inset 0 0 0 1.5px light-dark(#a3172a, #ff9aa3);
+  }
+  .tt-card {
+    width: min(100%, 330px);
+    padding: 28px 0 0;
+    border-radius: 28px;
+    overflow: hidden;
+    background: #121212;
+    color: #fff;
+    text-align: center;
+  }
+  .tt-face {
+    display: block;
+    width: 88px;
+    height: 88px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #ffe1c9, #e2738f 55%, #5a1230);
+    box-shadow:
+      -3px 0 0 #6fe3e0,
+      3px 0 0 #ef4a72;
+  }
+  .tt-name {
+    padding: 0 16px;
+    font-size: 21px;
+    font-weight: 600;
+  }
+  .tt-dim {
+    color: #b5b0b2;
+    font-size: 15px;
+  }
+  .tt-row {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin: 14px 0;
+    font-size: 14px;
+    color: #b5b0b2;
+  }
+  .tt-row b {
+    display: block;
+    color: #fff;
+    font-size: 17px;
+  }
+  .tt-bio {
+    padding: 0 22px;
+    min-height: 48px;
+    font-size: 15px;
+    line-height: 1.5;
+    white-space: pre-line;
+  }
+  .tt-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 18px;
+  }
+  .tt-grid i {
+    display: flex;
+    align-items: end;
+    aspect-ratio: 3/4;
+    padding: 6px 8px;
+    font: 600 13px var(--font-sans);
+    background: linear-gradient(200deg, #47323a, #1f1418);
+  }
+  .tt-grid i:nth-child(3n + 2) {
+    background: linear-gradient(160deg, #8f3a55, #2f0f1c);
+  }
+  .tt-grid i:nth-child(4n) {
+    background: linear-gradient(160deg, #2f6d72, #10272a);
+  }
+</style>

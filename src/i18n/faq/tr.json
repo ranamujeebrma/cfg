@@ -1,0 +1,29 @@
+{
+  "title": "Bilmekte fayda var",
+  "items": [
+    {
+      "question": "Ücretsiz mi?",
+      "answer": "Evet. Hesap açmanız gerekmez, filigran yoktur ve ücret alınmaz."
+    },
+    {
+      "question": "El yazısı fontunu nasıl kopyalayıp yapıştırırım?",
+      "answer": "Sözlerinizi yazın, beğendiğiniz stilin yanındaki Kopyala düğmesine basın ve metni biyografinize, açıklamanıza veya mesajınıza yapıştırın."
+    },
+    {
+      "question": "Neden bazı kişiler kutucuk görüyor?",
+      "answer": "Cihazlarında veya uygulamalarında bu karakterlerin çizimi yoktur. En çok desteklenen stil kalın el yazısıdır. Önce kendinize bir deneme gönderin veya resim kullanın."
+    },
+    {
+      "question": "Hangi alfabelerle çalışır?",
+      "answer": "Kopyalanabilen stiller A’dan Z’ye harfleri kapsar ve ç, ş, ğ gibi harflerin işaretlerini korur. Noktasız ı ve diğer alfabelerin harfleri değişmez."
+    },
+    {
+      "question": "Resimleri ticari amaçla kullanabilir miyim?",
+      "answer": "Resimlerdeki fontlar Google Fonts’tan gelir ve ticari kullanıma izin veren açık lisanslarla yayımlanır. Logo tescil ettirmeden önce fontun sayfasını kontrol edin."
+    },
+    {
+      "question": "Metnim bir yere gönderiliyor mu?",
+      "answer": "Hayır. Her şey tarayıcınızda olur ve son metniniz yalnızca bu cihazda saklanır."
+    }
+  ]
+}

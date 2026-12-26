@@ -1,0 +1,29 @@
+{
+  "title": "Gut zu wissen",
+  "items": [
+    {
+      "question": "Ist es kostenlos?",
+      "answer": "Ja. Kein Konto, kein Wasserzeichen und keine Kosten."
+    },
+    {
+      "question": "Wie kopiere ich Schreibschrift und füge sie ein?",
+      "answer": "Gib deinen Text ein, drücke neben dem gewünschten Stil auf Kopieren und füge ihn in Bio, Bildtext oder Nachricht ein."
+    },
+    {
+      "question": "Warum sehen manche Leute Kästchen?",
+      "answer": "Ihr Gerät oder ihre App hat keine Darstellung für diese Zeichen. Fette Schreibschrift wird am besten unterstützt. Schicke dir erst einen Test oder nimm ein Bild."
+    },
+    {
+      "question": "Mit welchen Alphabeten funktioniert es?",
+      "answer": "Die kopierbaren Stile decken die Buchstaben A bis Z ab, Akzente und Umlaute bleiben erhalten. Buchstaben anderer Alphabete bleiben unverändert."
+    },
+    {
+      "question": "Darf ich die Bilder kommerziell nutzen?",
+      "answer": "Die Schriften stammen von Google Fonts und stehen unter offenen Lizenzen, die kommerzielle Nutzung erlauben. Lies die Seite der Schrift, bevor du ein Logo anmeldest."
+    },
+    {
+      "question": "Wird mein Text irgendwohin gesendet?",
+      "answer": "Nein. Alles passiert in deinem Browser, der deinen letzten Text nur auf diesem Gerät speichert."
+    }
+  ]
+}

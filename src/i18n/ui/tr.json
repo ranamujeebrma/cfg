@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "El Yazısı Font Oluşturucu",
+    "description": "Ücretsiz el yazısı font oluşturucu. Metninizi yazın, Instagram, TikTok veya Discord için el yazısı olarak kopyalayın ya da şeffaf PNG olarak kaydedin."
+  },
+  "hero": {
+    "intro": "Sözlerinizi istediğiniz yere kopyalayabileceğiniz veya resim olarak kaydedebileceğiniz zarif bir yazıya dönüştürün."
+  },
+  "tool": {
+    "write": "Metninizi buraya yazın",
+    "placeholder": "Yazın veya yapıştırın",
+    "copyMain": "El yazısını kopyala",
+    "clear": "Temizle",
+    "undo": "Geri al",
+    "plain": "Düz metin",
+    "plainHelp": "Süslü harfleri normal harflere çevirir",
+    "alreadyPlain": "Bu zaten düz metin",
+    "tabText": "Metni kopyala",
+    "tabImage": "Resim oluştur",
+    "tabAlphabet": "Alfabe",
+    "all": "Tümü",
+    "cursive": "El yazısı",
+    "decorated": "Süslü",
+    "other": "Diğer stiller",
+    "saved": "Kaydedilenler",
+    "copy": "Kopyala",
+    "copied": "{name} kopyalandı",
+    "empty": "Önce bir metin yazın",
+    "failed": "Burada olmadı. Lütfen başka bir yol deneyin.",
+    "noneSaved": "Henüz kayıt yok. Bir stili burada saklamak için yanındaki kalbe dokunun.",
+    "ink": "Mürekkep",
+    "background": "Arka plan",
+    "slant": "Eğim",
+    "thickness": "Kalınlık",
+    "flourish": "Süslü alt çizgi",
+    "width": "Resim genişliği",
+    "downloadImage": "PNG indir",
+    "copyImage": "Resmi kopyala",
+    "imageCopied": "Resim kopyalandı",
+    "alphabetHelp": "Yalnızca bir harfi kopyalamak için ona dokunun.",
+    "bold": "Kalın",
+    "regular": "Normal",
+    "formal": "Resmî",
+    "signature": "İmza",
+    "brush": "Fırça",
+    "casual": "Rahat",
+    "school": "Okul",
+    "yourText": "Metniniz"
+  },
+  "cards": {
+    "title": "Her özel gün için kart hazırlayın",
+    "text": "Bir kart seçin, her kelimeyi, rengi ve deseni değiştirin. Dikey ve yatay kartlar 5 × 7 inç baskıya uygundur.",
+    "heading": "Küçük başlık",
+    "main": "Ana metin",
+    "message": "Mesaj",
+    "signoff": "Kapanış",
+    "design": "Desen",
+    "colours": "Renkler",
+    "font": "El yazısı fontu",
+    "shape": "Biçim",
+    "portrait": "Dikey",
+    "square": "Kare",
+    "landscape": "Yatay",
+    "reset": "Bu kartı sıfırla",
+    "download": "Kartı indir",
+    "newLook": "Yeni görünüm",
+    "love": "Aşk",
+    "family": "Aile",
+    "festivals": "Bayramlar",
+    "everyday": "Günlük"
+  },
+  "how": {
+    "title": "{title} nasıl çalışır?",
+    "steps": [
+      {
+        "title": "Sözlerinizi yazın",
+        "text": "En fazla 500 karakter yazın veya yapıştırın. Yazdıkça tüm stiller güncellenir."
+      },
+      {
+        "title": "Bir stil seçin",
+        "text": "22 metin stilini karşılaştırın veya 30 el yazısı fontu için resim sekmesini açın."
+      },
+      {
+        "title": "Kopyalayın veya kaydedin",
+        "text": "Metni kopyalayıp istediğiniz uygulamaya yapıştırın ya da şeffaf arka planlı bir PNG indirin."
+      }
+    ],
+    "unicodeTitle": "Metin nasıl el yazısına dönüşür?",
+    "unicodeText": "Telefonların ve bilgisayarların ortak karakter kümesi olan Unicode’da ayrı el yazısı harfleri vardır. Araç her harfi el yazısı karşılığıyla değiştirir, bu yüzden stil yapıştırınca da korunur."
+  },
+  "chart": {
+    "title": "Farklı el yazısı fontları ve süslü stiller",
+    "text": "Her metin türü nasıl görünür, rakamlara ne olur ve nerede iyi durur.",
+    "colStyle": "Stil",
+    "colExample": "Örnek",
+    "colNumbers": "Rakamlar",
+    "colBest": "Uygun olduğu yer",
+    "plain": "Aynı kalır",
+    "matching": "Stile uyar",
+    "best": {
+      "cursive": "Kısa biyografiler ve açıklamalar",
+      "bold": "İsimler ve başlıklar; en çok desteklenen el yazısı",
+      "fr": "Grup adları ve çarpıcı başlıklar",
+      "ds": "Baş harfler ve tek kelimeler",
+      "sc": "Sade alt başlıklar",
+      "ci": "Eğlenceli kısa kelimeler"
+    }
+  },
+  "tools": {
+    "title": "Her iş için ayrı bir el yazısı aracı",
+    "text": "Her biri kendi ayarları olan farklı bir oluşturucudur. Bir kelime yazın ve hepsinde görün. Araç sayfaları İngilizcedir.",
+    "word": "Bir kelime deneyin"
+  }
+}

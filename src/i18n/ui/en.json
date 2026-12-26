@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Cursive Font Generator",
+    "description": "Free cursive font generator. Type your text, copy it in cursive for Instagram, TikTok, Discord and more, or save it as a transparent PNG in 30 script fonts."
+  },
+  "hero": {
+    "intro": "Turn your words into elegant script to copy anywhere or save as an image."
+  },
+  "tool": {
+    "write": "Write your text here",
+    "placeholder": "Type or paste your words",
+    "copyMain": "Copy cursive",
+    "clear": "Clear",
+    "undo": "Undo",
+    "plain": "Make plain",
+    "plainHelp": "Turns pasted fancy letters back into ordinary ones",
+    "alreadyPlain": "This is already plain text",
+    "tabText": "Copy text",
+    "tabImage": "Make image",
+    "tabAlphabet": "Alphabet",
+    "all": "All",
+    "cursive": "Cursive",
+    "decorated": "Decorated",
+    "other": "Other fancy",
+    "saved": "Saved",
+    "copy": "Copy",
+    "copied": "{name} copied",
+    "empty": "Type some text first",
+    "failed": "That did not work here. Please try another way.",
+    "noneSaved": "Nothing saved yet. Tap the heart beside a style to keep it here.",
+    "ink": "Ink",
+    "background": "Background",
+    "slant": "Slant",
+    "thickness": "Thickness",
+    "flourish": "Underline flourish",
+    "width": "Image width",
+    "downloadImage": "Download PNG",
+    "copyImage": "Copy image",
+    "imageCopied": "Image copied",
+    "alphabetHelp": "Tap a letter to copy just that one.",
+    "bold": "Bold",
+    "regular": "Regular",
+    "formal": "Formal",
+    "signature": "Signature",
+    "brush": "Brush",
+    "casual": "Casual",
+    "school": "School",
+    "yourText": "Your text"
+  },
+  "cards": {
+    "title": "Make a card for any occasion",
+    "text": "Pick a card and change every word, colour and design. Portrait and landscape cards are sized to print at 5 × 7 inches.",
+    "heading": "Small heading",
+    "main": "Main words",
+    "message": "Message",
+    "signoff": "Sign-off",
+    "design": "Design",
+    "colours": "Colours",
+    "font": "Cursive font",
+    "shape": "Shape",
+    "portrait": "Portrait",
+    "square": "Square",
+    "landscape": "Landscape",
+    "reset": "Reset this card",
+    "download": "Download card",
+    "newLook": "New look",
+    "love": "Love",
+    "family": "Family",
+    "festivals": "Festivals",
+    "everyday": "Everyday"
+  },
+  "how": {
+    "title": "How {title} works",
+    "steps": [
+      {
+        "title": "Type your words",
+        "text": "Write or paste up to 500 characters. Every style updates as you type."
+      },
+      {
+        "title": "Pick a style",
+        "text": "Compare 22 text styles, or open the image tab for 30 script fonts."
+      },
+      {
+        "title": "Copy or save",
+        "text": "Copy the text and paste it into any app, or download a PNG with a clear background."
+      }
+    ],
+    "unicodeTitle": "How text becomes cursive",
+    "unicodeText": "Unicode, the character set that phones and computers share, includes separate script letters. The tool swaps each of your letters for its script twin, so the style travels with the text when you paste it."
+  },
+  "chart": {
+    "title": "Different cursive fonts and fancy styles",
+    "text": "What each kind of text looks like, what happens to numbers and where it works well.",
+    "colStyle": "Style",
+    "colExample": "Example",
+    "colNumbers": "Numbers",
+    "colBest": "Good for",
+    "plain": "Stay ordinary",
+    "matching": "Match the style",
+    "best": {
+      "cursive": "Short bios and captions",
+      "bold": "Names and headings; the most widely supported cursive",
+      "fr": "Band names and dramatic titles",
+      "ds": "Initials and single words",
+      "sc": "Quiet subtitles",
+      "ci": "Playful short words"
+    }
+  },
+  "tools": {
+    "title": "Twenty-one cursive tools, one for each job",
+    "text": "Each one is a different generator with its own settings and result. Type a word to see it in all of them.",
+    "word": "Try a word"
+  }
+}

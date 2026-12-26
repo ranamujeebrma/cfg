@@ -1,0 +1,10 @@
+---
+import { getLocaleFromParams, getLocaleStaticPaths } from 'theme/i18n/utils';
+import HomePage from 'theme/layouts/HomePage.astro';
+
+export const getStaticPaths = getLocaleStaticPaths;
+
+const locale = getLocaleFromParams(Astro.params);
+---
+
+<HomePage locale={locale} />

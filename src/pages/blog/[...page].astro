@@ -1,0 +1,75 @@
+---
+import type { GetStaticPaths, InferGetStaticPropsType } from 'astro';
+import site from 'src/config/site.json';
+import { getPosts, postsPerPage } from 'theme/blog';
+import Pagination from 'theme/components/blog/Pagination.astro';
+import PostCard from 'theme/components/blog/PostCard.astro';
+import JsonLd from 'theme/components/JsonLd.astro';
+import PageHeading from 'theme/components/PageHeading.astro';
+import BaseLayout from 'theme/layouts/BaseLayout.astro';
+
+export const getStaticPaths = (async ({ paginate }) =>
+  paginate(await getPosts(), { pageSize: postsPerPage })) satisfies GetStaticPaths;
+
+type Props = InferGetStaticPropsType<typeof getStaticPaths>;
+
+const { page } = Astro.props as Props;
+const absolute = (path: string) => new URL(path, Astro.site).href;
+const suffix = page.currentPage > 1 ? `, Page ${page.currentPage}` : '';
+const title = `Cursive Writing Blog${suffix}`;
+const description = `Short guides to cursive text, script fonts and cards${suffix.toLowerCase()}.`;
+const postUrl = (id: string) => absolute(`/blog/${id}/`);
+
+const blogSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Blog',
+  name: title,
+  description,
+  url: absolute(Astro.url.pathname),
+  publisher: { '@type': 'Organization', name: site.name, url: absolute('/') },
+  blogPost: page.data.map((post) => ({
+    '@type': 'BlogPosting',
+    headline: post.data.title,
+    url: postUrl(post.id),
+    datePublished: post.data.date.toISOString(),
+  })),
+};
+const listSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  numberOfItems: page.total,
+  itemListElement: page.data.map((post, index) => ({
+    '@type': 'ListItem',
+    position: page.start + index + 1,
+    name: post.data.title,
+    url: postUrl(post.id),
+  })),
+};
+---
+
+<BaseLayout title={title} description={description} glow="h-[360px]">
+  <Fragment slot="head">
+    <JsonLd data={blogSchema} />
+    <JsonLd data={listSchema} />
+  </Fragment>
+  <PageHeading title={title} intro="Short guides to cursive text, script fonts and cards." />
+  <div class="mt-8 mb-24">
+    {
+      page.total > 0 ? (
+        <Fragment>
+          <p class="mb-4 text-white">
+            Showing {page.start + 1} to {page.end + 1} of {page.total} posts
+          </p>
+          <div class="grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+            {page.data.map((post, index) => (
+              <PostCard post={post} eager={index < 3} />
+            ))}
+          </div>
+          <Pagination page={page} />
+        </Fragment>
+      ) : (
+        <p class="panel p-10">No posts yet.</p>
+      )
+    }
+  </div>
+</BaseLayout>

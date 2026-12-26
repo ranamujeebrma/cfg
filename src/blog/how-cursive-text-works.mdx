@@ -1,0 +1,40 @@
+---
+title: How Ordinary Text Becomes Cursive
+description: The letters you copy are not a font. Here is what they are, and why the style survives a paste.
+image: ./images/unicode.png
+date: 2026-12-22
+author: Free Cursive Font Generator
+category: Explained
+---
+
+import CursiveSample from 'theme/components/blog/CursiveSample.astro';
+
+A caption box has no font menu, yet people post captions in script. They are using different letters, not a different font.
+
+## Letters that are already cursive
+
+Unicode is the list of characters that computers and phones share. In 2001 it gained a set of styled letters for mathematics, where a script H and an ordinary H can mean different things. The set includes script, bold script, gothic and outline alphabets.
+
+A generator swaps each letter you type for its script twin:
+
+| You type | You get | Unicode number |
+| --- | --- | --- |
+| A | 𝒜 | U+1D49C |
+| a | 𝒶 | U+1D4B6 |
+| B | ℬ | U+212C |
+
+The capital B has a much smaller number because it was already in Unicode, along with a few other script letters, before the rest arrived.
+
+## Why the style survives a paste
+
+A font is a setting that stays behind when you copy plain text. These letters are the text itself, so they go wherever text goes.
+
+<CursiveSample text="See you on Saturday" variant="bold" />
+
+## What it cannot do
+
+- **Numbers.** Unicode has no script digits. Bold cursive uses bold digits, and plain cursive leaves them alone.
+- **Other alphabets.** There are script twins for A to Z only. Accents work because the accent is added on top of the letter.
+- **Joined strokes.** Each letter stands alone, so the lines between letters may not meet.
+
+For joined strokes and a wider choice of handwriting, use a real script font and save the result [as an image](/).

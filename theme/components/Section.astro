@@ -1,0 +1,56 @@
+---
+import type { Section } from 'src/tools/types';
+import Visual from 'theme/components/Visual.astro';
+import { esc } from 'theme/visuals/shared';
+
+interface Props {
+  section: Section;
+  /** Puts the visual on the left. */
+  flip?: boolean;
+  id?: string;
+}
+
+const { section, flip = false, id } = Astro.props;
+/** Turns [words](/address/) into links; everything else is plain text. */
+const inline = (text: string) =>
+  esc(text).replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a class="text-link" href="$2">$1</a>');
+---
+
+<section class:list={['story', flip && 'flip']} id={id}>
+  <div class="copy">
+    <h2>{section.heading}</h2>
+    {section.text.map((paragraph) => <p set:html={inline(paragraph)} />)}
+  </div>
+  <Visual visual={section.visual} />
+</section>
+
+<style>
+  .story {
+    display: grid;
+    gap: 28px 64px;
+    align-items: center;
+    padding-block: clamp(40px, 5vw, 72px);
+  }
+  .copy {
+    max-width: 62ch;
+  }
+  h2 {
+    font-size: clamp(29px, 3.3vw, 42px);
+  }
+  p {
+    margin-top: 18px;
+    font-size: 17px;
+    color: var(--soft);
+  }
+  @media (min-width: 980px) {
+    .story {
+      grid-template-columns: minmax(0, 0.82fr) minmax(0, 1fr);
+    }
+    .flip {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 0.82fr);
+    }
+    .flip .copy {
+      order: 1;
+    }
+  }
+</style>

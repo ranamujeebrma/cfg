@@ -1,0 +1,114 @@
+{
+  "site": {
+    "title": "Gerador de letra cursiva",
+    "description": "Gerador de letra cursiva grátis. Digite seu texto, copie em cursiva para Instagram, TikTok ou Discord, ou salve como PNG transparente em 30 fontes."
+  },
+  "hero": {
+    "intro": "Transforme suas palavras em uma escrita elegante para copiar em qualquer lugar ou salvar como imagem."
+  },
+  "tool": {
+    "write": "Escreva seu texto aqui",
+    "placeholder": "Digite ou cole suas palavras",
+    "copyMain": "Copiar cursiva",
+    "clear": "Limpar",
+    "undo": "Desfazer",
+    "plain": "Texto simples",
+    "plainHelp": "Transforma letras decoradas em letras comuns",
+    "alreadyPlain": "Este texto já é simples",
+    "tabText": "Copiar texto",
+    "tabImage": "Criar imagem",
+    "tabAlphabet": "Alfabeto",
+    "all": "Todos",
+    "cursive": "Cursiva",
+    "decorated": "Decorado",
+    "other": "Outros estilos",
+    "saved": "Salvos",
+    "copy": "Copiar",
+    "copied": "{name} copiado",
+    "empty": "Digite um texto primeiro",
+    "failed": "Não funcionou aqui. Tente de outra forma.",
+    "noneSaved": "Nada salvo ainda. Toque no coração ao lado de um estilo para guardá-lo aqui.",
+    "ink": "Tinta",
+    "background": "Fundo",
+    "slant": "Inclinação",
+    "thickness": "Espessura",
+    "flourish": "Traço sublinhado",
+    "width": "Largura da imagem",
+    "downloadImage": "Baixar PNG",
+    "copyImage": "Copiar imagem",
+    "imageCopied": "Imagem copiada",
+    "alphabetHelp": "Toque em uma letra para copiar só ela.",
+    "bold": "Negrito",
+    "regular": "Normal",
+    "formal": "Formal",
+    "signature": "Assinatura",
+    "brush": "Pincel",
+    "casual": "Casual",
+    "school": "Escolar",
+    "yourText": "Seu texto"
+  },
+  "cards": {
+    "title": "Crie um cartão para qualquer ocasião",
+    "text": "Escolha um cartão e mude cada palavra, cor e desenho. Os formatos retrato e paisagem são feitos para impressão em 5 × 7 polegadas.",
+    "heading": "Título pequeno",
+    "main": "Texto principal",
+    "message": "Mensagem",
+    "signoff": "Despedida",
+    "design": "Desenho",
+    "colours": "Cores",
+    "font": "Fonte cursiva",
+    "shape": "Formato",
+    "portrait": "Retrato",
+    "square": "Quadrado",
+    "landscape": "Paisagem",
+    "reset": "Redefinir este cartão",
+    "download": "Baixar cartão",
+    "newLook": "Novo visual",
+    "love": "Amor",
+    "family": "Família",
+    "festivals": "Festas",
+    "everyday": "Dia a dia"
+  },
+  "how": {
+    "title": "Como funciona o {title}",
+    "steps": [
+      {
+        "title": "Digite suas palavras",
+        "text": "Escreva ou cole até 500 caracteres. Todos os estilos mudam enquanto você digita."
+      },
+      {
+        "title": "Escolha um estilo",
+        "text": "Compare 22 estilos de texto ou abra a aba de imagem para ver 30 fontes cursivas."
+      },
+      {
+        "title": "Copie ou salve",
+        "text": "Copie o texto e cole em qualquer aplicativo, ou baixe um PNG com fundo transparente."
+      }
+    ],
+    "unicodeTitle": "Como o texto vira cursiva",
+    "unicodeText": "O Unicode, conjunto de caracteres usado por celulares e computadores, inclui letras cursivas próprias. A ferramenta troca cada letra pela sua versão cursiva, por isso o estilo continua quando você cola o texto."
+  },
+  "chart": {
+    "title": "Diferentes fontes cursivas e estilos decorados",
+    "text": "Como fica cada tipo de texto, o que acontece com os números e onde ele funciona bem.",
+    "colStyle": "Estilo",
+    "colExample": "Exemplo",
+    "colNumbers": "Números",
+    "colBest": "Bom para",
+    "plain": "Ficam comuns",
+    "matching": "Seguem o estilo",
+    "best": {
+      "cursive": "Bios e legendas curtas",
+      "bold": "Nomes e títulos; a cursiva com maior suporte",
+      "fr": "Nomes de bandas e títulos marcantes",
+      "ds": "Iniciais e palavras soltas",
+      "sc": "Subtítulos discretos",
+      "ci": "Palavras curtas e divertidas"
+    }
+  },
+  "tools": {
+    "title": "Uma ferramenta de letra cursiva para cada uso",
+    "text": "Cada uma é um gerador diferente, com os seus próprios ajustes. Escreva uma palavra para vê-la em todas. As páginas estão em inglês.",
+    "word": "Experimente uma palavra"
+  }
+}

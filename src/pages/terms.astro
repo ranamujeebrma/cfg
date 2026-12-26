@@ -1,0 +1,44 @@
+---
+import { contactOpen } from 'src/config/contact';
+import TextPage from 'theme/layouts/TextPage.astro';
+---
+
+<TextPage
+  title="Terms of Use"
+  description="The terms for using the free cursive font generator, its images and its cards."
+  intro="Last updated 26 December 2026"
+>
+  <div class="prose">
+    <p>By using this site you agree to these terms. If you do not agree with them, please do not use the site.</p>
+    <h2>Using the tool</h2>
+    <p>
+      The generator is free for personal and commercial use. Do not use it to break the law, to impersonate someone, or to
+      disrupt the site for other people.
+    </p>
+    <h2>What you make</h2>
+    <p>
+      Your words stay yours, and we claim no rights over the text, images or cards you create. You are responsible for having
+      the right to use any names, quotes or trademarks you type.
+    </p>
+    <h2>Fonts</h2>
+    <p>
+      The script fonts come from <a href="https://fonts.google.com">Google Fonts</a> under open licences chosen by their
+      designers. Read the licence on a font’s own page before you use it in a logo you plan to register.
+    </p>
+    <h2>No guarantee</h2>
+    <p>
+      The site is provided as it is. Some apps and devices cannot show every style, so test your text where you plan to use it.
+      We do not promise that the site will always be available or free of errors.
+    </p>
+    <h2>Liability</h2>
+    <p>
+      As far as the law allows, we are not liable for losses that come from using the site, including printing or tattooing
+      costs. Check a design carefully before you pay for anything made from it.
+    </p>
+    <h2>Links and changes</h2>
+    <p>
+      We are not responsible for other websites we link to. We may update these terms, and the date at the top shows the latest
+      version. {contactOpen && <>Questions are welcome through the <a href="/contact-us/">contact page</a>.</>}
+    </p>
+  </div>
+</TextPage>

@@ -1,0 +1,155 @@
+---
+import Chips from 'theme/components/tool/Chips.astro';
+import type { Generator } from 'theme/generators/spec';
+
+const { controls } = Astro.props.spec as Generator;
+const inks = [
+  ['Red', 'FF0000'],
+  ['Orange', 'FF8C00'],
+  ['Yellow', 'FFE600'],
+  ['Green', '2BFF5E'],
+  ['Cyan', '00E5FF'],
+  ['Blue', '4F8BFF'],
+  ['Violet', 'B36BFF'],
+  ['Pink', 'FF7AC8'],
+  ['White', 'FFFFFF'],
+];
+---
+
+<div class="work duo">
+  <div class="fields">
+    {controls.map((control) => <Chips control={control} />)}
+    <div data-view="sign" class="grid gap-4">
+      <div>
+        <span class="lab">1. Pick a colour</span>
+        <div class="sw mt-2" role="group" aria-label="Colour" data-chips="ink">
+          {
+            inks.map(([label, hex]) => (
+              <button type="button" data-v={hex} aria-label={label} title={label} style={`--c:#${hex}`} />
+            ))
+          }
+        </div>
+      </div>
+      <div>
+        <span class="lab">2. Tap the words to paint them</span>
+        <div id="ff-words" class="ff-words"></div>
+      </div>
+      <div class="flex flex-wrap gap-2">
+        <button type="button" class="line" data-act="fade">Blend to this colour</button>
+        <button type="button" class="sw2" data-switch="heavy">Bold</button>
+      </div>
+      <code id="ff-code" class="uni-text ff-code"></code>
+    </div>
+    <div class="room" id="meter" aria-live="polite"></div>
+    <div><button type="button" class="main" data-act="copy">Copy nickname</button></div>
+  </div>
+  <div class="view" aria-label="Preview">
+    <div class="ff">
+      <div class="ff-top">
+        <i></i>
+        <p><b id="ff-nick" class="uni-text"></b><span>Level 58</span></p>
+      </div>
+      <dl>
+        <dt>Guild</dt><dd id="ff-guild" class="uni-text"></dd>
+        <dt>Signature</dt><dd id="ff-sign" class="uni-text"></dd>
+      </dl>
+      <div class="ff-badges" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <p class="muted">An illustration. The game may look different.</p>
+  </div>
+</div>
+
+<style is:global>
+  .ff-words {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-top: 8px;
+    padding: 12px;
+    border-radius: 12px;
+    background: #17131f;
+  }
+  .ff-words button {
+    min-height: 44px;
+    padding: 0 12px;
+    border-radius: 9px;
+    font-size: 20px;
+    font-weight: 400;
+    background: #2a2438;
+  }
+  .ff-words button:hover {
+    background: #3b3350;
+  }
+  .ff-code {
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: var(--tint);
+    font-size: 15px;
+    overflow-wrap: anywhere;
+  }
+  .ff {
+    width: min(100%, 400px);
+    border-radius: 18px;
+    overflow: hidden;
+    color: #fff;
+    background:
+      linear-gradient(115deg, #ff7a1a00 60%, #ff7a1a55 60% 74%, #ff7a1a00 74%), linear-gradient(160deg, #3a1f4e, #17131f 70%);
+  }
+  .ff-top {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    padding: 26px 22px;
+    border-bottom: 1px solid #ffffff24;
+  }
+  .ff-top p {
+    min-width: 0;
+  }
+  .ff-top i {
+    flex: none;
+    width: 84px;
+    height: 84px;
+    border: 3px solid #ff9a3d;
+    border-radius: 12px;
+    background: radial-gradient(circle at 50% 36%, #f2c39b 0 24%, #0000 25%), radial-gradient(circle at 50% 104%, #d6335c 0 44%, #0000 45%),
+      #4b3b63;
+  }
+  .ff-top b {
+    display: block;
+    font-size: 25px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+  .ff-top span {
+    color: #ffcf9e;
+    font-size: 15px;
+  }
+  .ff dl {
+    padding: 18px 22px;
+  }
+  .ff dt {
+    color: #cbbfda;
+    font-size: 14px;
+  }
+  .ff dd {
+    margin-bottom: 14px;
+    font-size: 20px;
+    overflow-wrap: anywhere;
+  }
+  .ff-badges {
+    display: flex;
+    gap: 10px;
+    padding: 0 22px 24px;
+  }
+  .ff-badges i {
+    width: 46px;
+    height: 46px;
+    rotate: 45deg;
+    scale: 0.72;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #ffd27a, #c9572a);
+  }
+  .ff-badges i:nth-child(even) {
+    background: linear-gradient(135deg, #a7e8ff, #4a62c9);
+  }
+</style>

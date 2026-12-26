@@ -1,0 +1,29 @@
+{
+  "title": "Perlu diketahui",
+  "items": [
+    {
+      "question": "Apakah ini gratis?",
+      "answer": "Ya. Tidak perlu membuat akun, tidak ada tanda air, dan tidak ada biaya."
+    },
+    {
+      "question": "Bagaimana cara menyalin dan menempel font sambung?",
+      "answer": "Ketik kata-kata Anda, tekan Salin di samping gaya yang disukai, lalu tempel di bio, keterangan, atau pesan."
+    },
+    {
+      "question": "Mengapa sebagian orang melihat kotak?",
+      "answer": "Perangkat atau aplikasi mereka tidak memiliki gambar untuk karakter itu. Huruf sambung tebal paling banyak didukung. Kirim uji coba ke diri sendiri dulu, atau gunakan gambar."
+    },
+    {
+      "question": "Alfabet apa saja yang didukung?",
+      "answer": "Gaya yang bisa disalin mencakup huruf A sampai Z, dan aksen dipertahankan. Huruf dari alfabet lain tidak berubah."
+    },
+    {
+      "question": "Bolehkah gambar dipakai untuk komersial?",
+      "answer": "Font gambar berasal dari Google Fonts, yang menerbitkannya dengan lisensi terbuka yang mengizinkan pemakaian komersial. Periksa halaman font sebelum mendaftarkan logo."
+    },
+    {
+      "question": "Apakah teks saya dikirim ke suatu tempat?",
+      "answer": "Tidak. Semuanya terjadi di peramban Anda, yang mengingat teks terakhir hanya di perangkat ini."
+    }
+  ]
+}

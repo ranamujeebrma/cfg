@@ -1,0 +1,29 @@
+{
+  "title": "Perlu tahu",
+  "items": [
+    {
+      "question": "Adakah ia percuma?",
+      "answer": "Ya. Tidak perlu membuka akaun, tiada tera air dan tiada bayaran."
+    },
+    {
+      "question": "Bagaimana cara menyalin dan menampal fon kursif?",
+      "answer": "Taip kata-kata anda, tekan Salin di sebelah gaya yang disukai, kemudian tampal dalam bio, kapsyen atau mesej."
+    },
+    {
+      "question": "Mengapa sesetengah orang nampak kotak?",
+      "answer": "Peranti atau aplikasi mereka tiada lukisan untuk aksara itu. Kursif tebal paling banyak disokong. Hantar ujian kepada diri sendiri dahulu, atau gunakan imej."
+    },
+    {
+      "question": "Abjad apakah yang disokong?",
+      "answer": "Gaya yang boleh disalin merangkumi huruf A hingga Z, dan aksen dikekalkan. Huruf daripada abjad lain tidak berubah."
+    },
+    {
+      "question": "Bolehkah imej digunakan secara komersial?",
+      "answer": "Fon imej datang daripada Google Fonts, yang menerbitkannya di bawah lesen terbuka yang membenarkan kegunaan komersial. Semak halaman fon sebelum mendaftarkan logo."
+    },
+    {
+      "question": "Adakah teks saya dihantar ke mana-mana?",
+      "answer": "Tidak. Semuanya berlaku dalam pelayar anda, yang mengingati teks terakhir pada peranti ini sahaja."
+    }
+  ]
+}

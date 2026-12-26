@@ -1,0 +1,26 @@
+---
+import type { AnyVisual, VisualConfig } from 'theme/visuals/index';
+import 'theme/styles/visual.css';
+
+interface Props {
+  visual: VisualConfig;
+}
+
+// Drawn at build time, then woken up in the browser when it comes near the screen.
+const modules = import.meta.glob<{ default: AnyVisual }>('/theme/visuals/*.ts', { eager: true });
+const { kind, cue, ...config } = Astro.props.visual;
+const html = modules[`/theme/visuals/${kind}.ts`].default.html(config);
+const json = JSON.stringify(config).replace(/</g, '\\u003c');
+---
+
+<figure class={`viz viz-${kind}`} data-viz={kind}>
+  <figcaption>{cue}</figcaption>
+  <div class="body" set:html={html} />
+  <script is:inline type="application/json" set:html={json} />
+</figure>
+
+<script>
+  import { mountVisuals } from 'theme/visuals/mount';
+
+  mountVisuals();
+</script>

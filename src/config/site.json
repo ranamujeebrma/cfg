@@ -1,0 +1,15 @@
+{
+  "baseUrl": "https://freecursivefontgenerator.com",
+  "name": "Cursive Font Generator",
+  "legalName": "Free Cursive Font Generator",
+  "author": "Free Cursive Font Generator",
+  "contactEmail": "",
+  "logo": { "src": "/logo.png", "width": 512, "height": 512 },
+  "favicon": "/favicon.svg",
+  "ogImage": {
+    "src": "/og-image.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "The words Cursive Font Generator in script lettering on a wine background"
+  }
+}

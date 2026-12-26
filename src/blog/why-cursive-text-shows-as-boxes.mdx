@@ -1,0 +1,39 @@
+---
+title: Why Cursive Text Sometimes Shows as Boxes
+description: What the empty boxes mean, which styles are safest, and how to test your text before you post it.
+image: ./images/boxes.png
+date: 2026-12-24
+author: Free Cursive Font Generator
+category: Troubleshooting
+---
+
+import CursiveSample from 'theme/components/blog/CursiveSample.astro';
+
+You paste a name into your bio, it looks lovely, and then a friend asks why your profile is full of squares. Your text is fine. Their phone has no picture for those letters.
+
+## What a box means
+
+Every character on a screen has a number, and a font supplies the drawing for it. Cursive letters like these have their own numbers, separate from ordinary A to Z:
+
+<CursiveSample text="With love, Amelia" />
+
+When no font on a device has a drawing for a number, the device shows an empty box or a question mark in its place. The character is still there, so the same message can look right on one phone and broken on another.
+
+## Which styles are safest
+
+Try **bold cursive** first. Its letters all sit together in one block of Unicode, while plain cursive borrows a few, such as the capital B and the small e, from an older block. Fonts that cover only one of the two blocks give you a mix of styles or a few stray boxes.
+
+<CursiveSample text="With love, Amelia" variant="bold" />
+
+Styles that add a line under or through each letter are riskier, because the line is an extra character that some apps place badly.
+
+## How to test before you post
+
+1. Copy the style from [the generator](/).
+2. Send it to yourself in the app where you want to use it.
+3. Open it on another phone, an older one if you can find it.
+4. If you see boxes, switch to bold cursive, or save the words as an image.
+
+## When to use ordinary letters
+
+Screen readers may skip cursive letters or read them out one at a time, and search may not match them. Keep your name, links, hashtags and anything people need to act on in ordinary text, and use cursive for decoration.
