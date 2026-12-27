@@ -56,7 +56,7 @@ export const copyPaste: Tool = {
       heading: 'What do you copy when you copy a cursive font?',
       text: [
         'A font changes how letters are drawn, and it stays behind when you copy the text. What you copy here is different: each letter is swapped for [a separate Unicode character](/blog/how-cursive-text-works/) that already looks like script.',
-        'That is why the style survives in a bio or a chat, where you cannot choose a font.',
+        'That is why the style survives in a bio or a chat, where you cannot choose a font. To copy one letter at a time, open the [cursive alphabet from A to Z](/blog/cursive-alphabet-copy-and-paste/).',
       ],
       visual: {
         kind: 'swap',

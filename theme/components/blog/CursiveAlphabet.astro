@@ -1,0 +1,72 @@
+---
+import { bold, script } from 'theme/scripts/unicode-styles.js';
+
+interface Props {
+  variant?: 'cursive' | 'bold';
+}
+
+const { variant = 'cursive' } = Astro.props;
+const convert = variant === 'bold' ? bold : script;
+const name = variant === 'bold' ? 'bold cursive' : 'cursive';
+const capitals = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'];
+const groups = [
+  { label: 'Capitals', letters: capitals },
+  { label: 'Small letters', letters: capitals.map((letter) => letter.toLowerCase()) },
+];
+---
+
+{
+  groups.map(({ label, letters }) => (
+    <div class="alphabet">
+      <p class="head">
+        <strong>{label}</strong>
+        <button type="button" class="line" data-copy={letters.map(convert).join(' ')} aria-label={`Copy all ${name} ${label.toLowerCase()}`}>
+          Copy all
+        </button>
+      </p>
+      <div class="letters">
+        {letters.map((letter) => (
+          <button type="button" data-copy={convert(letter)} aria-label={`Copy ${name} ${letter}`}>
+            <span aria-hidden="true">{convert(letter)}</span>
+            <small aria-hidden="true">{letter}</small>
+          </button>
+        ))}
+      </div>
+    </div>
+  ))
+}
+
+<style>
+  .head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .letters {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 8px;
+  }
+  .letters button {
+    display: grid;
+    justify-items: center;
+    padding: 8px 4px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    font-size: 26px;
+    line-height: 1.3;
+    cursor: pointer;
+  }
+  .letters button:hover {
+    border-color: var(--hi);
+  }
+  small {
+    font-size: 13px;
+    opacity: 0.75;
+  }
+</style>
+
+<script>
+  import 'theme/scripts/copy-buttons.js';
+</script>

@@ -98,7 +98,7 @@ export const calligraphy: Tool = {
       heading: 'What is cursive calligraphy?',
       text: [
         'Calligraphy is decorative writing in which the tool shapes the stroke. Cursive calligraphy joins the letters as well, so it sits between [everyday cursive writing](/cursive-handwriting-font-generator/) and drawn lettering.',
-        'With a broad nib, the angle you hold it at decides which strokes come out thick. Nothing else about the movement has to change.',
+        'With a broad nib, the angle you hold it at decides which strokes come out thick. Nothing else about the movement has to change. If the names confuse you, read [how cursive, calligraphy and script differ](/blog/cursive-vs-calligraphy-vs-script/).',
       ],
       visual: {
         kind: 'stroke',
@@ -160,7 +160,7 @@ export const calligraphy: Tool = {
     {
       heading: 'Calligraphy for cards and certificates',
       text: [
-        'Use calligraphy for the one line that matters most: the name, the title or the greeting. Everything else reads better in a plain serif.',
+        'Use calligraphy for the one line that matters most: the name, the title or the greeting. Everything else reads better in a plain serif. For the names on a wedding card, compare [elegant cursive fonts by size](/blog/elegant-cursive-fonts-for-wedding-invitations/).',
         'Save the PNG with a transparent background and place it on your own design. For a finished layout, start from one of the [27 ready-made cards](/beautiful-cursive-font-generator/#cards). For a pin, use the [Pinterest title maker](/cursive-fonts-for-pinterest/).',
       ],
       visual: {

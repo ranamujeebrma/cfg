@@ -88,7 +88,7 @@ export const instagram: Tool = {
     {
       heading: 'How many characters fit?',
       text: [
-        'An Instagram bio holds [150 characters](https://bitly.com/blog/instagram-character-limit/) and a caption 2,200, of which about the first 125 show before the fold. Cursive letters count towards the same limit.',
+        'An Instagram bio holds [150 characters](https://bitly.com/blog/instagram-character-limit/) and a caption 2,200, of which about the first 125 show before the fold. Cursive letters count towards the same limit. For a quick start, copy one of these [20 cursive bio ideas](/blog/cursive-instagram-bio-ideas/).',
         'X gives emoji and [other special characters](https://docs.x.com/fundamentals/counting-characters) a weight of two, so a cursive post there runs out twice as fast.',
       ],
       visual: {

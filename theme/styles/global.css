@@ -321,6 +321,17 @@
     border-bottom: 1px solid var(--line);
     text-align: start;
   }
+  /* On phones, a wide table scrolls inside itself so the page keeps its width. */
+  @media (max-width: 640px) {
+    .prose table {
+      display: block;
+      overflow-x: auto;
+    }
+    .prose :is(th, td) {
+      padding: 9px 8px;
+      font-size: 15px;
+    }
+  }
   .prose a,
   .text-link {
     color: var(--hi);

@@ -105,7 +105,7 @@ export const tiktok: Tool = {
     {
       heading: 'TikTok bio ideas for cursive',
       text: [
-        'A bio has room for a hook and a fact. Put the hook in cursive, then say in plain letters what you post. Rounded lettering from the [cute cursive generator](/cute-cursive-font-generator/) suits a video cover.',
+        'A bio has room for a hook and a fact. Put the hook in cursive, then say in plain letters what you post. Many of our [cursive bio ideas for Instagram](/blog/cursive-instagram-bio-ideas/) are short enough for TikTok too. Rounded lettering from the [cute cursive generator](/cute-cursive-font-generator/) suits a video cover.',
       ],
       visual: {
         kind: 'pick',

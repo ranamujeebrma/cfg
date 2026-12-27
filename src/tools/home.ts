@@ -71,7 +71,7 @@ export const homeSections: (Section & { id?: string })[] = [
     heading: 'How does Unicode make cursive text possible?',
     text: [
       'Unicode is the shared list of characters that phones and computers use. It gives every letter a number, and it includes a set of script letters that were added for mathematics.',
-      'The set covers A to Z in capitals and small letters, in a light and a bold weight. It has no script numbers, and none for Greek, Cyrillic or Arabic. An accent is kept by placing it on top of the script letter. The full story is in [how ordinary text becomes cursive](/blog/how-cursive-text-works/).',
+      'The set covers A to Z in capitals and small letters, in a light and a bold weight, and you can copy each one from the [cursive alphabet](/blog/cursive-alphabet-copy-and-paste/). It has no script numbers, and none for Greek, Cyrillic or Arabic. An accent is kept by placing it on top of the script letter. The full story is in [how ordinary text becomes cursive](/blog/how-cursive-text-works/).',
     ],
     visual: {
       kind: 'analyse',
@@ -179,7 +179,7 @@ export const homeSections: (Section & { id?: string })[] = [
     heading: 'Is cursive the same as calligraphy or handwriting?',
     text: [
       'They overlap, but each word means something different. Handwriting is any writing done by hand. [Cursive handwriting](/cursive-handwriting-font-generator/) is the joined kind, built for speed. [Calligraphy](/cursive-calligraphy-font-generator/) is writing done slowly, to be looked at.',
-      'Italic is the odd one out. It is a slanted style of type used for emphasis, and its letters usually stand apart.',
+      'Italic is the odd one out. It is a slanted style of type used for emphasis, and its letters usually stand apart. We compare all of them in [cursive, calligraphy or script](/blog/cursive-vs-calligraphy-vs-script/).',
     ],
     visual: {
       kind: 'spot',
@@ -240,7 +240,7 @@ export const homeSections: (Section & { id?: string })[] = [
     heading: 'Where can you use cursive text?',
     text: [
       'Copyable cursive works in most places that accept emoji. It suits short text that people look at: a name, a first line, a title. Each app has its own page here: [Instagram](/instagram-cursive-font-generator/), [TikTok](/cursive-fonts-for-tiktok/), [Discord](/cursive-fonts-for-discord/), [WhatsApp](/cursive-fonts-for-whatsapp/), [Pinterest](/cursive-fonts-for-pinterest/), [Facebook](/cursive-fonts-for-facebook/) and [Reddit](/cursive-fonts-for-reddit/). Players can check the rules for [Roblox](/cursive-fonts-for-roblox/), [PUBG](/cursive-fonts-for-pubg/), [Free Fire](/cursive-fonts-for-free-fire/) and [Minecraft](/cursive-fonts-for-minecraft/).',
-      'It fails where software has to read the letters, such as usernames, links and search. Use a script image for print and design work.',
+      'It fails where software has to read the letters, such as usernames, links and search. Use a script image for print and design work, or [add a cursive font to Word, Google Docs or Canva](/blog/cursive-fonts-in-word-google-docs-canva/).',
     ],
     visual: {
       kind: 'pick',

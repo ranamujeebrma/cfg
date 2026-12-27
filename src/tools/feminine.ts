@@ -178,7 +178,7 @@ export const feminine: Tool = {
     {
       heading: 'Delicate cursive fonts for names',
       text: [
-        'Delicate does not mean illegible. The best scripts for a small name keep their lowercase letters tall in proportion to the capital, so the name reads even at wrist size.',
+        'Delicate does not mean illegible. The best scripts for a small name keep their lowercase letters tall in proportion to the capital, so the name reads even at wrist size. See how wide a name must be in [12 cursive tattoo fonts](/blog/best-cursive-tattoo-fonts-for-names/).',
         'The bars are measured in your browser from the fonts themselves. For bolder scripts, go to the main [cursive tattoo generator](/cursive-tattoo-font-generator/).',
       ],
       visual: {

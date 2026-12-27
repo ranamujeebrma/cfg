@@ -1,0 +1,58 @@
+---
+import { styles } from 'theme/scripts/unicode-styles.js';
+
+interface Props {
+  /** The first line is turned into cursive; the second stays in ordinary letters. */
+  items: { cursive: string; plain?: string }[];
+  /** A style id from unicode-styles.js, such as "cursive" or "bold". */
+  variant?: string;
+}
+
+const { items, variant = 'bold' } = Astro.props;
+const style = styles.find((entry) => entry[0] === variant);
+if (!style) throw new Error(`Unknown text style "${variant}"`);
+const convert = style[3] as (text: string) => string;
+const rows = items.map(({ cursive, plain }) => {
+  const script = convert(cursive);
+  const text = plain ? `${script}\n${plain}` : script;
+  return { cursive, plain, script, text, count: [...text].length };
+});
+---
+
+<ul class="copy-list">
+  {
+    rows.map(({ cursive, plain, script, text, count }) => (
+      <li>
+        <p>
+          <span class="sr-only">{cursive}</span>
+          <span class="text-[23px] leading-snug wrap-anywhere" aria-hidden="true">{script}</span>
+          {plain && <span class="block">{plain}</span>}
+          <span class="block text-sm text-soft">{count} characters</span>
+        </p>
+        <button type="button" class="line" data-copy={text} aria-label={`Copy: ${cursive}`}>Copy</button>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .copy-list {
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  button {
+    flex: none;
+  }
+</style>
+
+<script>
+  import 'theme/scripts/copy-buttons.js';
+</script>

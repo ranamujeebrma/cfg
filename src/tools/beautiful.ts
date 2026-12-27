@@ -146,7 +146,7 @@ export const beautiful: Tool = {
       heading: 'Elegant cursive fonts for invitations',
       text: [
         'Wedding stationery uses script for the names and a plain serif for everything a guest must read quickly. The date, the address and the time stay in ordinary letters.',
-        'Each piece asks for a slightly different script. Our guide to [choosing a cursive font](/blog/choosing-a-cursive-font/) compares the five main groups. A place card is read across a table, so it wants a clearer one than the invitation itself.',
+        'Each piece asks for a slightly different script. Our guide to [choosing a cursive font](/blog/choosing-a-cursive-font/) compares the five main groups. A place card is read across a table, so it wants a clearer one than the invitation itself. For print sizes, see [elegant cursive fonts for wedding invitations](/blog/elegant-cursive-fonts-for-wedding-invitations/).',
       ],
       visual: {
         kind: 'pick',

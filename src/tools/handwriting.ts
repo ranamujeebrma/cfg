@@ -93,7 +93,7 @@ export const handwriting: Tool = {
       heading: 'What does cursive handwriting look like as a font?',
       text: [
         'A handwriting font is made from one person’s letters, scanned or drawn and then repeated. Good ones keep the small faults: a baseline that wanders, loops of different sizes, a pen that lifts in the middle of a word.',
-        'A font repeats itself exactly, which real writing never does. The “Natural variation” slider shifts and tilts each word a little so the page looks less printed. To send script as text and not as a page, [copy and paste cursive letters](/cursive-font-copy-and-paste/).',
+        'A font repeats itself exactly, which real writing never does. The “Natural variation” slider shifts and tilts each word a little so the page looks less printed. To send script as text and not as a page, [copy and paste cursive letters](/cursive-font-copy-and-paste/). To type in script in a document, see [cursive fonts in Word and Google Docs](/blog/cursive-fonts-in-word-google-docs-canva/).',
       ],
       visual: {
         kind: 'hotspots',
