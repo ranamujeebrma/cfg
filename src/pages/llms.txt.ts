@@ -9,14 +9,14 @@ export const GET: APIRoute = async ({ site }) => {
   const lines = [
     `# ${config.name}`,
     '',
-    '> A free tool that turns text into cursive to copy and paste, or into images in 30 script fonts.',
+    '> A free tool that turns text into cursive to copy and paste, into images in 30 script fonts, or into cards for birthdays, weddings and festivals.',
     '',
     `Site: ${new URL('/', site).href}`,
     ...(config.contactEmail ? [`Contact: ${config.contactEmail}`] : []),
     `Sitemap: ${new URL('sitemap-index.xml', site).href}`,
     '',
     ...groups.flatMap(({ id, tools }) => [
-      { style: '## Cursive style tools', social: '## Social media tools', game: '## Game tools' }[id],
+      { style: '## Cursive style tools', card: '## Card generators', social: '## Social media tools', game: '## Game tools' }[id],
       '',
       ...tools.map((tool) => `- [${tool.h1}](${new URL(`${tool.path}/`, site).href}): ${tool.short}`),
       '',

@@ -1,19 +1,8 @@
 /** Draws the occasion cards on a canvas. */
+import { hues } from './card-colours.js';
 import { fontsReady } from './dom.js';
 
-// background, main words, small text, accent, leaf, second accent
-export const hues = {
-  Blush: ['#fbeae6', '#7d1230', '#54202c', '#cf5a70', '#7f9470', '#eeb0ab'],
-  White: ['#ffffff', '#24343f', '#44525c', '#c2574f', '#7d9580', '#e6b7a0'],
-  Wine: ['#3d0618', '#f7d9d5', '#f0cfca', '#dba765', '#8d3c52', '#f2b8b8'],
-  Navy: ['#10203f', '#f5e1b2', '#dbe3f2', '#e2b857', '#41639b', '#93b2de'],
-  Sage: ['#e3ebdf', '#2c4a36', '#3d5344', '#c96f5a', '#6d8b6f', '#f0c3a8'],
-  Sky: ['#dcebf6', '#1c3f68', '#33506f', '#e4735a', '#6a9abd', '#f3c353'],
-  Sunny: ['#ffd766', '#7a1a3b', '#5f2033', '#e0463c', '#1f7a8c', '#ffffff'],
-  Emerald: ['#0c3b32', '#f2d993', '#dcebe3', '#e2b350', '#2f7362', '#a9d3c0'],
-  Red: ['#ab1c2a', '#ffffff', '#ffe9e2', '#ffd79a', '#7c0f1b', '#f7aaa2'],
-  Lilac: ['#ece3f7', '#4b2a73', '#574370', '#c4609c', '#829d88', '#b79be2'],
-};
+export { hues };
 export const shapes = {
   tall: ['Portrait', 1000, 1400],
   square: ['Square', 1200, 1200],
@@ -26,7 +15,7 @@ const seeded = (s) => () => {
   t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
   return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
 };
-const at = (x, X, Y, r, k, f) => {
+export const at = (x, X, Y, r, k, f) => {
   x.save();
   x.translate(X, Y);
   x.rotate(r);
@@ -34,13 +23,13 @@ const at = (x, X, Y, r, k, f) => {
   f();
   x.restore();
 };
-const dot = (x, X, Y, r, c) => {
+export const dot = (x, X, Y, r, c) => {
   x.fillStyle = c;
   x.beginPath();
   x.arc(X, Y, r, 0, P2);
   x.fill();
 };
-const leaf = (x, X, Y, r, l, c) =>
+export const leaf = (x, X, Y, r, l, c) =>
   at(x, X, Y, r, l, () => {
     x.fillStyle = c;
     x.beginPath();
@@ -67,7 +56,7 @@ const flower = (x, X, Y, r, c, mid, shade) =>
       dot(x, Math.cos((i / 8) * P2) * 0.29, Math.sin((i / 8) * P2) * 0.29, 0.035, mid);
   });
 // A bent stem with paired leaves
-const branch = (x, X, Y, r, len, bend, n, c) =>
+export const branch = (x, X, Y, r, len, bend, n, c) =>
   at(x, X, Y, r, 1, () => {
     const p = (t) => [len * t, bend * t * t];
     x.strokeStyle = c;
@@ -89,7 +78,7 @@ const branch = (x, X, Y, r, len, bend, n, c) =>
       }
     }
   });
-const heartAt = (x, X, Y, r, k, c) =>
+export const heartAt = (x, X, Y, r, k, c) =>
   at(x, X, Y, r, k, () => {
     x.fillStyle = c;
     x.beginPath();
@@ -98,7 +87,7 @@ const heartAt = (x, X, Y, r, k, c) =>
     x.bezierCurveTo(0.85, -1.15, 1.5, -0.15, 0, 0.9);
     x.fill();
   });
-const star = (x, X, Y, k, c, n = 4, q = 0.3) =>
+export const star = (x, X, Y, k, c, n = 4, q = 0.3) =>
   at(x, X, Y, -Math.PI / 2, k, () => {
     x.fillStyle = c;
     x.beginPath();
@@ -157,7 +146,8 @@ export const designs = {
         x.lineTo(W - m - g, b - g);
         x.closePath();
         if (!g) {
-          x.fillStyle = '#ffffffb0';
+          // A pale panel would hide the pale words of a dark card.
+          x.fillStyle = parseInt(h[0].slice(3, 5), 16) < 128 ? '#ffffff12' : '#ffffffb0';
           x.fill();
         }
         x.strokeStyle = h[3];

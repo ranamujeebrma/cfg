@@ -2,7 +2,7 @@
 import type { AnyVisual } from './index';
 
 const modules = import.meta.glob<{ default: AnyVisual }>([
-  './{analyse,body,builder,compare,hotspots,layers,measure,pick,quiz,slider,spot,steps,stroke,swap}.ts',
+  './{analyse,body,builder,cards,compare,hotspots,layers,lines,measure,pick,quiz,slider,spot,steps,stroke,swap}.ts',
 ]);
 
 export function mountVisuals() {

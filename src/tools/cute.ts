@@ -210,7 +210,7 @@ export const cute: Tool = {
     {
       heading: 'What will you make?',
       text: [
-        'The same word needs a different setup on a jar, a phone or a birthday card. Tell the quiz where it is going. For a profile, the [Instagram](/instagram-cursive-font-generator/) and [TikTok](/cursive-fonts-for-tiktok/) pages count the characters for you.',
+        'The same word needs a different setup on a jar, a phone or a [birthday card](/birthday-card-generator/). Tell the quiz where it is going. For a profile, the [Instagram](/instagram-cursive-font-generator/) and [TikTok](/cursive-fonts-for-tiktok/) pages count the characters for you.',
       ],
       visual: {
         kind: 'quiz',

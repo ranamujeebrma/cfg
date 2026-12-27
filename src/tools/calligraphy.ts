@@ -161,7 +161,7 @@ export const calligraphy: Tool = {
       heading: 'Calligraphy for cards and certificates',
       text: [
         'Use calligraphy for the one line that matters most: the name, the title or the greeting. Everything else reads better in a plain serif. For the names on a wedding card, compare [elegant cursive fonts by size](/blog/elegant-cursive-fonts-for-wedding-invitations/).',
-        'Save the PNG with a transparent background and place it on your own design. For a finished layout, start from one of the [27 ready-made cards](/beautiful-cursive-font-generator/#cards). For a pin, use the [Pinterest title maker](/cursive-fonts-for-pinterest/).',
+        'Save the PNG with a transparent background and place it on your own design. For a finished layout, start from one of the [27 ready-made cards](/card-generator/). For a pin, use the [Pinterest title maker](/cursive-fonts-for-pinterest/).',
       ],
       visual: {
         kind: 'pick',

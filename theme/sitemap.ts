@@ -46,7 +46,7 @@ export async function getSitemap(): Promise<SitemapSection[]> {
   return [
     { title: 'Pages', links: staticPages },
     ...groups.map(({ id, tools: list }) => ({
-      title: { style: 'Cursive styles', social: 'Cursive for social media', game: 'Cursive for games' }[id],
+      title: { style: 'Cursive styles', card: 'Card generators', social: 'Cursive for social media', game: 'Cursive for games' }[id],
       links: list.map(({ path, h1 }) => ({ href: toolUrl(path), label: h1 })),
     })),
     {

@@ -293,6 +293,106 @@ const wide = (count: number) => (4 - (count % 4)) % 4;
     line-height: 38px;
     text-align: center;
   }
+  .shot-cards b,
+  .shot-birthday b,
+  .shot-wedding b,
+  .shot-anniversary b,
+  .shot-newyear b,
+  .shot-eid b,
+  .shot-christmas b,
+  .shot-valentine b,
+  .shot-thankyou b,
+  .shot-invitation b {
+    font-size: clamp(29px, 2.9vw, 42px);
+  }
+  .shot-cards {
+    background: #e9d3cf;
+    color: #7d1230;
+  }
+  .shot-cards b {
+    display: grid;
+    place-items: center;
+    width: 118px;
+    height: 158px;
+    border-radius: 6px;
+    background: #fffaf5;
+    font-size: 34px;
+    box-shadow:
+      0 8px 18px #3d061833,
+      -112px 16px 0 -8px #cfdcca,
+      112px 16px 0 -8px #10203f;
+  }
+  .shot-birthday {
+    background:
+      radial-gradient(ellipse 17px 21px, #e4735a 97%, #0000) 12% 20px/34px 42px no-repeat,
+      radial-gradient(ellipse 17px 21px, #f3c353 97%, #0000) 26% 6px/34px 42px no-repeat,
+      radial-gradient(ellipse 17px 21px, #6a9abd 97%, #0000) 74% 6px/34px 42px no-repeat,
+      radial-gradient(ellipse 17px 21px, #e4735a 97%, #0000) 88% 20px/34px 42px no-repeat,
+      #dcebf6;
+    color: #1c3f68;
+    padding-top: 30px;
+  }
+  .shot-wedding {
+    background: #fffaf0;
+    color: #3a2b26;
+  }
+  .shot-wedding::before,
+  .shot-invitation::before {
+    content: '';
+    position: absolute;
+    inset: 14px;
+    border: 1px solid #c79a5a;
+    outline: 3px double #c79a5a;
+    outline-offset: -8px;
+  }
+  .shot-anniversary {
+    background: radial-gradient(circle at 50% 50%, #0000 74px, #b98a22 75px 77px, #0000 78px), #fdf6e0;
+    color: #6e5525;
+  }
+  .shot-newyear {
+    background:
+      repeating-conic-gradient(from 3deg at 20% 30%, #e2b857 0 2deg, #0000 2deg 18deg) 0 0/40% 60% no-repeat,
+      repeating-conic-gradient(from 7deg at 80% 26%, #93b2de 0 2deg, #0000 2deg 20deg) 100% 0/40% 60% no-repeat,
+      #10203f;
+    color: #f5e1b2;
+  }
+  .shot-newyear b {
+    padding: 0 18px;
+    border-radius: 99px;
+    background: #10203f;
+  }
+  .shot-eid {
+    background:
+      radial-gradient(circle 19px at calc(50% + 9px) 38px, #0c3b32 97%, #0000),
+      radial-gradient(circle 21px at 50% 42px, #e2b350 97%, #0000),
+      #0c3b32;
+    color: #f2d993;
+    padding-top: 46px;
+  }
+  .shot-christmas {
+    background: linear-gradient(#0000 78%, #fff 78.5%), radial-gradient(#ffffff80 2px, #0000 2.6px) 0 0/32px 28px, #ab1c2a;
+    color: #fff;
+  }
+  .shot-valentine {
+    background: #fbe0e2;
+    color: #ab1c2a;
+  }
+  .shot-valentine b::first-letter {
+    font-size: 1.7em;
+    color: #cf3350;
+  }
+  .shot-thankyou {
+    background: linear-gradient(90deg, #0000 49.7%, #b9c7b6 49.7% 50.3%, #0000 50.3%), linear-gradient(#0000 49.4%, #b9c7b6 49.4% 50.6%, #0000 50.6%), #e3ebdf;
+    color: #2c4a36;
+  }
+  .shot-thankyou b {
+    padding: 4px 22px;
+    background: #e3ebdf;
+  }
+  .shot-invitation {
+    background: #3d0618;
+    color: #f7d9d5;
+  }
   .shot-tiktok {
     background: #121212;
     color: #fff;

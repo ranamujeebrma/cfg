@@ -16,9 +16,9 @@ const { locale, t } = Astro.props;
 const labels: Record<string, string> = t.common;
 // The newest posts only; the blog and the sitemap page list them all.
 const posts = (await getPostLinks()).slice(0, 6);
-const [style, social, game] = toolGroups;
+const [style, card, social, game] = toolGroups;
 const groups = [
-  ...[social, game, style].map(({ id, links }) => ({ title: labels[id], links, english: true, wide: id === 'style' })),
+  ...[card, social, game, style].map(({ id, links }) => ({ title: labels[id], links, english: true, wide: id === 'style' })),
   {
     title: t.common.usefulPages,
     links: navigation.footer.map(({ key, href }) => ({ href: getNavUrl(href, locale), label: labels[key] ?? key })),
@@ -40,7 +40,7 @@ const groups = [
     <LanguageSwitcher locale={locale} label={t.common.language} />
     <nav
       aria-label={t.common.footerNavigation}
-      class="grid grid-cols-2 gap-x-6 gap-y-10 border-t border-wine/20 pt-10 lg:col-span-2 lg:grid-cols-[1fr_1fr_1.7fr_0.8fr] lg:gap-x-10"
+      class="grid grid-cols-2 gap-x-6 gap-y-10 border-t border-wine/20 pt-10 lg:col-span-2 lg:grid-cols-[1fr_1fr_1fr_1.6fr_0.8fr] lg:gap-x-8"
     >
       {
         groups.map(({ title, links, english, wide }) => (

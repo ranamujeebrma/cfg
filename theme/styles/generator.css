@@ -94,6 +94,39 @@
     font-size: 14px;
     background: var(--panel);
   }
+  /* Card makers: the main button on top, the others side by side. */
+  .gen:is(.gen-birthday, .gen-wedding, .gen-newyear, .gen-christmas, .gen-valentine, .gen-thankyou, .gen-invitation) .save {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .gen:is(.gen-birthday, .gen-wedding, .gen-newyear, .gen-christmas, .gen-valentine, .gen-thankyou, .gen-invitation)
+    .save
+    button {
+    margin: 0;
+    padding-inline: 8px;
+    font-size: 14.5px;
+  }
+  .gen:is(.gen-birthday, .gen-wedding, .gen-newyear, .gen-christmas, .gen-valentine, .gen-thankyou, .gen-invitation)
+    .save
+    .main {
+    grid-column: 1/-1;
+    font-size: 16px;
+  }
+  .gen [data-chips='design'] button:has(canvas) {
+    display: grid;
+    justify-items: center;
+    gap: 5px;
+    padding: 6px 6px 8px;
+    border-radius: 12px;
+    line-height: 1.2;
+  }
+  .gen [data-chips='design'] canvas {
+    order: -1;
+    width: auto;
+    height: 84px;
+    border-radius: 5px;
+  }
   .gen #hint {
     position: absolute;
     left: 14px;

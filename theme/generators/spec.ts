@@ -12,11 +12,12 @@ export type Control = Shown &
         type: 'colours';
         key: string;
         label: string;
-        options: [label: string, value: string][];
+        /** The swatch is needed only where the value is a name and not a colour. */
+        options: [label: string, value: string, swatch?: string][];
         any?: boolean;
       }
     | { type: 'switch'; key: string; label: string }
-    | { type: 'text'; key: string; label: string; max: number; rows?: number }
+    | { type: 'text'; key: string; label: string; max: number; rows?: number; input?: 'date' | 'datetime-local' }
     | { type: 'report'; name: string }
   );
 export interface Generator {

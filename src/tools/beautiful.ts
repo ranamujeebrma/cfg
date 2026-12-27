@@ -145,7 +145,7 @@ export const beautiful: Tool = {
     {
       heading: 'Elegant cursive fonts for invitations',
       text: [
-        'Wedding stationery uses script for the names and a plain serif for everything a guest must read quickly. The date, the address and the time stay in ordinary letters.',
+        'Wedding stationery uses script for the names and a plain serif for everything a guest must read quickly. For a full invitation with a matching reply card, use the [wedding card generator](/wedding-card-generator/).',
         'Each piece asks for a slightly different script. Our guide to [choosing a cursive font](/blog/choosing-a-cursive-font/) compares the five main groups. A place card is read across a table, so it wants a clearer one than the invitation itself. For print sizes, see [elegant cursive fonts for wedding invitations](/blog/elegant-cursive-fonts-for-wedding-invitations/).',
       ],
       visual: {
@@ -265,7 +265,7 @@ export const beautiful: Tool = {
     {
       question: 'Can I make a full card?',
       answer:
-        'Yes. The card maker on this page has 27 cards for weddings, birthdays, festivals and everyday notes, and you can change every word.',
+        'Yes. The card generator has 27 editable cards, and there are separate tools for weddings, birthdays, anniversaries and other occasions.',
     },
   ],
 };

@@ -104,13 +104,13 @@ const ranges = (control: Control) => control.type === 'range';
                 <Fragment>
                   <span class="lab">{control.label}</span>
                   <div class="sw" role="group" aria-label={control.label} data-chips={control.key}>
-                    {control.options.map(([label, value]) => (
+                    {control.options.map(([label, value, swatch]) => (
                       <button
                         type="button"
                         data-v={value}
                         aria-label={label}
                         title={label}
-                        style={`--c:${value || 'repeating-conic-gradient(#b9bfd6 0 25%,#fff 0 50%) 0 0/14px 14px'}`}
+                        style={`--c:${swatch || value || 'repeating-conic-gradient(#b9bfd6 0 25%,#fff 0 50%) 0 0/14px 14px'}`}
                       />
                     ))}
                     {control.any && <input type="color" data-pick={control.key} aria-label="Any colour" title="Any colour" />}
@@ -126,9 +126,9 @@ const ranges = (control: Control) => control.type === 'range';
                 <label>
                   {control.label}
                   {control.rows ? (
-                    <textarea data-text={control.key} rows={control.rows} maxlength={control.max} />
+                    <textarea data-text={control.key} rows={control.rows} maxlength={control.max} dir="auto" />
                   ) : (
-                    <input data-text={control.key} maxlength={control.max} />
+                    <input data-text={control.key} type={control.input} maxlength={control.input ? undefined : control.max} dir="auto" />
                   )}
                 </label>
               )}
@@ -154,7 +154,7 @@ const ranges = (control: Control) => control.type === 'range';
 <script>
   // Each page loads the script of its own generator only.
   const tools = import.meta.glob([
-    '/theme/generators/{tattoo,feminine,thin,beautiful,fancy,copypaste,calligraphy,handwriting,gangster,instagram,cute,tiktok,discord,whatsapp,pinterest,facebook,reddit,roblox,pubg,freefire,minecraft}.ts',
+    '/theme/generators/{tattoo,feminine,thin,beautiful,fancy,copypaste,calligraphy,handwriting,gangster,instagram,cute,tiktok,discord,whatsapp,pinterest,facebook,reddit,roblox,pubg,freefire,minecraft,birthday,wedding,anniversary,newyear,eid,christmas,valentine,thankyou,invitation}.ts',
   ]);
   const { id } = JSON.parse(document.getElementById('tool-start')!.textContent!);
   tools[`/theme/generators/${id}.ts`]();

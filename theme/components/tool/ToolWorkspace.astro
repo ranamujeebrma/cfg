@@ -56,13 +56,21 @@ const { generator: spec } = tool;
       )
     }
     {
-      spec.id === 'handwriting' && (
+      spec.id === 'christmas' && (
+        <Fragment>
+          <span id="hint" />
+          <input type="file" id="file" accept="image/*" hidden />
+        </Fragment>
+      )
+    }
+    {
+      (spec.id === 'handwriting' || spec.id === 'newyear') && (
         <div id="pages">
-          <button type="button" id="back" aria-label="Previous page">
+          <button type="button" id="back" aria-label={spec.id === 'newyear' ? 'Previous card' : 'Previous page'}>
             ‹
           </button>
           <span />
-          <button type="button" id="on" aria-label="Next page">
+          <button type="button" id="on" aria-label={spec.id === 'newyear' ? 'Next card' : 'Next page'}>
             ›
           </button>
         </div>

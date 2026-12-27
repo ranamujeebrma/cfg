@@ -11,8 +11,8 @@ export interface Question {
   question: string;
   answer: string;
 }
-/** The three lists that the menu, the footer and the tool grid show. */
-export type Group = 'style' | 'social' | 'game';
+/** The four lists that the menu, the footer and the tool grid show. */
+export type Group = 'style' | 'card' | 'social' | 'game';
 export interface Tool {
   /** Address without the slashes at either end. */
   path: string;

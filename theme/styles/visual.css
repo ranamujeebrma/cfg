@@ -93,6 +93,50 @@
     box-shadow: none;
     font-weight: 600;
   }
+  .viz .card-scene {
+    margin-top: 14px;
+    padding: 26px 20px;
+  }
+  .viz .card-scene canvas {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 440px;
+    box-shadow: 0 18px 34px -16px #22080f80;
+  }
+  .viz .wishes {
+    display: grid;
+    margin-top: 10px;
+  }
+  .viz .wishes li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px 18px;
+    padding: 13px 2px;
+    border-top: 1px solid var(--line);
+  }
+  .viz .wishes li:first-child {
+    border-top: 0;
+  }
+  .viz .wishes p {
+    flex: 1 1 250px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  .viz .wishes span {
+    display: flex;
+    gap: 4px;
+  }
+  .viz .wishes button {
+    min-height: 40px;
+    padding: 0 14px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
   .viz .line.next {
     margin-top: 12px;
   }

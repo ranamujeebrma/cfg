@@ -1,5 +1,5 @@
-/** The occasion card maker. Loaded when its section comes near the screen. */
-import { $, T, copyImage, press, saveImage } from './dom.js';
+/** The occasion card maker. An address such as #mothers-day opens it at that card. */
+import { $, T, copyImage, press, saveImage, toast } from './dom.js';
 import { designs, hues, paintCard, shapes } from './card-art.js';
 import { cards, kindsOf } from './card-data.js';
 import { fonts } from './fonts.js';
@@ -19,6 +19,20 @@ try {
       if (designs[e.design] && hues[e.hue] && shapes[e.shape]) K.edits[i] = e;
     }
 } catch {}
+const slug = (name) =>
+  name
+    .toLowerCase()
+    .replace(/’/g, '')
+    .replace(/[^a-z]+/g, '-');
+const asked = () => {
+  const i = cards.findIndex(([, name]) => `#${slug(name)}` === location.hash);
+  if (i >= 0) {
+    K.now = i;
+    K.kind = 'All';
+  }
+  return i >= 0;
+};
+asked();
 const card = () => K.edits[K.now] || fresh(K.now),
   fields = ['top', 'main', 'msg', 'sign'];
 $('ctypes').innerHTML = cards
@@ -159,6 +173,17 @@ $('cdl').onclick = async () => {
   await drawCard();
   saveImage($('ccv'), cardName());
 };
+addEventListener('hashchange', () => {
+  if (!asked()) return;
+  showCard();
+  $('studio').scrollIntoView({ block: 'start' });
+});
+// The ideas further down the page put a line on the card.
+addEventListener('card-line', (event) => {
+  edit({ msg: event.detail });
+  $('studio').scrollIntoView({ block: 'start' });
+  toast('Added to your card');
+});
 $('cci').onclick = () => copyImage($('ccv'));
 showCard();
 for (const b of $('ctypes').children) await paintCard(b.firstChild, fresh(b.dataset.i), 0.25);

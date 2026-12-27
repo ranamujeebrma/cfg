@@ -28,10 +28,12 @@ const trail = [
   ...(parent ? [{ name: parent.h1, href: toolUrl(parent.path) }] : []),
   { name: tool.h1, href: toolUrl(tool.path) },
 ];
-const hasCards = tool.generator.id === 'beautiful';
+const hasCards = tool.generator.id === 'cards';
 const families = [
   ...fontsIn([tool.generator, tool.sections, tool.generator.start, Object.values(previews)]),
   ...(tool.generator.id === 'instagram' ? ['Alex Brush', 'Dancing Script'] : []),
+  ...(tool.generator.id === 'birthday' ? ['Lobster'] : []),
+  ...(tool.generator.id === 'eid' ? ['Amiri', 'Aref Ruqaa', 'Noto Nastaliq Urdu'] : []),
   ...(hasCards ? (fonts as string[][]).map(([name]) => name) : []),
 ];
 const absolute = (path: string) => new URL(path, Astro.site).href;
@@ -42,7 +44,7 @@ const application = {
   name: tool.h1,
   url: absolute(toolUrl(tool.path)),
   description: tool.description,
-  applicationCategory: { style: 'DesignApplication', social: 'SocialNetworkingApplication', game: 'UtilitiesApplication' }[tool.group],
+  applicationCategory: { style: 'DesignApplication', card: 'DesignApplication', social: 'SocialNetworkingApplication', game: 'UtilitiesApplication' }[tool.group],
   operatingSystem: 'Any',
   browserRequirements: 'Requires JavaScript',
   isPartOf: { '@type': 'WebSite', name: site.name, url: absolute('/') },
@@ -93,12 +95,11 @@ const faqPage = {
     </ol>
   </nav>
   <PageHeading title={tool.h1} intro={tool.intro} />
-  <ToolWorkspace tool={tool} t={t} />
+  {hasCards ? <CardMaker t={t} /> : <ToolWorkspace tool={tool} t={t} />}
 
   <div class="pt-[clamp(40px,5vw,72px)]">
     {tool.sections.map((section, i) => <Section section={section} flip={i % 2 === 1} />)}
   </div>
-  {hasCards && <CardMaker t={t} />}
   <ToolGrid
     title="More cursive tools"
     text="Each one is a different generator. Type a word to see it in all of them."
@@ -108,17 +109,3 @@ const faqPage = {
   />
   <Faq title={tool.questionsTitle} items={tool.questions} />
 </BaseLayout>
-
-<script>
-  // The card maker is a separate download that waits until its section is close.
-  const section = document.getElementById('cards');
-  if (section)
-    new IntersectionObserver(
-      (entries, observer) => {
-        if (!entries.some((entry) => entry.isIntersecting)) return;
-        observer.disconnect();
-        import('theme/scripts/card-maker.js');
-      },
-      { rootMargin: '800px' },
-    ).observe(section);
-</script>
