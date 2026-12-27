@@ -52,7 +52,7 @@ export const tiktok: Tool = {
     {
       heading: 'Why does fancy text turn into boxes on TikTok?',
       text: [
-        'A box means the phone has no drawing for that character. TikTok stores it correctly, but each viewer’s phone has to draw it, and older phones know fewer characters.',
+        'A box means the phone has [no drawing for that character](/blog/why-cursive-text-shows-as-boxes/). TikTok stores it correctly, but each viewer’s phone has to draw it, and older phones know fewer characters.',
         'The two cursive alphabets have been in Unicode since 2001, so most phones have them. The riskier parts are usually the decorations around them.',
       ],
       visual: {
@@ -87,7 +87,7 @@ export const tiktok: Tool = {
     {
       heading: 'How long can a TikTok bio and nickname be?',
       text: [
-        'The usual figures are [80 characters for a bio and 30 for a nickname](https://replug.io/blog/tiktok-bio-character-limit). A few accounts report a longer bio, so trust the counter in your own app.',
+        'The usual figures are [80 characters for a bio and 30 for a nickname](https://replug.io/blog/tiktok-bio-character-limit). A few accounts report a longer bio, so trust the counter in your own app. An [Instagram bio](/instagram-cursive-font-generator/) has more room, with 150.',
       ],
       visual: {
         kind: 'analyse',
@@ -105,7 +105,7 @@ export const tiktok: Tool = {
     {
       heading: 'TikTok bio ideas for cursive',
       text: [
-        'A bio has room for a hook and a fact. Put the hook in cursive, then say in plain letters what you post.',
+        'A bio has room for a hook and a fact. Put the hook in cursive, then say in plain letters what you post. Rounded lettering from the [cute cursive generator](/cute-cursive-font-generator/) suits a video cover.',
       ],
       visual: {
         kind: 'pick',

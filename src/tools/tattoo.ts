@@ -128,7 +128,7 @@ export const tattoo: Tool = {
       heading: 'What is a cursive tattoo font?',
       text: [
         'A cursive tattoo font is a script typeface whose letters join, so a name or quote reads as one flowing line on the skin. Tattoo lettering has a harder job than print: it bends with the body and its lines soften as the years pass.',
-        'Most scripts fall into four groups. Pick the group first, then compare fonts inside it.',
+        'Most scripts fall into four groups. Pick the group first, then compare fonts inside it. For hairline scripts, use the [thin cursive tattoo tool](/cursive-tattoo-font-generator/thin/). For heavy, shaded ones, try [gangster cursive](/gangster-cursive-font-generator/).',
       ],
       visual: {
         kind: 'pick',
@@ -201,7 +201,7 @@ export const tattoo: Tool = {
       heading: 'Where does a cursive name or quote fit?',
       text: [
         'The space decides the layout. A long quote needs a long, flat area. A single word can sit almost anywhere, as long as it does not cross a crease.',
-        'These widths are starting points for trying in the tool. Your artist will adjust them to your body.',
+        'These widths are starting points for trying in the tool. Your artist will adjust them to your body. For a small name with an ornament, see [feminine cursive tattoos](/cursive-tattoo-font-generator/feminine/).',
       ],
       visual: {
         kind: 'body',

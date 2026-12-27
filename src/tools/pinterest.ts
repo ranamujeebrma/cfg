@@ -96,7 +96,7 @@ export const pinterest: Tool = {
     {
       heading: 'Which script reads well on a small pin?',
       text: [
-        'Most people see a pin on a phone, at about a third of its real size. A script with tall small letters survives that far better than one with long loops.',
+        'Most people see a pin on a phone, at about a third of its real size. A script with tall small letters survives that far better than one with long loops. The guide to [choosing a cursive font](/blog/choosing-a-cursive-font/) names scripts that stay clear when small.',
       ],
       visual: {
         kind: 'measure',
@@ -128,7 +128,7 @@ export const pinterest: Tool = {
     {
       heading: 'Pin headlines to borrow',
       text: [
-        'A headline in script needs few words. Let it set the mood and leave the detail to the plain line under it.',
+        'A headline in script needs few words. Let it set the mood and leave the detail to the plain line under it. For wedding boards, look through the [beautiful cursive fonts](/beautiful-cursive-font-generator/). For quotes, try [cursive calligraphy](/cursive-calligraphy-font-generator/).',
       ],
       visual: {
         kind: 'pick',

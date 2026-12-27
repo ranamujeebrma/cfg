@@ -115,7 +115,7 @@ export const freeFire: Tool = {
     {
       heading: 'Nicknames and guild names in 12 characters',
       text: [
-        'Guides give 12 characters for [a nickname](https://www.sportskeeda.com/free-fire/how-create-stylish-free-fire-max-names) and [a guild name](https://sportskeeda.com/free-fire/how-create-custom-free-fire-guild-unique-symbols-name), though Garena does not publish a figure. Colour codes do not work here, so the lettering has to carry the style.',
+        'Guides give 12 characters for [a nickname](https://www.sportskeeda.com/free-fire/how-create-stylish-free-fire-max-names) and [a guild name](https://sportskeeda.com/free-fire/how-create-custom-free-fire-guild-unique-symbols-name), though Garena does not publish a figure. Colour codes do not work here, so the lettering has to carry the style. A [PUBG Mobile name](/cursive-fonts-for-pubg/) has two more places.',
       ],
       visual: {
         kind: 'builder',
@@ -200,7 +200,7 @@ export const freeFire: Tool = {
     {
       heading: 'Which look suits your guild?',
       text: [
-        'A guild name is read by strangers in a lobby. Decide what you want them to think before you add symbols.',
+        'A guild name is read by strangers in a lobby. Decide what you want them to think before you add symbols. For a street look, see [gangster cursive](/gangster-cursive-font-generator/). For a softer one, try [cute cursive](/cute-cursive-font-generator/).',
       ],
       visual: {
         kind: 'quiz',

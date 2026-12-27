@@ -93,7 +93,7 @@ export const handwriting: Tool = {
       heading: 'What does cursive handwriting look like as a font?',
       text: [
         'A handwriting font is made from one person’s letters, scanned or drawn and then repeated. Good ones keep the small faults: a baseline that wanders, loops of different sizes, a pen that lifts in the middle of a word.',
-        'A font repeats itself exactly, which real writing never does. The “Natural variation” slider shifts and tilts each word a little so the page looks less printed.',
+        'A font repeats itself exactly, which real writing never does. The “Natural variation” slider shifts and tilts each word a little so the page looks less printed. To send script as text and not as a page, [copy and paste cursive letters](/cursive-font-copy-and-paste/).',
       ],
       visual: {
         kind: 'hotspots',
@@ -132,7 +132,7 @@ export const handwriting: Tool = {
       heading: 'How cursive writing joins letters',
       text: [
         'In cursive writing the pen stays on the paper through most of a word. Each letter ends with a stroke that becomes the start of the next.',
-        'Loops do the work. The pen climbs on the right, turns over the top and comes down on the left, crossing its own path near the baseline.',
+        'Loops do the work. The pen climbs on the right, turns over the top and comes down on the left, crossing its own path near the baseline. For letters shaped by the nib, see [cursive calligraphy](/cursive-calligraphy-font-generator/).',
       ],
       visual: {
         kind: 'stroke',
@@ -203,7 +203,7 @@ export const handwriting: Tool = {
       heading: 'How slant changes a hand',
       text: [
         'Slant is one of the first things people notice in handwriting. A light forward lean looks fluent. Upright letters look careful and a little younger.',
-        'A steep slant is harder to read in a long letter, because the loops close up.',
+        'A steep slant is harder to read in a long letter, because the loops close up. School and casual scripts are compared in [how to choose a cursive font](/blog/choosing-a-cursive-font/).',
       ],
       visual: {
         kind: 'slider',

@@ -78,7 +78,7 @@ export const pubg: Tool = {
       heading: 'How long can a PUBG Mobile name be?',
       text: [
         'A nickname holds [4 to 14 characters](https://critfeed.com/how-to-change-name-in-pubg-mobile/). Each symbol takes one place, and so does each cursive letter.',
-        'Changing your name later needs a rename card, so count before you confirm.',
+        'Changing your name later needs a rename card, so count before you confirm. Free Fire names are shorter, as [cursive fonts for Free Fire](/cursive-fonts-for-free-fire/) explains.',
       ],
       visual: {
         kind: 'analyse',
@@ -96,7 +96,7 @@ export const pubg: Tool = {
     {
       heading: 'What do 乡, 么, ツ and 〆 mean?',
       text: [
-        'They are real characters from Chinese and Japanese. Players use them for their shape, but it helps to know what you are wearing.',
+        'They are real characters from Chinese and Japanese. Players use them for their shape, but it helps to know what you are wearing. For frames and hearts, use the [fancy cursive generator](/fancy-cursive-font-generator/).',
       ],
       visual: {
         kind: 'pick',

@@ -124,7 +124,7 @@ export const feminine: Tool = {
     {
       heading: 'Which ornament suits a cursive name?',
       text: [
-        'A feminine cursive tattoo usually pairs light script with one small drawing. The drawing should use the same line as the letters, so the two look made by one hand.',
+        'A feminine cursive tattoo usually pairs [light, thin script](/cursive-tattoo-font-generator/thin/) with one small drawing. The drawing should use the same line as the letters, so the two look made by one hand.',
         'One ornament is enough for a single name. Two tend to compete with it.',
       ],
       visual: {
@@ -179,7 +179,7 @@ export const feminine: Tool = {
       heading: 'Delicate cursive fonts for names',
       text: [
         'Delicate does not mean illegible. The best scripts for a small name keep their lowercase letters tall in proportion to the capital, so the name reads even at wrist size.',
-        'The bars are measured in your browser from the fonts themselves.',
+        'The bars are measured in your browser from the fonts themselves. For bolder scripts, go to the main [cursive tattoo generator](/cursive-tattoo-font-generator/).',
       ],
       visual: {
         kind: 'measure',
@@ -242,7 +242,7 @@ export const feminine: Tool = {
     {
       heading: 'How much space do soft letters need?',
       text: [
-        'Script letters touch, so most of the clear space is inside the loops. Opening the spacing a little lets light into the word. Too much breaks the joins, and the name stops being cursive.',
+        'Script letters touch, so most of the clear space is inside the loops. Opening the spacing a little lets light into the word. Too much breaks the joins, and the name stops being cursive. The same soft scripts suit cards, and the [beautiful cursive page](/beautiful-cursive-font-generator/) has 27 to start from.',
       ],
       visual: {
         kind: 'slider',

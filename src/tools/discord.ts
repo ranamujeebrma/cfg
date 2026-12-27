@@ -127,7 +127,7 @@ export const discord: Tool = {
     {
       heading: 'Dividers that keep a sidebar tidy',
       text: [
-        'A divider separates the icon from the word. Use the same one down the whole list and the names line up like a table.',
+        'A divider separates the icon from the word. Use the same one down the whole list and the names line up like a table. The [fancy cursive generator](/fancy-cursive-font-generator/) has more symbols to choose from.',
       ],
       visual: {
         kind: 'builder',
@@ -163,7 +163,7 @@ export const discord: Tool = {
     {
       heading: 'Where does Discord accept cursive?',
       text: [
-        'Display names and nicknames hold [32 characters and take most Unicode](https://docs.discord.com/developers/resources/user). Your @username is the exception, with plain letters, numbers, full stops and underscores only.',
+        'Display names and nicknames hold [32 characters and take most Unicode](https://docs.discord.com/developers/resources/user). Your @username is the exception, with plain letters, numbers, full stops and underscores only. Reddit follows a similar pattern, explained in [cursive fonts for Reddit](/cursive-fonts-for-reddit/).',
       ],
       visual: {
         kind: 'pick',
@@ -211,7 +211,7 @@ export const discord: Tool = {
     {
       heading: 'What style suits your server?',
       text: [
-        'The best lettering depends on who has to read it. A server for ten friends can be prettier than one for ten thousand strangers.',
+        'The best lettering depends on who has to read it. A server for ten friends can be prettier than one for ten thousand strangers. Gaming servers can match their lettering to [Roblox](/cursive-fonts-for-roblox/) or [Minecraft](/cursive-fonts-for-minecraft/), which have rules of their own.',
       ],
       visual: {
         kind: 'quiz',

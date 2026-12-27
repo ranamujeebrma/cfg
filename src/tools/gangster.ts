@@ -106,7 +106,7 @@ export const gangster: Tool = {
     {
       heading: 'Where does gangster cursive come from?',
       text: [
-        '“Gangster cursive” is the name people search for. The lettering itself belongs to Chicano art, the work of Mexican-American communities, and above all to black and grey tattooing in Southern California.',
+        '“Gangster cursive” is the name people search for. The lettering itself belongs to Chicano art, the work of Mexican-American communities, and above all to [black and grey tattooing](/cursive-tattoo-font-generator/) in Southern California.',
         'Its early makers worked with a single needle and one ink, thinned with water to make grey. NPR tells [the story of that style](https://www.npr.org/sections/codeswitch/2018/04/15/602169159/black-and-gray-and-brown-a-tattoo-styles-chicano-roots) through the artists who shaped it.',
       ],
       visual: {
@@ -223,8 +223,8 @@ export const gangster: Tool = {
     {
       heading: 'What to write: names, streets and dates',
       text: [
-        'This lettering suits short, heavy words. One name, one street or one year usually beats a sentence.',
-        'Add a second line in a plainer script when you need more. The contrast makes the main word look bigger.',
+        'This lettering suits short, heavy words. One name, one street or one year usually beats a sentence. The same look suits a [PUBG name](/cursive-fonts-for-pubg/) or a [Free Fire guild](/cursive-fonts-for-free-fire/).',
+        'Add a second line in a [thin cursive script](/cursive-tattoo-font-generator/thin/) when you need more. The contrast makes the main word look bigger.',
       ],
       visual: {
         kind: 'pick',

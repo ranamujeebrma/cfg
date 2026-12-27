@@ -55,7 +55,7 @@ export const copyPaste: Tool = {
     {
       heading: 'What do you copy when you copy a cursive font?',
       text: [
-        'A font changes how letters are drawn, and it stays behind when you copy the text. What you copy here is different: each letter is swapped for a separate Unicode character that already looks like script.',
+        'A font changes how letters are drawn, and it stays behind when you copy the text. What you copy here is different: each letter is swapped for [a separate Unicode character](/blog/how-cursive-text-works/) that already looks like script.',
         'That is why the style survives in a bio or a chat, where you cannot choose a font.',
       ],
       visual: {
@@ -68,7 +68,7 @@ export const copyPaste: Tool = {
     {
       heading: 'How to copy and paste cursive text',
       text: [
-        'The steps are the same on a phone and on a computer. Bold cursive is the best first choice, because more devices can show it than the light style.',
+        'The steps are the same on a phone and on a computer. Bold cursive is the best first choice, because more devices can show it than the light style. If you still see squares, read [why cursive text shows as boxes](/blog/why-cursive-text-shows-as-boxes/).',
       ],
       visual: {
         kind: 'steps',
@@ -116,7 +116,7 @@ export const copyPaste: Tool = {
     {
       heading: 'Where does cursive text paste correctly?',
       text: [
-        'Any box that accepts emoji will usually accept these letters too. Trouble starts in fields that check what you type, such as usernames and email addresses.',
+        'Any box that accepts emoji will usually accept these letters too. Trouble starts in fields that check what you type, such as usernames and email addresses. The limits differ between [Instagram](/instagram-cursive-font-generator/), [WhatsApp](/cursive-fonts-for-whatsapp/), [Discord](/cursive-fonts-for-discord/) and [Reddit](/cursive-fonts-for-reddit/), so each has its own page.',
       ],
       visual: {
         kind: 'pick',

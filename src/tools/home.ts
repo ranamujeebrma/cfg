@@ -8,7 +8,7 @@ export const homeSections: (Section & { id?: string })[] = [
     heading: 'What is a cursive font generator?',
     text: [
       'A cursive font generator turns ordinary typing into script. It takes the text you enter and swaps every letter for a matching cursive character, or draws your words in a script typeface and saves them as an image.',
-      'The copyable version is not a font in the strict sense. A font tells a device how to draw a letter. A generator gives you different letters, taken from Unicode, that already look handwritten. That is why the style goes with the text when you paste it.',
+      'The [cursive text you copy and paste](/cursive-font-copy-and-paste/) is not a font in the strict sense. A font tells a device how to draw a letter. A generator gives you different letters, taken from Unicode, that already look handwritten. That is why the style goes with the text when you paste it.',
     ],
     visual: {
       kind: 'swap',
@@ -71,7 +71,7 @@ export const homeSections: (Section & { id?: string })[] = [
     heading: 'How does Unicode make cursive text possible?',
     text: [
       'Unicode is the shared list of characters that phones and computers use. It gives every letter a number, and it includes a set of script letters that were added for mathematics.',
-      'The set covers A to Z in capitals and small letters, in a light and a bold weight. It has no script numbers, and none for Greek, Cyrillic or Arabic. An accent is kept by placing it on top of the script letter.',
+      'The set covers A to Z in capitals and small letters, in a light and a bold weight. It has no script numbers, and none for Greek, Cyrillic or Arabic. An accent is kept by placing it on top of the script letter. The full story is in [how ordinary text becomes cursive](/blog/how-cursive-text-works/).',
     ],
     visual: {
       kind: 'analyse',
@@ -84,8 +84,8 @@ export const homeSections: (Section & { id?: string })[] = [
   {
     heading: 'What are the different types of cursive fonts?',
     text: [
-      'Designers group script typefaces by the tool and the habit behind them. Formal scripts follow the pointed pen. Brush scripts follow the paintbrush. Signature, casual and school scripts follow everyday handwriting.',
-      'The best cursive font is the one that suits the length and the job. The more dramatic the script, the fewer words it can carry.',
+      'Designers group script typefaces by the tool and the habit behind them. [Formal, elegant scripts](/beautiful-cursive-font-generator/) follow the pointed pen. Brush scripts follow the paintbrush. Signature, casual and school scripts follow everyday handwriting.',
+      'The best cursive font is the one that suits the length and the job. The more dramatic the script, the fewer words it can carry. Our guide helps you [choose a cursive font](/blog/choosing-a-cursive-font/).',
     ],
     visual: {
       kind: 'pick',
@@ -178,7 +178,7 @@ export const homeSections: (Section & { id?: string })[] = [
   {
     heading: 'Is cursive the same as calligraphy or handwriting?',
     text: [
-      'They overlap, but each word means something different. Handwriting is any writing done by hand. Cursive is the joined kind, built for speed. Calligraphy is writing done slowly, to be looked at.',
+      'They overlap, but each word means something different. Handwriting is any writing done by hand. [Cursive handwriting](/cursive-handwriting-font-generator/) is the joined kind, built for speed. [Calligraphy](/cursive-calligraphy-font-generator/) is writing done slowly, to be looked at.',
       'Italic is the odd one out. It is a slanted style of type used for emphasis, and its letters usually stand apart.',
     ],
     visual: {
@@ -239,7 +239,7 @@ export const homeSections: (Section & { id?: string })[] = [
   {
     heading: 'Where can you use cursive text?',
     text: [
-      'Copyable cursive works in most places that accept emoji. It suits short text that people look at: a name, a first line, a title.',
+      'Copyable cursive works in most places that accept emoji. It suits short text that people look at: a name, a first line, a title. Each app has its own page here: [Instagram](/instagram-cursive-font-generator/), [TikTok](/cursive-fonts-for-tiktok/), [Discord](/cursive-fonts-for-discord/), [WhatsApp](/cursive-fonts-for-whatsapp/), [Pinterest](/cursive-fonts-for-pinterest/), [Facebook](/cursive-fonts-for-facebook/) and [Reddit](/cursive-fonts-for-reddit/). Players can check the rules for [Roblox](/cursive-fonts-for-roblox/), [PUBG](/cursive-fonts-for-pubg/), [Free Fire](/cursive-fonts-for-free-fire/) and [Minecraft](/cursive-fonts-for-minecraft/).',
       'It fails where software has to read the letters, such as usernames, links and search. Use a script image for print and design work.',
     ],
     visual: {
@@ -298,7 +298,7 @@ export const homeSections: (Section & { id?: string })[] = [
   {
     heading: 'Can everyone read cursive text?',
     text: [
-      'Not always. A screen reader, the software that reads aloud for blind people, may [skip these letters or name them one by one](https://business.scope.org.uk/accessibility-screen-readers-special-characters-and-unicode-symbols/). Search tools can miss them as well.',
+      'Not always. A screen reader, the software that reads aloud for blind people, may [skip these letters or name them one by one](https://business.scope.org.uk/accessibility-screen-readers-special-characters-and-unicode-symbols/). Search tools can miss them as well. Older phones may show [empty boxes](/blog/why-cursive-text-shows-as-boxes/) instead.',
       'Keep names, prices, dates and links in ordinary text, and let cursive decorate something that is not essential.',
     ],
     visual: {
@@ -312,7 +312,7 @@ export const homeSections: (Section & { id?: string })[] = [
   {
     heading: 'Should you copy text or save an image?',
     text: [
-      'Copied text is quick and can be edited. An image keeps every curve of the script and looks the same on every screen.',
+      'Copied text is quick and can be edited. An image keeps every curve of the script and looks the same on every screen. For [tattoo lettering](/cursive-tattoo-font-generator/), always use an image.',
       'Answer three questions to see which one fits.',
     ],
     visual: {

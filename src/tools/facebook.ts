@@ -92,7 +92,7 @@ export const facebook: Tool = {
     {
       heading: 'Can I use a cursive name on Facebook?',
       text: [
-        'On a personal profile, no. Facebook’s rules [turn down symbols, numbers and unusual capitals](https://www.tomsguide.com/how-to/how-to-change-your-name-on-facebook), and cursive letters count as symbols. A changed name also stays fixed for 60 days.',
+        'On a personal profile, no. Facebook’s rules [turn down symbols, numbers and unusual capitals](https://www.tomsguide.com/how-to/how-to-change-your-name-on-facebook), and [cursive letters count as symbols](/blog/how-cursive-text-works/). A changed name also stays fixed for 60 days.',
       ],
       visual: {
         kind: 'spot',
@@ -131,7 +131,7 @@ export const facebook: Tool = {
     {
       heading: 'A cursive bio in 101 characters',
       text: [
-        'The bio under your name holds about 101 characters. That is one cursive phrase and one plain fact.',
+        'The bio under your name holds about 101 characters. That is one cursive phrase and one plain fact. The same line fits an [Instagram bio](/instagram-cursive-font-generator/), which holds 150.',
       ],
       visual: {
         kind: 'builder',
@@ -170,7 +170,7 @@ export const facebook: Tool = {
     {
       heading: 'Profile, Page, group or event?',
       text: [
-        'The letters paste into any text field, but each place has a different reader and a different risk.',
+        'The letters paste into any text field, but each place has a different reader and a different risk. For a family group in a chat app, see [cursive fonts for WhatsApp](/cursive-fonts-for-whatsapp/).',
       ],
       visual: {
         kind: 'pick',

@@ -123,7 +123,7 @@ export const roblox: Tool = {
     {
       heading: 'Where does cursive work on Roblox?',
       text: [
-        'Longer text fields and pictures have more freedom than names. Everything still goes through the chat filter or image moderation.',
+        'Longer text fields and pictures have more freedom than names. Everything still goes through the chat filter or image moderation. Discord does accept cursive in display names, so a [Discord server](/cursive-fonts-for-discord/) can carry the style for your group.',
       ],
       visual: {
         kind: 'pick',
@@ -171,7 +171,7 @@ export const roblox: Tool = {
     {
       heading: 'How small will your icon be?',
       text: [
-        'Roblox asks for a [512 × 512 square](https://create.roblox.com/docs/production/publishing/experience-icons) for experience icons and may show it at about 150 pixels. The same size suits a community icon. Thin script fades first, so choose a heavy one.',
+        'Roblox asks for a [512 × 512 square](https://create.roblox.com/docs/production/publishing/experience-icons) for experience icons and may show it at about 150 pixels. The same size suits a community icon. Thin script fades first, so choose a heavy one, such as [gangster cursive](/gangster-cursive-font-generator/).',
       ],
       visual: {
         kind: 'slider',
@@ -199,7 +199,9 @@ export const roblox: Tool = {
     },
     {
       heading: 'Making a community icon step by step',
-      text: ['An icon with one to four letters is quick to make and easy to recognise in a list.'],
+      text: [
+        'An icon with one to four letters is quick to make and easy to recognise in a list. For a softer look, draw the letters in the [cute cursive generator](/cute-cursive-font-generator/).',
+      ],
       visual: {
         kind: 'steps',
         cue: 'From letters to icon',

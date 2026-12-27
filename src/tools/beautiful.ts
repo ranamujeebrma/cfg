@@ -107,7 +107,7 @@ export const beautiful: Tool = {
       heading: 'What makes a cursive font beautiful?',
       text: [
         'Most scripts that people call beautiful share three habits: strokes that swell and thin, a steady slant, and generous capitals beside quiet lowercase letters.',
-        'They come from formal handwriting with a pointed pen. The typeface keeps the rhythm of that pen, even though every letter is now drawn once and repeated.',
+        'They come from [formal handwriting with a pointed pen](/cursive-calligraphy-font-generator/). The typeface keeps the rhythm of that pen, even though every letter is now drawn once and repeated.',
       ],
       visual: {
         kind: 'hotspots',
@@ -146,7 +146,7 @@ export const beautiful: Tool = {
       heading: 'Elegant cursive fonts for invitations',
       text: [
         'Wedding stationery uses script for the names and a plain serif for everything a guest must read quickly. The date, the address and the time stay in ordinary letters.',
-        'Each piece asks for a slightly different script. A place card is read across a table, so it wants a clearer one than the invitation itself.',
+        'Each piece asks for a slightly different script. Our guide to [choosing a cursive font](/blog/choosing-a-cursive-font/) compares the five main groups. A place card is read across a table, so it wants a clearer one than the invitation itself.',
       ],
       visual: {
         kind: 'pick',
@@ -202,7 +202,7 @@ export const beautiful: Tool = {
       heading: 'Pretty cursive names on one line or two',
       text: [
         'Two short names look balanced on one line. When one is much longer than the other, stack them and let the joining word sit between.',
-        'In script, “&” often looks better than “and”, because it is one shape and not a third word.',
+        'In script, “&” often looks better than “and”, because it is one shape and not a third word. To paste two names with symbols around them, use [fancy cursive text](/fancy-cursive-font-generator/).',
       ],
       visual: {
         kind: 'compare',
@@ -229,7 +229,7 @@ export const beautiful: Tool = {
     {
       heading: 'Which elegant font stays readable when small?',
       text: [
-        'Beauty at poster size can turn into a tangle on a gift tag. Two things decide it: how tall the small letters are beside the capitals, and how much the strokes thin out.',
+        'Beauty at poster size can turn into a tangle on a gift tag. Two things decide it: how tall the small letters are beside the capitals, and how much the strokes thin out. Rounded, heavier scripts, like those in the [cute cursive generator](/cute-cursive-font-generator/), often stay clearer.',
       ],
       visual: {
         kind: 'measure',

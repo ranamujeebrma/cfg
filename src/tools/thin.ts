@@ -92,7 +92,7 @@ export const thin: Tool = {
     {
       heading: 'What is a thin cursive tattoo font?',
       text: [
-        'A thin cursive font is a script drawn with a light, narrow stroke. Some are even all the way through, like a ballpoint. Others are hairline scripts, with fine upstrokes and slightly heavier downstrokes.',
+        'A thin cursive font is a script drawn with a light, narrow stroke. Some are even all the way through, like a ballpoint. Others are hairline scripts, with fine upstrokes and slightly heavier downstrokes. That contrast comes from [cursive calligraphy](/cursive-calligraphy-font-generator/).',
         'Fine line lettering is not new. In the mid-1970s a shop called [Good Time Charlie’s Tattooland](https://www.npr.org/sections/codeswitch/2018/04/15/602169159/black-and-gray-and-brown-a-tattoo-styles-chicano-roots) in East Los Angeles switched its machines to a single needle to get thinner lines.',
       ],
       visual: {
@@ -162,7 +162,7 @@ export const thin: Tool = {
     {
       heading: 'Fine line or bold: what changes?',
       text: [
-        'A bold script starts with more ink, so the same spread changes it less. A fine script looks lighter and more personal, and asks for more width in return.',
+        'A bold script starts with more ink, so the same spread changes it less. A fine script looks lighter and more personal, and asks for more width in return. For weight and shading, see [gangster cursive lettering](/gangster-cursive-font-generator/). For a thin name with an ornament, see [feminine cursive tattoos](/cursive-tattoo-font-generator/feminine/).',
       ],
       visual: {
         kind: 'compare',
@@ -175,7 +175,7 @@ export const thin: Tool = {
     {
       heading: 'Is your fine line design ready?',
       text: [
-        'Answer three questions about your word. The result suggests what to change before you talk to an artist.',
+        'Answer three questions about your word. The result suggests what to change before you talk to an artist. Then check the real size on the [cursive tattoo page](/cursive-tattoo-font-generator/).',
       ],
       visual: {
         kind: 'quiz',

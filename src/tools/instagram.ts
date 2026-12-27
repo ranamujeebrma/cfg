@@ -39,7 +39,7 @@ export const instagram: Tool = {
     {
       heading: 'How do I put cursive in my Instagram bio?',
       text: [
-        'Instagram has no font setting for a bio. You write the text here, copy it, and paste it into the app as you would any other words.',
+        'Instagram has no font setting for a bio. You write the text here, copy it, and paste it into the app as you would any other words. If a friend sees squares, read [why cursive text shows as boxes](/blog/why-cursive-text-shows-as-boxes/).',
       ],
       visual: {
         kind: 'steps',
@@ -109,7 +109,7 @@ export const instagram: Tool = {
     {
       heading: 'Bio, caption, story or username?',
       text: [
-        'Each part of a profile has its own rules. The safest pattern is one cursive line near something plain that says the same thing.',
+        'Each part of a profile has its own rules. The safest pattern is one cursive line near something plain that says the same thing. TikTok has its own limits, listed under [cursive fonts for TikTok](/cursive-fonts-for-tiktok/). For text on a picture, use the [Pinterest title maker](/cursive-fonts-for-pinterest/).',
       ],
       visual: {
         kind: 'pick',

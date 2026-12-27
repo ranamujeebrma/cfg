@@ -65,7 +65,7 @@ export const minecraft: Tool = {
       heading: 'Can Minecraft show cursive text?',
       text: [
         'Java Edition can. When its own font lacks a character it [falls back to a pixel font called GNU Unifont](https://minecraft.wiki/w/Font), so cursive appears as small bitmap letters.',
-        'Bedrock Edition cannot draw characters above a certain point in Unicode, and nearly all cursive letters are above it. They come out blank.',
+        'Bedrock Edition cannot draw characters above a certain point in Unicode, and nearly all cursive letters are above it. They come out blank. Phones have the same gap, which is [why cursive can show as boxes](/blog/why-cursive-text-shows-as-boxes/).',
       ],
       visual: {
         kind: 'pick',
@@ -132,7 +132,7 @@ export const minecraft: Tool = {
     {
       heading: 'How do I add a cursive MOTD to my server?',
       text: [
-        'The message under a server’s name is one line in server.properties. Codes written with § set the [colour and style](https://minecraftmaps.com/tools/motd-generator), and special letters are safest written as number codes.',
+        'The message under a server’s name is one line in server.properties. Codes written with § set the [colour and style](https://minecraftmaps.com/tools/motd-generator), and special letters are safest written as number codes. [Discord channel names](/cursive-fonts-for-discord/) take cursive without any codes.',
       ],
       visual: {
         kind: 'steps',
@@ -170,7 +170,7 @@ export const minecraft: Tool = {
     {
       heading: 'Signs, books and names compared',
       text: [
-        'A Java book page holds 14 lines, and each book has [100 pages; Bedrock books have 50](https://minecraft.wiki/w/Writable_Book). Plain text with one decorated title is the easiest to read in pixels.',
+        'A Java book page holds 14 lines, and each book has [100 pages; Bedrock books have 50](https://minecraft.wiki/w/Writable_Book). Plain text with one decorated title is the easiest to read in pixels. If you play Roblox too, check [what Roblox names allow](/cursive-fonts-for-roblox/).',
       ],
       visual: {
         kind: 'compare',

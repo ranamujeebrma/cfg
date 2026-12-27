@@ -99,7 +99,7 @@ export const fancy: Tool = {
     {
       heading: 'What is fancy cursive text?',
       text: [
-        'Fancy cursive text is script made of Unicode characters with symbols placed around it. The letters are one part. The frame, the divider and any line under them are separate characters that travel with the text when you copy it.',
+        'Fancy cursive text is [script made of Unicode characters](/blog/how-cursive-text-works/) with symbols placed around it. The letters are one part. The frame, the divider and any line under them are separate characters that travel with the text when you copy it.',
         'Because each part is a character, each one uses up room in a bio or a name.',
       ],
       visual: {
@@ -136,7 +136,7 @@ export const fancy: Tool = {
       heading: 'Symbols that sit well with cursive',
       text: [
         'Script is thin and rounded, so light, rounded symbols match it. Solid blocks and heavy arrows pull the eye away from the words.',
-        'Older symbols also travel better. Hearts and stars have been in Unicode for a long time, so most devices can draw them.',
+        'Older symbols also travel better. Hearts and stars have been in Unicode for a long time, so most devices can draw them. For hearts and bows on coloured lettering, try the [cute cursive generator](/cute-cursive-font-generator/).',
       ],
       visual: {
         kind: 'pick',
@@ -189,7 +189,7 @@ export const fancy: Tool = {
     {
       heading: 'Cool text or too much?',
       text: [
-        'Decoration works while the words are still read first. A quick test: look away, look back, and see whether you notice the name or the symbols.',
+        'Decoration works while the words are still read first. A quick test: look away, look back, and see whether you notice the name or the symbols. When the words are enough alone, [copy and paste plain cursive](/cursive-font-copy-and-paste/).',
       ],
       visual: {
         kind: 'spot',
@@ -228,7 +228,7 @@ export const fancy: Tool = {
     {
       heading: 'Which fancy style suits you?',
       text: [
-        'Three choices are enough to narrow it down. Set the same parts in the tool above, then change one at a time.',
+        'Three choices are enough to narrow it down. Set the same parts in the tool above, then change one at a time. If you need a picture instead of pasted text, [beautiful cursive fonts](/beautiful-cursive-font-generator/) save as images.',
       ],
       visual: {
         kind: 'quiz',

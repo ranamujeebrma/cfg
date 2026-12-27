@@ -101,7 +101,7 @@ export const cute: Tool = {
     {
       heading: 'What makes a cursive font look cute?',
       text: [
-        'Cute script is round and heavy, with short tails and big lowercase letters. Formal script is the opposite: thin, slanted, with tall capitals.',
+        'Cute script is round and heavy, with short tails and big lowercase letters. [Formal script](/beautiful-cursive-font-generator/) is the opposite: thin, slanted, with tall capitals.',
         'The words matter as well. Short, all-lowercase phrases look friendlier than full sentences with capitals.',
       ],
       visual: {
@@ -129,7 +129,7 @@ export const cute: Tool = {
     {
       heading: 'Hearts, bows and emoji that match',
       text: [
-        'Symbols do half the work in cute text. One kind on each side is enough. Emoji keep their own colours, so choose one that agrees with the photo or theme beside it.',
+        'Symbols do half the work in cute text. One kind on each side is enough. Emoji keep their own colours, so choose one that agrees with the photo or theme beside it. For frames and dividers as well, use [fancy cursive text](/fancy-cursive-font-generator/).',
       ],
       visual: {
         kind: 'builder',
@@ -210,7 +210,7 @@ export const cute: Tool = {
     {
       heading: 'What will you make?',
       text: [
-        'The same word needs a different setup on a jar, a phone or a birthday card. Tell the quiz where it is going.',
+        'The same word needs a different setup on a jar, a phone or a birthday card. Tell the quiz where it is going. For a profile, the [Instagram](/instagram-cursive-font-generator/) and [TikTok](/cursive-fonts-for-tiktok/) pages count the characters for you.',
       ],
       visual: {
         kind: 'quiz',

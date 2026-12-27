@@ -74,7 +74,7 @@ export const reddit: Tool = {
     {
       heading: 'Where does cursive work on Reddit?',
       text: [
-        'Reddit has no font setting, so cursive arrives as pasted Unicode letters. Your profile is the friendliest place for them. [Titles and usernames](https://www.teleprompter.com/tools/reddit-font-generator) are the worst.',
+        'Reddit has no font setting, so cursive arrives as [pasted Unicode letters](/cursive-font-copy-and-paste/). Your profile is the friendliest place for them. [Titles and usernames](https://www.teleprompter.com/tools/reddit-font-generator) are the worst.',
       ],
       visual: {
         kind: 'pick',
@@ -123,7 +123,7 @@ export const reddit: Tool = {
       heading: 'Can cursive go inside spoilers and bold?',
       text: [
         'Yes. Reddit reads the symbols around the words and leaves the letters alone, so you can hide a cursive word behind a [spoiler tag](https://www.online-tech-tips.com/reddit-flair-spoiler-tags-formatting-guide/).',
-        'The symbols work in the Markdown editor. In the ordinary editor they may show as typed, so switch to Markdown before you paste.',
+        'The symbols work in the Markdown editor. In the ordinary editor they may show as typed, so switch to Markdown before you paste. Other apps use other symbols, as the page on [WhatsApp formatting](/cursive-fonts-for-whatsapp/) shows.',
       ],
       visual: {
         kind: 'builder',
@@ -175,7 +175,7 @@ export const reddit: Tool = {
     {
       heading: 'Will a subreddit accept it?',
       text: [
-        'Every subreddit has its own rules, and many use a bot to enforce them. Read the sidebar first, because the answer for a craft group can be the opposite of the answer for a news one.',
+        'Every subreddit has its own rules, and many use a bot to enforce them. Read the sidebar first, because the answer for a craft group can be the opposite of the answer for a news one. On a [Discord server](/cursive-fonts-for-discord/) that you run, the choice is yours.',
       ],
       visual: {
         kind: 'spot',

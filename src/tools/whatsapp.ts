@@ -40,7 +40,7 @@ export const whatsapp: Tool = {
     {
       heading: 'WhatsApp formatting or cursive letters?',
       text: [
-        'WhatsApp has its own formatting. Stars make bold, underscores make italics and tildes cross words out. There is [no symbol for cursive](https://www.macrumors.com/how-to/how-to-master-whatsapps-text-formatting-options/), so those letters have to be pasted.',
+        'WhatsApp has its own formatting. Stars make bold, underscores make italics and tildes cross words out. There is [no symbol for cursive](https://www.macrumors.com/how-to/how-to-master-whatsapps-text-formatting-options/), so those letters have to be [copied and pasted](/cursive-font-copy-and-paste/).',
         'The two work together, because one changes how WhatsApp draws a word and the other changes the letters themselves.',
       ],
       visual: {
@@ -78,7 +78,9 @@ export const whatsapp: Tool = {
     },
     {
       heading: 'How do I send a cursive message on WhatsApp?',
-      text: ['It takes a copy and a paste, and the person you write to needs nothing installed.'],
+      text: [
+        'It takes a copy and a paste, and the person you write to needs nothing installed. If they see squares, the cause is explained in [why cursive text shows as boxes](/blog/why-cursive-text-shows-as-boxes/).',
+      ],
       visual: {
         kind: 'steps',
         cue: 'Follow a message from here to the chat',
@@ -122,7 +124,7 @@ export const whatsapp: Tool = {
     {
       heading: 'About lines and group names that fit',
       text: [
-        'The commonly quoted limits are [139 characters for About and 100 for a group name](https://typecount.com/blog/whatsapp-character-limit). A chat list cuts long names much sooner, so put the important word first.',
+        'The commonly quoted limits are [139 characters for About and 100 for a group name](https://typecount.com/blog/whatsapp-character-limit). A chat list cuts long names much sooner, so put the important word first. For posts and Pages, use [cursive fonts for Facebook](/cursive-fonts-for-facebook/).',
       ],
       visual: {
         kind: 'analyse',

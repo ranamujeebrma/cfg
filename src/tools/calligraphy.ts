@@ -97,7 +97,7 @@ export const calligraphy: Tool = {
     {
       heading: 'What is cursive calligraphy?',
       text: [
-        'Calligraphy is decorative writing in which the tool shapes the stroke. Cursive calligraphy joins the letters as well, so it sits between everyday cursive writing and drawn lettering.',
+        'Calligraphy is decorative writing in which the tool shapes the stroke. Cursive calligraphy joins the letters as well, so it sits between [everyday cursive writing](/cursive-handwriting-font-generator/) and drawn lettering.',
         'With a broad nib, the angle you hold it at decides which strokes come out thick. Nothing else about the movement has to change.',
       ],
       visual: {
@@ -147,7 +147,7 @@ export const calligraphy: Tool = {
       heading: 'Which scripts have the strongest thick and thin?',
       text: [
         'Contrast is the ratio between the thickest and the thinnest strokes. Pointed-pen scripts score high, because the nib opens under pressure. Even-line scripts score close to one.',
-        'High contrast looks formal on a certificate. Low contrast survives small sizes and rough paper.',
+        'High contrast looks formal on a certificate. Low contrast survives small sizes and rough paper. Thin strokes are a risk on skin, so test them in the [cursive tattoo tool](/cursive-tattoo-font-generator/) first.',
       ],
       visual: {
         kind: 'measure',
@@ -161,7 +161,7 @@ export const calligraphy: Tool = {
       heading: 'Calligraphy for cards and certificates',
       text: [
         'Use calligraphy for the one line that matters most: the name, the title or the greeting. Everything else reads better in a plain serif.',
-        'Save the PNG with a transparent background and place it on your own design.',
+        'Save the PNG with a transparent background and place it on your own design. For a finished layout, start from one of the [27 ready-made cards](/beautiful-cursive-font-generator/#cards). For a pin, use the [Pinterest title maker](/cursive-fonts-for-pinterest/).',
       ],
       visual: {
         kind: 'pick',
