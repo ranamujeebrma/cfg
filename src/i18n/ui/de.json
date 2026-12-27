@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Schreibe deinen Text hier",
-    "placeholder": "Text eingeben oder einfügen",
+    "placeholder": "Hier tippen",
     "copyMain": "Schreibschrift kopieren",
     "clear": "Löschen",
     "undo": "Rückgängig",
@@ -45,7 +45,7 @@
     "brush": "Pinsel",
     "casual": "Locker",
     "school": "Schule",
-    "yourText": "Dein Text"
+    "yourText": "Hier tippen"
   },
   "cards": {
     "title": "Karten für jeden Anlass gestalten",

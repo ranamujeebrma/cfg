@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Tulis teks anda di sini",
-    "placeholder": "Taip atau tampal kata-kata anda",
+    "placeholder": "Taip di sini",
     "copyMain": "Salin kursif",
     "clear": "Kosongkan",
     "undo": "Buat asal",
@@ -45,7 +45,7 @@
     "brush": "Berus",
     "casual": "Santai",
     "school": "Sekolah",
-    "yourText": "Teks anda"
+    "yourText": "Taip di sini"
   },
   "cards": {
     "title": "Buat kad untuk sebarang majlis",

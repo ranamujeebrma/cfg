@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "ここに文字を入力",
-    "placeholder": "英字を入力または貼り付け",
+    "placeholder": "ここに英字を入力",
     "copyMain": "筆記体をコピー",
     "clear": "消去",
     "undo": "元に戻す",
@@ -45,7 +45,7 @@
     "brush": "ブラシ",
     "casual": "カジュアル",
     "school": "学校風",
-    "yourText": "あなたの文字"
+    "yourText": "Type here"
   },
   "cards": {
     "title": "あらゆる場面のカードを作成",

@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Scrivi qui il tuo testo",
-    "placeholder": "Scrivi o incolla le tue parole",
+    "placeholder": "Scrivi qui",
     "copyMain": "Copia in corsivo",
     "clear": "Cancella",
     "undo": "Annulla",
@@ -45,7 +45,7 @@
     "brush": "Pennello",
     "casual": "Informale",
     "school": "Scuola",
-    "yourText": "Il tuo testo"
+    "yourText": "Scrivi qui"
   },
   "cards": {
     "title": "Crea un biglietto per ogni occasione",

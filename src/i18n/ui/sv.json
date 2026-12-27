@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Skriv din text här",
-    "placeholder": "Skriv eller klistra in dina ord",
+    "placeholder": "Skriv här",
     "copyMain": "Kopiera skrivstil",
     "clear": "Rensa",
     "undo": "Ångra",
@@ -45,7 +45,7 @@
     "brush": "Pensel",
     "casual": "Ledig",
     "school": "Skola",
-    "yourText": "Din text"
+    "yourText": "Skriv här"
   },
   "cards": {
     "title": "Gör ett kort för alla tillfällen",

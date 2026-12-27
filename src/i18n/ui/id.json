@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Tulis teks Anda di sini",
-    "placeholder": "Ketik atau tempel kata-kata Anda",
+    "placeholder": "Ketik di sini",
     "copyMain": "Salin tulisan sambung",
     "clear": "Hapus",
     "undo": "Urungkan",
@@ -45,7 +45,7 @@
     "brush": "Kuas",
     "casual": "Santai",
     "school": "Sekolah",
-    "yourText": "Teks Anda"
+    "yourText": "Ketik di sini"
   },
   "cards": {
     "title": "Buat kartu untuk segala acara",

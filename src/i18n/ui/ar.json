@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "اكتب نصك هنا",
-    "placeholder": "اكتب كلماتك أو ألصقها",
+    "placeholder": "اكتب هنا",
     "copyMain": "نسخ الخط المتصل",
     "clear": "مسح",
     "undo": "تراجع",
@@ -45,7 +45,7 @@
     "brush": "فرشاة",
     "casual": "غير رسمي",
     "school": "مدرسي",
-    "yourText": "نصك"
+    "yourText": "Type here"
   },
   "cards": {
     "title": "صمّم بطاقة لكل مناسبة",

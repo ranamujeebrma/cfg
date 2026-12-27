@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Escreva seu texto aqui",
-    "placeholder": "Digite ou cole suas palavras",
+    "placeholder": "Digite aqui",
     "copyMain": "Copiar cursiva",
     "clear": "Limpar",
     "undo": "Desfazer",
@@ -45,7 +45,7 @@
     "brush": "Pincel",
     "casual": "Casual",
     "school": "Escolar",
-    "yourText": "Seu texto"
+    "yourText": "Digite aqui"
   },
   "cards": {
     "title": "Crie um cartão para qualquer ocasião",

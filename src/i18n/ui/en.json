@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Write your text here",
-    "placeholder": "Type or paste your words",
+    "placeholder": "Type here",
     "copyMain": "Copy cursive",
     "clear": "Clear",
     "undo": "Undo",
@@ -45,7 +45,7 @@
     "brush": "Brush",
     "casual": "Casual",
     "school": "School",
-    "yourText": "Your text"
+    "yourText": "Type here"
   },
   "cards": {
     "title": "Make a card for any occasion",

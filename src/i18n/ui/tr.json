@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Metninizi buraya yazın",
-    "placeholder": "Yazın veya yapıştırın",
+    "placeholder": "Buraya yaz",
     "copyMain": "El yazısını kopyala",
     "clear": "Temizle",
     "undo": "Geri al",
@@ -45,7 +45,7 @@
     "brush": "Fırça",
     "casual": "Rahat",
     "school": "Okul",
-    "yourText": "Metniniz"
+    "yourText": "Buraya yaz"
   },
   "cards": {
     "title": "Her özel gün için kart hazırlayın",

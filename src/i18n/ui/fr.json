@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Écrivez votre texte ici",
-    "placeholder": "Tapez ou collez vos mots",
+    "placeholder": "Écrivez ici",
     "copyMain": "Copier en cursive",
     "clear": "Effacer",
     "undo": "Annuler",
@@ -45,7 +45,7 @@
     "brush": "Pinceau",
     "casual": "Décontracté",
     "school": "Écolier",
-    "yourText": "Votre texte"
+    "yourText": "Écrivez ici"
   },
   "cards": {
     "title": "Créez une carte pour chaque occasion",

@@ -34,7 +34,7 @@ export const homeSections: (Section & { id?: string })[] = [
           text: 'Up to 500 characters. Line breaks and accents are kept.',
           scene: [
             { kind: 'note', text: 'Write your text here' },
-            { kind: 'field', text: 'With love, Amelia', on: true },
+            { kind: 'field', text: 'With love', on: true },
           ],
         },
         {
@@ -61,7 +61,7 @@ export const homeSections: (Section & { id?: string })[] = [
           text: 'It behaves like any other text, so paste it into the app you were using.',
           scene: [
             { kind: 'bubble', text: 'Happy birthday!' },
-            { kind: 'bubble', text: 'With love, Amelia', uni: 'bold', size: 22 },
+            { kind: 'bubble', text: 'With love', uni: 'bold', size: 22 },
           ],
         },
       ],

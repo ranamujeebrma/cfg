@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "Wpisz tutaj swój tekst",
-    "placeholder": "Wpisz lub wklej słowa",
+    "placeholder": "Pisz tutaj",
     "copyMain": "Kopiuj pismo",
     "clear": "Wyczyść",
     "undo": "Cofnij",
@@ -45,7 +45,7 @@
     "brush": "Pędzel",
     "casual": "Swobodne",
     "school": "Szkolne",
-    "yourText": "Twój tekst"
+    "yourText": "Pisz tutaj"
   },
   "cards": {
     "title": "Zrób kartkę na każdą okazję",

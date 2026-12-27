@@ -5,7 +5,7 @@ import { bold, script, styles } from './unicode-styles.js';
 
 const KEY = 'cursive-v1';
 const S = {
-  text: 'With love, Amelia',
+  text: '',
   tab: 'text',
   group: 'All',
   fav: [],
@@ -180,6 +180,7 @@ async function draw() {
   cv.setAttribute('aria-label', `${text} (${S.font})`);
 }
 $('dl').onclick = async () => {
+  if (!S.text.trim()) return toast(T.tool.empty);
   await draw();
   saveImage(
     $('cv'),
@@ -192,7 +193,7 @@ $('dl').onclick = async () => {
       .slice(0, 40) || 'cursive') + '.png',
   );
 };
-$('ci').onclick = () => copyImage($('cv'));
+$('ci').onclick = () => (S.text.trim() ? copyImage($('cv')) : toast(T.tool.empty));
 
 document.querySelector('.field').onclick = (e) => {
   if (e.target === e.currentTarget) $('text').focus();
@@ -311,5 +312,7 @@ document.fonts.ready.then(grow);
 try {
   const old = JSON.parse(localStorage.getItem(KEY));
   for (const k in S) if (old && typeof old[k] === typeof S[k]) S[k] = old[k];
+  // The box used to open with these words; visitors who never changed them get the empty box too.
+  if (S.text === 'With love, Amelia') S.text = '';
 } catch {}
 render();

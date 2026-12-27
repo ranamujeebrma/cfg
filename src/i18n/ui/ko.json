@@ -8,7 +8,7 @@
   },
   "tool": {
     "write": "여기에 글을 입력하세요",
-    "placeholder": "영문을 입력하거나 붙여넣기",
+    "placeholder": "여기에 영문 입력",
     "copyMain": "필기체 복사",
     "clear": "지우기",
     "undo": "되돌리기",
@@ -45,7 +45,7 @@
     "brush": "붓",
     "casual": "캐주얼",
     "school": "학교",
-    "yourText": "내 텍스트"
+    "yourText": "Type here"
   },
   "cards": {
     "title": "모든 날을 위한 카드 만들기",
