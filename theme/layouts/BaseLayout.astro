@@ -4,9 +4,11 @@ import { tools, toolUrl } from 'src/tools';
 import site from 'src/config/site.json';
 import social from 'src/config/social.json';
 import webmaster from 'src/config/webmaster.json';
+import CookieBanner from 'theme/components/CookieBanner.astro';
 import Footer from 'theme/components/Footer.astro';
 import Header from 'theme/components/Header.astro';
 import JsonLd from 'theme/components/JsonLd.astro';
+import Tracking from 'theme/components/Tracking.astro';
 import { defaultLocale, localeInfo, locales } from 'theme/i18n/locales';
 import { getLocaleFromUrl, getLocalizedUrl, getNavUrl, getTranslations } from 'theme/i18n/utils';
 import 'theme/styles/global.css';
@@ -42,7 +44,6 @@ const imageUrl = absolute(image.src);
 const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
 const path = Astro.url.pathname;
 const isHome = path === getLocalizedUrl('/', locale);
-const gtmId = webmaster.googleTagManager;
 const labels: Record<string, string> = t.common;
 
 const organization = {
@@ -90,18 +91,7 @@ const pageSchema = pageSchemas[path] && {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    {
-      gtmId && (
-        <Fragment>
-          <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`} />
-          <script is:inline>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-          </script>
-        </Fragment>
-      )
-    }
+    <Tracking />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={url} />
@@ -171,5 +161,6 @@ const pageSchema = pageSchemas[path] && {
       <slot />
     </main>
     <Footer locale={locale} t={t} />
+    <CookieBanner t={t} />
   </body>
 </html>

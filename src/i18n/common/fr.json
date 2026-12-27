@@ -25,5 +25,9 @@
   "social": "Pour les réseaux sociaux",
   "game": "Pour les jeux",
   "usefulPages": "Pages utiles",
-  "faq": "Questions"
+  "faq": "Questions",
+  "cookieText": "Nous utilisons des cookies pour compter les visites et voir comment le site est utilisé. Les outils fonctionnent dans tous les cas.",
+  "cookieAccept": "Accepter",
+  "cookieDecline": "Refuser",
+  "cookieSettings": "Gérer les cookies"
 }

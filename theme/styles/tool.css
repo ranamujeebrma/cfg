@@ -567,7 +567,7 @@
     font-weight: 500;
     transition: transform 0.2s;
     max-width: calc(100vw - 32px);
-    z-index: 5;
+    z-index: 25;
     visibility: hidden;
   }
   #toast.on {

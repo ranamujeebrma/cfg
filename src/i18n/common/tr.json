@@ -25,5 +25,9 @@
   "social": "Sosyal medya için",
   "game": "Oyunlar için",
   "usefulPages": "Yararlı sayfalar",
-  "faq": "Sorular"
+  "faq": "Sorular",
+  "cookieText": "Ziyaretleri saymak ve sitenin nasıl kullanıldığını görmek için çerez kullanıyoruz. Araçlar her iki durumda da çalışır.",
+  "cookieAccept": "Kabul et",
+  "cookieDecline": "Reddet",
+  "cookieSettings": "Çerez ayarları"
 }

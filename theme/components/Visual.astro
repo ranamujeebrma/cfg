@@ -13,7 +13,7 @@ const html = modules[`/theme/visuals/${kind}.ts`].default.html(config);
 const json = JSON.stringify(config).replace(/</g, '\\u003c');
 ---
 
-<figure class={`viz viz-${kind}`} data-viz={kind}>
+<figure class={`viz viz-${kind}`} data-viz={kind} data-clarity-mask="true">
   <figcaption>{cue}</figcaption>
   <div class="body" set:html={html} />
   <script is:inline type="application/json" set:html={json} />

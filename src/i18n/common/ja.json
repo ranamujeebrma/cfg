@@ -25,5 +25,9 @@
   "social": "SNS向けの筆記体",
   "game": "ゲーム向けの筆記体",
   "usefulPages": "お役立ちページ",
-  "faq": "質問"
+  "faq": "質問",
+  "cookieText": "訪問数の集計と、サイトの使われ方の把握のためにCookieを使用します。どちらを選んでもツールは使えます。",
+  "cookieAccept": "同意する",
+  "cookieDecline": "拒否する",
+  "cookieSettings": "Cookieの設定"
 }

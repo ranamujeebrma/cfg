@@ -8,7 +8,7 @@ interface Props {
 const { tool } = Astro.props.t;
 ---
 
-<section class="app mt-8" id="studio" aria-label={tool.write}>
+<section class="app mt-8" id="studio" data-clarity-mask="true" aria-label={tool.write}>
   <div class="bar">
     <label for="text">{tool.write}</label>
     <span id="count" dir="ltr"></span>

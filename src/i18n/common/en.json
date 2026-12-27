@@ -25,5 +25,9 @@
   "social": "Social Media Cursive",
   "game": "Gaming Cursive",
   "usefulPages": "Useful Pages",
-  "faq": "FAQ"
+  "faq": "FAQ",
+  "cookieText": "We use cookies to count visits and see how people use the site. The tools work either way.",
+  "cookieAccept": "Accept",
+  "cookieDecline": "Decline",
+  "cookieSettings": "Cookie settings"
 }

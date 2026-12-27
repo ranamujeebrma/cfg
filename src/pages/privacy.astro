@@ -24,16 +24,26 @@ const usesAnalytics = usesTagManager && webmaster.googleAnalytics;
     </p>
     <h2>What your browser remembers</h2>
     <p>
-      The site uses your browser’s local storage to remember your last text and settings, your edited cards, and your choice of
-      light or dark mode. This stays on your device. Clearing this site’s data in your browser removes it.
+      The site uses your browser’s local storage to remember your last text and settings, your edited cards,{' '}
+      {usesTagManager && 'your cookie choice, '}and your choice of light or dark mode. This stays on your device. Clearing this site’s data in your browser removes it.
     </p>
     {
       usesTagManager && (
         <>
+          <h2>Cookies and your choice</h2>
+          <p>
+            The cookie banner lets you accept or decline the cookies described below. If your device is set to a European time zone,
+            or your browser sends the Global Privacy Control signal, none of the services below load until you accept. Elsewhere they
+            load when you arrive and stop when you decline.
+          </p>
+          <p>
+            Your answer is kept in your browser. You can change it at any time with the “Cookie settings” link at the bottom of every
+            page. The tools work the same either way.
+          </p>
           <h2>Google Tag Manager</h2>
           <p>
-            Every page loads Google Tag Manager, a Google service for adding measurement tools to a site. To deliver it, Google
-            receives your IP address and details of your browser. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.
+            Google Tag Manager is the service that adds Google Analytics to the site. To deliver it, Google receives your IP address
+            and details of your browser. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.
           </p>
         </>
       )
@@ -49,9 +59,26 @@ const usesAnalytics = usesTagManager && webmaster.googleAnalytics;
             tools are not part of this.
           </p>
           <p>
-            You can block or delete these cookies in your browser, or install
+            Besides the cookie settings, you can install
             <a href="https://tools.google.com/dlpage/gaoptout">Google’s Analytics opt-out add-on</a>. See
             <a href="https://policies.google.com/technologies/partner-sites">how Google uses data from sites that use its services</a>.
+          </p>
+        </>
+      )
+    }
+    {
+      webmaster.clarity && (
+        <>
+          <h2>Microsoft Clarity</h2>
+          <p>
+            We use Microsoft Clarity to see how people use the pages, so that we can improve them. It records clicks, taps, scrolling
+            and mouse movement, and turns them into heatmaps and replays of a visit. It sets the cookies “_clck” and “_clsk” to connect
+            the pages of one visit, and Microsoft receives your IP address, device and browser type.
+          </p>
+          <p>
+            The text in the tools, the cards and the previews is hidden before a recording leaves your browser, so we and Microsoft do
+            not see what you write. We have turned off Clarity’s advertising storage. See the
+            <a href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</a>.
           </p>
         </>
       )

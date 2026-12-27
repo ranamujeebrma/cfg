@@ -15,7 +15,7 @@ const start = JSON.stringify({ id: spec.id, start: spec.start }).replace(/</g, '
 const ranges = (control: Control) => control.type === 'range';
 ---
 
-<section class:list={['app gen mt-8', `gen-${spec.id}`]} id="studio" aria-label={spec.label}>
+<section class:list={['app gen mt-8', `gen-${spec.id}`]} id="studio" data-clarity-mask="true" aria-label={spec.label}>
   <div class="bar">
     <label for="text">{spec.label}</label>
     <span id="count"></span>

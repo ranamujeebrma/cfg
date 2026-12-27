@@ -25,5 +25,9 @@
   "social": "소셜 미디어용 필기체",
   "game": "게임용 필기체",
   "usefulPages": "유용한 페이지",
-  "faq": "질문"
+  "faq": "질문",
+  "cookieText": "방문 수를 집계하고 사이트가 어떻게 사용되는지 파악하기 위해 쿠키를 사용합니다. 어느 쪽을 선택해도 도구는 작동합니다.",
+  "cookieAccept": "동의",
+  "cookieDecline": "거부",
+  "cookieSettings": "쿠키 설정"
 }

@@ -1,0 +1,62 @@
+---
+import type { Translations } from 'theme/i18n/utils';
+
+interface Props {
+  t: Translations;
+}
+
+const { common } = Astro.props.t;
+const links = [
+  [common.privacy, '/privacy/'],
+  [common.terms, '/terms/'],
+  [common.contact, '/contact-us/'],
+];
+const button = 'line flex-1 px-6 font-semibold';
+---
+
+<section
+  id="cookies"
+  hidden
+  aria-label={common.cookieSettings}
+  class="panel fixed inset-x-3 bottom-3 z-20 mx-auto flex max-w-[920px] flex-wrap items-center gap-x-8 gap-y-3 p-4 sm:bottom-5 sm:px-6"
+>
+  <div class="flex-[1_1_320px]">
+    <p class="text-[15px] leading-snug">{common.cookieText}</p>
+    <ul class="mt-1 flex flex-wrap gap-x-5">
+      {
+        links.map(([label, href]) => (
+          <li>
+            <a href={href} class="text-link inline-block py-1 text-sm">
+              {label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+  <div class="flex flex-[1_0_auto] gap-2.5 sm:flex-none">
+    <button type="button" data-cookies="no" class={button}>{common.cookieDecline}</button>
+    <button type="button" data-cookies="yes" class={button}>{common.cookieAccept}</button>
+  </div>
+</section>
+
+<script>
+  const banner = document.querySelector<HTMLElement>('#cookies')!;
+  const { cookieChoice } = window;
+
+  if (cookieChoice) {
+    banner.hidden = cookieChoice.made;
+    banner.querySelectorAll<HTMLButtonElement>('[data-cookies]').forEach((button) =>
+      button.addEventListener('click', () => {
+        cookieChoice.set(button.dataset.cookies === 'yes');
+        banner.hidden = true;
+      }),
+    );
+    document.querySelectorAll('[data-cookie-settings]').forEach((button) =>
+      button.addEventListener('click', () => {
+        banner.hidden = false;
+        banner.querySelector('button')?.focus();
+      }),
+    );
+  }
+</script>

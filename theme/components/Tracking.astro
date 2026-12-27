@@ -1,0 +1,94 @@
+---
+import webmaster from 'src/config/webmaster.json';
+
+const { googleTagManager: gtm, googleAnalytics: ga, clarity } = webmaster;
+---
+
+{
+  (gtm || clarity) && (
+    <script is:inline define:vars={{ gtm, ga, clarityId: clarity }}>
+      // Runs before any tracker. Visitors in Europe are asked first; elsewhere tracking runs until declined.
+      (() => {
+        const key = 'cursive-cookies';
+        let choice = null;
+        try {
+          choice = localStorage.getItem(key);
+        } catch {}
+        const zone = Intl.DateTimeFormat().resolvedOptions().timeZone || '';
+        const askFirst =
+          navigator.globalPrivacyControl ||
+          /^(Europe\/|Atlantic\/(Azores|Canary|Faroe|Madeira|Reykjavik)|Asia\/(Nicosia|Famagusta)|Africa\/Ceuta|Arctic\/|UTC$|Etc\/|$)/.test(zone);
+        const allowed = choice ? choice === 'yes' : !askFirst;
+
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function () {
+          dataLayer.push(arguments);
+        };
+        const never = { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' };
+        gtag('consent', 'default', { ...never, analytics_storage: allowed ? 'granted' : 'denied' });
+        if (!choice) {
+          // The time zone can be wrong, so Google also checks the country.
+          gtag('consent', 'default', {
+            ...never,
+            analytics_storage: 'denied',
+            region: 'AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE IS LI NO GB CH'.split(' '),
+          });
+        }
+        gtag('js', new Date());
+
+        const load = (src) => {
+          const script = document.createElement('script');
+          script.async = true;
+          script.src = src;
+          document.head.append(script);
+        };
+        let started = false;
+        const start = () => {
+          if (started) return;
+          started = true;
+          if (gtm) load(`https://www.googletagmanager.com/gtm.js?id=${gtm}`);
+          if (clarityId) {
+            window.clarity =
+              window.clarity ||
+              function () {
+                (window.clarity.q = window.clarity.q || []).push(arguments);
+              };
+            clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: 'granted' });
+            load(`https://www.clarity.ms/tag/${clarityId}`);
+          }
+        };
+        const forget = () => {
+          const host = location.hostname.replace(/^www\./, '');
+          for (const pair of document.cookie.split(';')) {
+            const name = pair.split('=')[0].trim();
+            if (!/^(_ga|_cl[cs]k)/.test(name)) continue;
+            for (const domain of ['', `;domain=${host}`, `;domain=.${host}`]) {
+              document.cookie = `${name}=;path=/;max-age=0${domain}`;
+            }
+          }
+        };
+
+        if (allowed) start();
+        else forget();
+
+        window.cookieChoice = {
+          made: Boolean(choice),
+          set(yes) {
+            try {
+              localStorage.setItem(key, yes ? 'yes' : 'no');
+            } catch {}
+            window[`ga-disable-${ga}`] = !yes;
+            gtag('consent', 'update', { analytics_storage: yes ? 'granted' : 'denied' });
+            if (yes) {
+              if (started && window.clarity) clarity('start');
+              start();
+            } else {
+              if (window.clarity) clarity('stop');
+              forget();
+            }
+          },
+        };
+      })();
+    </script>
+  )
+}
