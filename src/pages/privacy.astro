@@ -1,15 +1,21 @@
 ---
 import { contactOpen, email, hasForm } from 'src/config/contact';
+import webmaster from 'src/config/webmaster.json';
 import TextPage from 'theme/layouts/TextPage.astro';
+
+const usesTagManager = Boolean(webmaster.googleTagManager);
 ---
 
 <TextPage
   title="Privacy Policy"
   description="What the cursive font generator keeps on your device, what it sends and to whom."
-  intro="Last updated 26 December 2026"
+  intro={`Last updated ${usesTagManager ? '27' : '26'} December 2026`}
 >
   <div class="prose">
-    <p>This site has no accounts, no advertising and no analytics. This page lists the few places where data is involved.</p>
+    <p>
+      This site has no accounts{usesTagManager ? ' and no advertising' : ', no advertising and no analytics'}. This page lists the
+      few places where data is involved.
+    </p>
     <h2>What you type in the tool</h2>
     <p>
       Text conversion, images and cards are made inside your browser. What you type there is not sent to us.
@@ -19,6 +25,17 @@ import TextPage from 'theme/layouts/TextPage.astro';
       The site uses your browser’s local storage to remember your last text and settings, your edited cards, and your choice of
       light or dark mode. This stays on your device. Clearing this site’s data in your browser removes it.
     </p>
+    {
+      usesTagManager && (
+        <>
+          <h2>Google Tag Manager</h2>
+          <p>
+            Every page loads Google Tag Manager, a Google service for adding measurement tools to a site. To deliver it, Google
+            receives your IP address and details of your browser. See <a href="https://policies.google.com/privacy">Google’s privacy policy</a>.
+          </p>
+        </>
+      )
+    }
     <h2>Fonts</h2>
     <p>
       Fonts load from Google Fonts. To deliver them, Google receives your IP address and details of your browser. See

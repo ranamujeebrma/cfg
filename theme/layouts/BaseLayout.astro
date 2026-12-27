@@ -42,6 +42,7 @@ const imageUrl = absolute(image.src);
 const robots = noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large';
 const path = Astro.url.pathname;
 const isHome = path === getLocalizedUrl('/', locale);
+const gtmId = webmaster.googleTagManager;
 const labels: Record<string, string> = t.common;
 
 const organization = {
@@ -89,6 +90,18 @@ const pageSchema = pageSchemas[path] && {
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {
+      gtmId && (
+        <Fragment>
+          <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${gtmId}`} />
+          <script is:inline>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+          </script>
+        </Fragment>
+      )
+    }
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={url} />
