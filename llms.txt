@@ -1,6 +1,6 @@
 # Cursive Font Generator
 
-> A free tool that turns text into cursive to copy and paste, or into images in 30 script fonts.
+> A free tool that turns text into cursive to copy and paste, into images in 30 script fonts, or into cards for birthdays, weddings and festivals.
 
 Site: https://freecursivefontgenerator.com/
 Sitemap: https://freecursivefontgenerator.com/sitemap-index.xml
@@ -17,6 +17,19 @@ Sitemap: https://freecursivefontgenerator.com/sitemap-index.xml
 - [Cute Cursive Font Generator](https://freecursivefontgenerator.com/cute-cursive-font-generator/): Rounded stickers with hearts, bows and a white border
 - [Feminine Cursive Tattoo Font Generator](https://freecursivefontgenerator.com/cursive-tattoo-font-generator/feminine/): Delicate names joined to flowers, butterflies and hearts
 - [Thin Cursive Tattoo Font Generator](https://freecursivefontgenerator.com/cursive-tattoo-font-generator/thin/): Fine line lettering, with a check for loops that may close
+
+## Card generators
+
+- [Cursive Card Generator](https://freecursivefontgenerator.com/card-generator/): 27 editable cards for every occasion
+- [Birthday Card Generator](https://freecursivefontgenerator.com/birthday-card-generator/): A cake with one candle for every year
+- [Wedding Card Generator](https://freecursivefontgenerator.com/wedding-card-generator/): Invitation, save the date, reply and thank you in one set
+- [Anniversary Card Generator](https://freecursivefontgenerator.com/anniversary-card-generator/): Counts the years and takes its colours from the traditional gift
+- [New Year Card Generator](https://freecursivefontgenerator.com/new-year-card-generator/): One personal card for every name on your list
+- [Eid Card Generator](https://freecursivefontgenerator.com/eid-card-generator/): Eid and Ramadan greetings in six languages
+- [Christmas Card Generator](https://freecursivefontgenerator.com/christmas-card-generator/): Your photo in a window, with holly and snow
+- [Valentine Card Generator](https://freecursivefontgenerator.com/valentine-card-generator/): A love poem built from the letters of a name
+- [Thank You Card Generator](https://freecursivefontgenerator.com/thank-you-card-generator/): Writes the note, then prints four to a sheet
+- [Invitation Card Generator](https://freecursivefontgenerator.com/invitation-card-generator/): Card, phone story and calendar file for any event
 
 ## Social media tools
 
