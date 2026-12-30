@@ -45,7 +45,7 @@ const groups = [
       {
         groups.map(({ title, links, english, wide }) => (
           <div class:list={[wide && 'max-lg:order-last max-lg:col-span-2']}>
-            <p class="font-display text-[17px] font-semibold leading-tight text-balance">{title}</p>
+            <p class="font-display text-[19px] font-semibold leading-[27.5px] text-balance">{title}</p>
             <ul class:list={['mt-3', wide && 'grid grid-cols-2 gap-x-6']} lang={english ? 'en' : undefined} dir={english ? 'auto' : undefined}>
               {links.map(({ href, label }) => (
                 <li>

@@ -5,19 +5,12 @@
 
   .app {
     position: relative;
-    /* The glass frame is the border; the white work area starts inside it. */
-    --frame: 10px;
-    margin-inline: calc(var(--frame) * -1);
-    border: var(--frame) solid light-dark(#ffffff80, #a9c0ff2e);
-    background: var(--panel) padding-box;
-    backdrop-filter: blur(16px) saturate(1.25);
-    border-radius: 26px;
-    @media (max-width: 640px) {
-      --frame: 6px;
-      border-radius: 22px;
-    }
+    background: var(--panel);
+    border-radius: 20px;
     box-shadow:
-      0 0 0 1px light-dark(#b9caff, #ffffff30),
+      0 0 0 1px light-dark(#ffffffb3, #ffffff33),
+      0 0 0 10px light-dark(#ffffff80, #a9c0ff2e),
+      0 0 0 11px light-dark(#b9caff, #ffffff30),
       0 40px 80px -24px #0f1c4659;
     overflow: clip;
   }
@@ -88,7 +81,7 @@
     display: inline-flex;
     flex-wrap: wrap;
     background: color-mix(in srgb, var(--ink) 7%, transparent);
-    border-radius: 13px;
+    border-radius: 99px;
     padding: 3px;
   }
   .seg button {
