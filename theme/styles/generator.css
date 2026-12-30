@@ -5,7 +5,7 @@
     position: relative;
     padding: 0;
     overflow: hidden;
-    background: light-dark(#f3e4e1, #2a121a);
+    background: light-dark(#e6ebf8, #161f3c);
   }
   .gen #cv {
     position: absolute;
@@ -134,7 +134,7 @@
     max-width: calc(100% - 28px);
     padding: 6px 13px;
     border-radius: 99px;
-    background: #22080fd9;
+    background: #0f172ed9;
     color: #fff;
     font-size: 14px;
     line-height: 1.4;
@@ -162,7 +162,7 @@
     gap: 6px;
     padding: 2px 6px;
     border-radius: 99px;
-    background: #22080fe6;
+    background: #0f172ee6;
     color: #fff;
     font-size: 14px;
     white-space: nowrap;
@@ -228,7 +228,7 @@
     gap: 14px;
     padding: 24px;
     border-radius: 16px;
-    background: light-dark(#fbeeec, #2b0d17);
+    background: light-dark(#edf2ff, #141d3a);
   }
   .gen .result-box .row {
     display: flex;
@@ -320,7 +320,7 @@
     min-width: 0;
     padding: 24px 14px;
     border-radius: 16px;
-    background: light-dark(#fbeeec, #2b0d17);
+    background: light-dark(#edf2ff, #141d3a);
   }
   .gen .fields .room {
     align-content: start;

@@ -26,7 +26,7 @@ const isCurrent = (href: string) => Astro.url.pathname === href;
 ---
 
 <header class="wrap relative z-30 pt-5">
-  <div class="glass relative flex items-center gap-x-6 rounded-full py-2 ps-3 pe-2">
+  <div class="topbar relative flex items-center gap-x-6 p-2 ps-3">
     <a href={homeUrl} class="me-auto flex items-center gap-2.5">
       <Brand title={t.site.title} />
     </a>
@@ -83,7 +83,7 @@ const isCurrent = (href: string) => Astro.url.pathname === href;
       aria-label={t.common.menuOpen}
       data-open-label={t.common.menuOpen}
       data-close-label={t.common.menuClose}
-      class="group grid h-11 w-11 flex-none place-items-center p-0 hover:bg-white/15 xl:hidden"
+      class="group grid h-11 w-11 flex-none place-items-center p-0 hover:bg-tint xl:hidden"
     >
       <svg data-icon="open" class="group-aria-expanded:hidden" width="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
         <path d="M4 7h16M4 12h16M4 17h16"></path>
@@ -96,12 +96,12 @@ const isCurrent = (href: string) => Astro.url.pathname === href;
 </header>
 
 <div id="mobile-menu" aria-hidden="true" inert class="group invisible fixed inset-0 z-40 aria-[hidden=false]:visible xl:hidden">
-  <div data-menu-overlay class="absolute inset-0 bg-[#1d020b]/70 opacity-0 transition-opacity group-aria-[hidden=false]:opacity-100"></div>
+  <div data-menu-overlay class="absolute inset-0 bg-[#070d24]/70 opacity-0 transition-opacity group-aria-[hidden=false]:opacity-100"></div>
   <div
     role="dialog"
     aria-modal="true"
     aria-label={t.common.navigation}
-    class="absolute inset-y-0 end-0 flex w-[min(340px,86vw)] translate-x-full flex-col overflow-y-auto bg-wine p-5 text-white transition-transform group-aria-[hidden=false]:translate-x-0 rtl:-translate-x-full rtl:group-aria-[hidden=false]:translate-x-0"
+    class="absolute inset-y-0 end-0 flex w-[min(340px,86vw)] translate-x-full flex-col overflow-y-auto bg-deep p-5 text-white transition-transform group-aria-[hidden=false]:translate-x-0 rtl:-translate-x-full rtl:group-aria-[hidden=false]:translate-x-0"
   >
     <div class="flex items-center justify-between gap-3">
       <a href={homeUrl} data-menu-link class="flex items-center gap-2.5 font-semibold"><Logo />{t.common.home}</a>
@@ -122,7 +122,7 @@ const isCurrent = (href: string) => Astro.url.pathname === href;
               </summary>
               {toolGroups.map(({ id, links: list }) => (
                 <div class="pb-3">
-                  <p class="px-3 pt-1 pb-1.5 text-sm font-semibold text-[#f3c9c6]">{labels[id]}</p>
+                  <p class="px-3 pt-1 pb-1.5 text-sm font-semibold text-[#b9c8ff]">{labels[id]}</p>
                   <ul lang="en" dir="ltr">
                     {list.map((tool) => (
                       <li>

@@ -22,7 +22,7 @@ const { locale, label } = Astro.props;
             hreflang={code}
             dir={localeInfo[code].dir}
             aria-current={code === locale ? 'true' : undefined}
-            class="block rounded-full px-2.5 py-2 text-[15px] hover:bg-wine hover:text-white aria-[current=true]:bg-wine aria-[current=true]:text-white"
+            class="block rounded-full px-2.5 py-2 text-[15px] hover:bg-white/15 aria-[current=true]:bg-white aria-[current=true]:text-deep"
           >
             {localeInfo[code].name}
           </a>

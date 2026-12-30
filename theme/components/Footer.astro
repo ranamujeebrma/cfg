@@ -28,7 +28,7 @@ const groups = [
 ];
 ---
 
-<footer class="bg-blush text-wine">
+<footer class="bg-deep text-white">
   <div class="wrap grid gap-x-16 gap-y-10 pt-16 pb-8 lg:grid-cols-[1.2fr_1fr]">
     <div>
       <a href={getLocalizedUrl('/', locale)} class="inline-flex items-center gap-3">
@@ -40,12 +40,12 @@ const groups = [
     <LanguageSwitcher locale={locale} label={t.common.language} />
     <nav
       aria-label={t.common.footerNavigation}
-      class="grid grid-cols-2 gap-x-6 gap-y-10 border-t border-wine/20 pt-10 lg:col-span-2 lg:grid-cols-[1fr_1fr_1fr_1.6fr_0.8fr] lg:gap-x-8"
+      class="grid grid-cols-2 gap-x-6 gap-y-10 border-t border-white/15 pt-10 lg:col-span-2 lg:grid-cols-[1fr_1fr_1fr_1.6fr_0.8fr] lg:gap-x-8"
     >
       {
         groups.map(({ title, links, english, wide }) => (
           <div class:list={[wide && 'max-lg:order-last max-lg:col-span-2']}>
-            <p class="font-display text-[22px] leading-tight text-balance">{title}</p>
+            <p class="font-display text-[17px] font-semibold leading-tight text-balance">{title}</p>
             <ul class:list={['mt-3', wide && 'grid grid-cols-2 gap-x-6']} lang={english ? 'en' : undefined} dir={english ? 'auto' : undefined}>
               {links.map(({ href, label }) => (
                 <li>
@@ -69,7 +69,7 @@ const groups = [
           </div>
         ))
       }
-      <div class="order-last col-span-full border-t border-wine/20 pt-6">
+      <div class="order-last col-span-full border-t border-white/15 pt-6">
         <p class="font-semibold">{t.common.blog}</p>
         <ul class="mt-2 grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3" lang="en" dir="auto">
           {
@@ -84,7 +84,7 @@ const groups = [
         </ul>
       </div>
     </nav>
-    <p class="border-t border-wine/20 pt-6 text-[15px] lg:col-span-2">
+    <p class="border-t border-white/15 pt-6 text-[15px] lg:col-span-2">
       © <span data-year>{new Date().getFullYear()}</span> {t.site.title}. {t.common.rights}
     </p>
   </div>

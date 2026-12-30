@@ -11,7 +11,7 @@ const S = {
   fav: [],
   font: 'Great Vibes',
   kind: 'All',
-  ink: '#6d0b28',
+  ink: '#1b2fae',
   bg: '#ffffff',
   slant: 0,
   weight: 0,

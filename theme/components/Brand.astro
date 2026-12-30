@@ -7,13 +7,15 @@ interface Props {
 }
 
 const { title, size = 'header' } = Astro.props;
-// Great Vibes only has Latin letters, so other alphabets use the text font at a smaller size.
-const isLatin = /^[\p{Script=Latin}\p{P}\p{Z}]+$/u.test(title);
+// In English the first word is written in script and the rest in the text font.
+const [, script, rest] = title.match(/^(Cursive) (.+)$/) ?? [];
 const styles = {
-  header: isLatin ? 'font-script text-[23px] leading-[1.05] sm:text-[29px]' : 'text-[16px] leading-tight font-semibold sm:text-[19px]',
-  footer: isLatin ? 'font-script text-[36px] leading-tight' : 'text-[24px] leading-tight font-semibold',
+  header: 'text-[16px] sm:text-[19px]',
+  footer: 'text-[22px]',
 };
 ---
 
-<Logo size={size === 'header' ? 36 : 44} />
-<span class:list={['brand-name py-1', styles[size]]}>{title}</span>
+<Logo size={size === 'header' ? 40 : 48} />
+<span class:list={['leading-tight font-semibold tracking-[-0.02em]', styles[size]]}>
+  {script ? <Fragment><span class="me-[0.12em] font-script text-[1.55em] leading-[0.9] font-normal tracking-normal">{script}</span>{` ${rest}`}</Fragment> : title}
+</span>

@@ -113,7 +113,7 @@ function artwork(s: Settings, clear = false) {
   const fill = ramp(x, canvas.width, canvas.height, s.ink);
   lines.forEach((line, i) => {
     const y = top + i * gap;
-    if (s.guides) guide(x, 0, canvas.width, y, s.paper === 'wine' ? '#f7d9d566' : '#8c103355');
+    if (s.guides) guide(x, 0, canvas.width, y, s.paper === 'wine' ? '#f7d9d566' : '#2348e055');
     x.fillStyle = fill;
     sweep({ x, text: line, font: s.font, z, left: pad + (wide - sizes[i].width) / 2, y }, s);
   });
@@ -136,12 +136,12 @@ function practice(s: Settings) {
   const step = Math.max((up + down) * 1.32, 130);
   let row = 0;
   for (let y = 130 + up; y + down < 1660; y += step, row++) {
-    guide(x, 90, 1150, y, '#8c103366');
+    guide(x, 90, 1150, y, '#2348e066');
     if (row > 3) continue;
     // Tint a separate layer, so overlapping passes of the nib do not build up.
     const layer = newCanvas(1240, step + down);
     const l = layer.getContext('2d')!;
-    l.fillStyle = '#22080f';
+    l.fillStyle = '#0f172e';
     sweep({ x: l, text, font: s.font, z, left: 110, y: up + 10 }, s);
     x.globalAlpha = row ? 0.2 : 1;
     x.drawImage(layer, 0, y - up - 10);

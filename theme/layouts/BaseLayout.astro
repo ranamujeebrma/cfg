@@ -21,7 +21,7 @@ interface Props {
   image?: { src: string; width: number; height: number; alt: string };
   type?: 'website' | 'article';
   noindex?: boolean;
-  /** Height of the wine glow behind the top of the page. */
+  /** Height of the ink band behind the top of the page. */
   glow?: string;
 }
 
@@ -99,7 +99,7 @@ const pageSchema = pageSchemas[path] && {
     <meta name="googlebot" content={robots} />
     <link rel="sitemap" type="application/xml" href="/sitemap-index.xml" />
     <link rel="icon" type="image/svg+xml" href={site.favicon} />
-    <meta name="theme-color" content="#3d0618" />
+    <meta name="theme-color" content="#0f1c46" />
 
     {webmaster.google && <meta name="google-site-verification" content={webmaster.google} />}
     {webmaster.bing && <meta name="msvalidate.01" content={webmaster.bing} />}
@@ -136,7 +136,7 @@ const pageSchema = pageSchemas[path] && {
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Great+Vibes&family=Instrument+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Instrument+Sans:wght@400;500;600&display=swap"
     />
     <script is:inline>
       // Set the saved colour mode before the first paint.
