@@ -83,7 +83,7 @@ const isCurrent = (href: string) => Astro.url.pathname === href;
       aria-label={t.common.menuOpen}
       data-open-label={t.common.menuOpen}
       data-close-label={t.common.menuClose}
-      class="group grid h-11 w-11 flex-none place-items-center p-0 hover:bg-white/15 xl:hidden"
+      class="group grid h-11 w-11 flex-none place-items-center p-0 hover:bg-current/10 xl:hidden"
     >
       <svg data-icon="open" class="group-aria-expanded:hidden" width="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
         <path d="M4 7h16M4 12h16M4 17h16"></path>

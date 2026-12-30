@@ -15,6 +15,10 @@
   --hi: light-dark(#2348e0, #a9bcff);
   --deep: #0f1c46;
   --pale: #dce6ff;
+  /* The band behind the top of the page, and text set on it. */
+  --band: light-dark(#dfe8ff, #0f1c46);
+  --onband: light-dark(#0f172e, #fff);
+  --onband2: light-dark(#33405f, #dfe6ff);
 }
 :root[data-theme='light'] {
   color-scheme: light;
@@ -44,6 +48,8 @@
   --color-hi: var(--hi);
   --color-deep: var(--deep);
   --color-pale: var(--pale);
+  --color-onband: var(--onband);
+  --color-onband2: var(--onband2);
 }
 
 @layer base {
@@ -142,17 +148,19 @@
     z-index: -1;
     overflow: clip;
     background:
-      radial-gradient(38vw 30vw at 6% 78%, #264ee0 0, #264ee000 100%),
-      radial-gradient(34vw 26vw at 94% 18%, #2a57d2 0, #2a57d200 100%),
-      radial-gradient(30vw 20vw at 58% 108%, #1b7fc4 0, #1b7fc400 100%),
-      var(--deep);
+      radial-gradient(38vw 30vw at 6% 78%, light-dark(#9db7ff, #264ee0) 0, #0000 100%),
+      radial-gradient(34vw 26vw at 94% 18%, light-dark(#a9c6ff, #2a57d2) 0, #0000 100%),
+      radial-gradient(30vw 20vw at 58% 108%, light-dark(#a6dcf7, #1b7fc4) 0, #0000 100%),
+      var(--band);
   }
   /* A pen stroke behind the glass, so the frosting has something to blur. */
   .glow::after {
     content: '';
     position: absolute;
     inset: 0;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 440' preserveAspectRatio='xMidYMid slice' fill='none' stroke='%23cfe0ff' stroke-linecap='round'%3E%3Cpath stroke-width='16' stroke-opacity='.34' d='M-40 330C120 330 260 210 300 90C325 10 250 0 235 90C215 210 260 330 370 300C500 262 560 170 590 80C612 5 545 0 530 90C512 205 560 320 670 290C800 252 860 160 890 70C910 0 845-5 830 80C812 200 860 310 970 280C1110 240 1220 130 1360 60'/%3E%3C/svg%3E") center / cover no-repeat;
+    background: light-dark(#2348e0, #cfe0ff);
+    opacity: 0.34;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 440' preserveAspectRatio='xMidYMid slice' fill='none' stroke='%23000' stroke-linecap='round'%3E%3Cpath stroke-width='16' d='M-40 330C120 330 260 210 300 90C325 10 250 0 235 90C215 210 260 330 370 300C500 262 560 170 590 80C612 5 545 0 530 90C512 205 560 320 670 290C800 252 860 160 890 70C910 0 845-5 830 80C812 200 860 310 970 280C1110 240 1220 130 1360 60'/%3E%3C/svg%3E") center / cover no-repeat;
   }
   /* Posts set their title straight on the band, so the stroke would run through the words. */
   .glow.calm::after {
@@ -160,20 +168,18 @@
   }
   /* Frosted glass: a clear tint, a blurred backdrop and a bright top edge. */
   .glass {
-    border: 1px solid #ffffff47;
-    background: linear-gradient(140deg, #ffffff38, #ffffff14 45%, #ffffff24);
+    border: 1px solid light-dark(#ffffffd9, #ffffff47);
+    background: linear-gradient(
+      140deg,
+      light-dark(#ffffffb8, #ffffff38),
+      light-dark(#ffffff7a, #ffffff14) 45%,
+      light-dark(#ffffff9e, #ffffff24)
+    );
     backdrop-filter: blur(16px) saturate(1.25);
     box-shadow:
-      inset 0 1px 0 #ffffff73,
-      0 24px 48px -20px #070d24b3;
-    color: #fff;
-  }
-  .glass .pill {
-    background: #fff;
-    color: var(--deep);
-  }
-  .glass .pill:hover {
-    background: var(--pale);
+      inset 0 1px 0 light-dark(#fff, #ffffff73),
+      0 24px 48px -20px light-dark(#2348e04d, #070d24b3);
+    color: var(--onband);
   }
   .topbar {
     border-radius: 18px;
@@ -249,7 +255,7 @@
     overflow-wrap: break-word;
   }
   .headline p {
-    color: #f0f4ff;
+    color: var(--onband2);
     font-size: 17px;
     line-height: 1.45;
     text-wrap: balance;

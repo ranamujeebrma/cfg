@@ -8,7 +8,7 @@
     /* The glass frame is the border; the white work area starts inside it. */
     --frame: 10px;
     margin-inline: calc(var(--frame) * -1);
-    border: var(--frame) solid light-dark(#a9c0ff52, #a9c0ff2e);
+    border: var(--frame) solid light-dark(#ffffff80, #a9c0ff2e);
     background: var(--panel) padding-box;
     backdrop-filter: blur(16px) saturate(1.25);
     border-radius: 26px;
@@ -17,7 +17,7 @@
       border-radius: 22px;
     }
     box-shadow:
-      0 0 0 1px light-dark(#c3d2ff8c, #ffffff30),
+      0 0 0 1px light-dark(#b9caff, #ffffff30),
       0 40px 80px -24px #0f1c4659;
     overflow: clip;
   }

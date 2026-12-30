@@ -70,13 +70,13 @@ const breadcrumbs = {
     <JsonLd data={breadcrumbs} />
   </Fragment>
   <article class="mx-auto mb-24 max-w-[860px]">
-    <div class="pt-8 text-white">
+    <div class="pt-8 text-onband">
       <nav aria-label="Breadcrumb" class="text-[15px]">
         <a class="underline-offset-4 hover:underline" href="/">Home</a> / <a class="underline-offset-4 hover:underline" href="/blog/">Blog</a>
       </nav>
       <h1 class="mt-4 text-[clamp(34px,5vw,56px)]">{title}</h1>
-      <p class="mt-4 max-w-[60ch] text-lg text-[#dfe6ff]">{description}</p>
-      <p class="mt-3 text-[15px] text-[#eccfcd]">
+      <p class="mt-4 max-w-[60ch] text-lg text-onband2">{description}</p>
+      <p class="mt-3 text-[15px] text-onband2">
         {category}, <time datetime={date.toISOString()}>{formatDate(date)}</time>, by {author}
       </p>
     </div>
