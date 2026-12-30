@@ -26,7 +26,7 @@ const isCurrent = (href: string) => Astro.url.pathname === href;
 ---
 
 <header class="wrap relative z-30 pt-5">
-  <div class="topbar relative flex items-center gap-x-6 p-2 ps-3">
+  <div class="glass topbar relative flex items-center gap-x-6 p-2 ps-3">
     <a href={homeUrl} class="me-auto flex items-center gap-2.5">
       <Brand title={t.site.title} />
     </a>
@@ -83,7 +83,7 @@ const isCurrent = (href: string) => Astro.url.pathname === href;
       aria-label={t.common.menuOpen}
       data-open-label={t.common.menuOpen}
       data-close-label={t.common.menuClose}
-      class="group grid h-11 w-11 flex-none place-items-center p-0 hover:bg-tint xl:hidden"
+      class="group grid h-11 w-11 flex-none place-items-center p-0 hover:bg-white/15 xl:hidden"
     >
       <svg data-icon="open" class="group-aria-expanded:hidden" width="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
         <path d="M4 7h16M4 12h16M4 17h16"></path>

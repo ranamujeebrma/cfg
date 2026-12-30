@@ -63,7 +63,7 @@ const breadcrumbs = {
   canonical={url}
   type="article"
   image={{ src: share.src, width: 1200, height: 630, alt: title }}
-  glow="h-[clamp(430px,46vw,560px)]"
+  glow="calm h-[clamp(430px,46vw,560px)]"
 >
   <Fragment slot="head">
     <JsonLd data={article} />
@@ -75,7 +75,7 @@ const breadcrumbs = {
         <a class="underline-offset-4 hover:underline" href="/">Home</a> / <a class="underline-offset-4 hover:underline" href="/blog/">Blog</a>
       </nav>
       <h1 class="mt-4 text-[clamp(34px,5vw,56px)]">{title}</h1>
-      <p class="mt-4 max-w-[60ch] text-lg text-[#fbe9e6]">{description}</p>
+      <p class="mt-4 max-w-[60ch] text-lg text-[#dfe6ff]">{description}</p>
       <p class="mt-3 text-[15px] text-[#eccfcd]">
         {category}, <time datetime={date.toISOString()}>{formatDate(date)}</time>, by {author}
       </p>

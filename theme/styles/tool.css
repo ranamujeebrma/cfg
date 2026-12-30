@@ -5,10 +5,19 @@
 
   .app {
     position: relative;
-    background: var(--panel);
-    border-radius: 20px;
+    /* The glass frame is the border; the white work area starts inside it. */
+    --frame: 10px;
+    margin-inline: calc(var(--frame) * -1);
+    border: var(--frame) solid light-dark(#a9c0ff52, #a9c0ff2e);
+    background: var(--panel) padding-box;
+    backdrop-filter: blur(16px) saturate(1.25);
+    border-radius: 26px;
+    @media (max-width: 640px) {
+      --frame: 6px;
+      border-radius: 22px;
+    }
     box-shadow:
-      0 0 0 1px light-dark(#dfe4ef, #26304f),
+      0 0 0 1px light-dark(#c3d2ff8c, #ffffff30),
       0 40px 80px -24px #0f1c4659;
     overflow: clip;
   }
